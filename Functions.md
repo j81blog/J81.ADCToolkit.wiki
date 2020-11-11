@@ -1,1 +1,3 @@
-Functions
+
+# Index
+[Invoke-ADCCleanCertKeyFiles](Invoke-ADCCleanCertKeyFiles)
