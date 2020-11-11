@@ -1,2 +1,2 @@
-[Home](Home)
-[Invoke-ADCCleanCertKeyFiles](Invoke-ADCCleanCertKeyFiles)
+* [Home](Home)
+* [Functions](Functions)
