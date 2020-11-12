@@ -9,5 +9,5 @@ To install the latest development version from the git master branch, use the fo
 
 # install latest dev version
 ```PowerShell
-Invoke-Expression (Invoke-RestMethod https://raw.githubusercontent.com/j81blog/J81.ADCToolkit/main/misc/DownloadAndInstallOnlineVersion.ps1)
+Invoke-Expression (Invoke-RestMethod https://raw.githubusercontent.com/j81blog/J81.ADCToolkit/main/misc/DownloadAndInstallOnlineVersion.ps1) -Verbose
 ```
