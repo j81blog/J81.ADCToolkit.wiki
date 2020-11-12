@@ -1,4 +1,8 @@
-With the **Invoke-ADCCleanCertKeyFiles** function you can cleanup old (unused) CertKey files on your Citrix ADC
+With the **Invoke-ADCCleanCertKeyFiles** function you can cleanup old (unused) CertKey files on your Citrix ADC.
+This script will validate if a file is in use somewhere in the configuration. if not it will be marked for deletion.
+Then it will try to delete the marked files.
+
+By default the script will **NOT** make a full backup. Best practice is to specify the -Backup parameter. If anything might go wrong you will have a (full) backup (including the certificates).
 
 # SYNTAX
 ```Powershell
