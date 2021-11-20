@@ -1,2 +1,4 @@
 * [Home](Home)
-* [Functions](Functions)
+* [General Cmdlets](.\General\General.md)
+* [Configuration Cmdlets](.\Configuration\configuration.md)
+* [Statistics Cmdlets](.\Statistics\statistics.md)
