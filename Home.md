@@ -26,6 +26,6 @@ Get-Command -Module J81.ADCToolkit | where name -like "*backup*"
 
 ## Cmdlets
 
-* [General](\General\General.md)
+* [General](General.md)
 * [Configuration](.\Configuration\configuration.md)
 * [Statistics](.\Statistics\statistics.md)
