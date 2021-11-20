@@ -1,4 +1,4 @@
-﻿# J81.ADCToolkit PowerShell Module - Configuration
+# J81.ADCToolkit PowerShell Module - Configuration
 ## Description
 Configuration Cmdlets
 
