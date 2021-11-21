@@ -40,11 +40,11 @@ Get-Command -Module J81.ADCToolkit | where name -like "*backup*"
 ### Description
 PowerShell version of almost all NITRO API calls to a Citrix ADC
 
-### [General](/general/general)
+### [General](general/general)
 General Cmdlets
 
-### [Configuration](/configuration/configuration)
+### [Configuration](configuration/configuration)
 Configuration Cmdlets
 
-### [Statistics](/statistics/statistics)
+### [Statistics](statistics/statistics)
 Statistics Cmdlets
