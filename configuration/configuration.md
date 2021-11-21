@@ -1,204 +1,206 @@
-# J81.ADCToolkit PowerShell Module - Configuration
+﻿# J81.ADCToolkit PowerShell Module - Configuration
 ## Description
 Configuration Cmdlets
 
-### [Aaa](aaa.md)
+### [Aaa](aaa)
 Authentication, authorization, and accounting service configuration.
 
-### [Adm](adm.md)
+### [Adm](adm)
 ADM related configuration.
 
-### [Analytics](analytics.md)
+### [Analytics](analytics)
 Analytics configuration.
 
-### [App](app.md)
+### [App](app)
 Application
 
-### [Appflow](appflow.md)
+### [Appflow](appflow)
 AppFlow configuration.
 
-### [Appfw](appfw.md)
+### [Appfw](appfw)
 Application Firewall configuration.
 
-### [Appqoe](appqoe.md)
+### [Appqoe](appqoe)
 Application Level Quality of Experience configuration
 
-### [Audit](audit.md)
+### [Audit](audit)
 Audit configuration.
 
-### [Authentication](authentication.md)
+### [Authentication](authentication)
 Authentication configuration.
 
-### [Authorization](authorization.md)
+### [Authorization](authorization)
 Authorization configuration. Authorization services check which resources users are authorized to access, and grant permissions accordingly.
 
-### [Autoscale](autoscale.md)
+### [Autoscale](autoscale)
 AutoScale configuration.
 
-### [Azure](azure.md)
+### [Azure](azure)
 Azure configuration
 
-### [Basic](basic.md)
+### [Basic](basic)
 Basic system configuration.
 
-### [Bfd](bfd.md)
+### [Bfd](bfd)
 Bidirectional Forwarding Detection
 
-### [Bot](bot.md)
+### [Bot](bot)
 Bot Management.
 
-### [Cache](cache.md)
+### [Cache](cache)
 Integrated Caching Configuration. The Integrated Caching feature is used to cache static and dynamic web application data.
 
-### [Cloud](cloud.md)
+### [Cloud](cloud)
 Citrix ADC as SD proxy Configuration and cloud discovery commands.
 
-### [Cluster](cluster.md)
+### [Cluster](cluster)
 Configuration for 0 resource.
 
-### [Cmp](cmp.md)
+### [Cmp](cmp)
 Compression configuration. The system's feature for compressing HTTP responses to compression-aware browsers.
 
-### [Contentinspection](contentinspection.md)
+### [Contentinspection](contentinspection)
 Content Inspection
 
-### [Cr](cr.md)
+### [Cr](cr)
 Cache redirection configuration. The cache redirection feature can transparently redirect cacheable HTTP requests to a cache and send non-cacheable or dynamic HTTP requests to the origin server. A cache stores or caches frequently requested web content and serves such web content to a client on behalf of the origin servers, alleviating the load on the origin server farm.
 
-### [Cs](cs.md)
+### [Cs](cs)
 Content Switching configuration. Content Switching feature that enables you to direct traffic to servers on the basis of content.
 
-### [Db](db.md)
+### [Db](db)
 All the commands associated with database user
 
-### [Dns](dns.md)
+### [Dns](dns)
 Domain Name Service(DNS) configuration.
 
-### [Dos](dos.md)
+### [Dos](dos)
 HTTP DOS protection configuration.
 
-### [Feo](feo.md)
+### [Feo](feo)
 Front end optimization configuration. The system's feature to optimize Web content for performance.
 
-### [Filter](filter.md)
+### [Filter](filter)
 Filter configuration. Protection from malicious attacks can be achieved for web sites at the content level with the system's content filtering feature. When this feature is enabled, the system inspects every incoming request with the user-configured rules based on any HTTP URL or headers.
 
-### [Gslb](gslb.md)
+### [Gslb](gslb)
 Global Server Load Balancing (GSLB) configuration. GSLB feature ensures that client requests are directed to a best performing site available in a global enterprise and distributed Internet environment.
 
-### [Ha](ha.md)
+### [Ha](ha)
 High-availability commands.
 
-### [Ica](ica.md)
+### [Ica](ica)
 ICA configuration.
 
-### [Ipsec](ipsec.md)
+### [Ipsec](ipsec)
 IPSEC configuration.
 
-### [Ipsecalg](ipsecalg.md)
+### [Ipsecalg](ipsecalg)
 IPSECALG configuration.
 
-### [Lb](lb.md)
+### [Lb](lb)
 Load Balancing configuration. The load balancing methods manage the selection of an appropriate physical server in a server farm.
 
-### [Lldp](lldp.md)
+### [Lldp](lldp)
 Link Layer Discovery Protocol.
 
-### [Lsn](lsn.md)
+### [Lsn](lsn)
 Large Scale NAT commands
 
-### [Network](network.md)
+### [Network](network)
 Networking commands.
 
-### [Ns](ns.md)
+### [Ns](ns)
 System/Global level configuration.
 
-### [Ntp](ntp.md)
+### [Ntp](ntp)
 NTP configuration.
 
-### [Pcp](pcp.md)
+### [Pcp](pcp)
 Port Control Protocol Configuration.
 
-### [Policy](policy.md)
+### [Policy](policy)
 Policy configuration.
 
-### [Pq](pq.md)
+### [Pq](pq)
 Priority Queuing configuration. Priority Queuing ensures that key customer web sites get the timely responses they need. System provides priority-based queuing, which provides different levels of service to customers.
 
-### [Protocol](protocol.md)
+### [Protocol](protocol)
 Protocol Configuration.
 
-### [Rdp](rdp.md)
+### [Rdp](rdp)
 RDP configuration.
 
-### [Reputation](reputation.md)
+### [Reputation](reputation)
 Reputation services configuration.
 
-### [Responder](responder.md)
+### [Responder](responder)
 Responder configuration.
 
-### [Rewrite](rewrite.md)
+### [Rewrite](rewrite)
 Rewrite configuration.
 
-### [Router](router.md)
+### [Router](router)
 Router configuration.
 
-### [Sc](sc.md)
+### [Sc](sc)
 SureConnect configuration. SureConnect allows the system to deliver alternate content to clients when the system is under heavy load for the original URL. The original content will be served to the client, automatically, after an estimated delay period.
 
-### [Smpp](smpp.md)
+### [Smpp](smpp)
 All the commands associated with SMPP.
 
-### [Snmp](snmp.md)
+### [Snmp](snmp)
 SNMP(Simple Network Management Protocol) configuration.
 
-### [Spillover](spillover.md)
+### [Spillover](spillover)
 Spillover policies and actions.
 
-### [Ssl](ssl.md)
+### [Ssl](ssl)
 SSL Configuration
 
-### [Stream](stream.md)
+### [Stream](stream)
 Stream configuration.
 
-### [Subscriber](subscriber.md)
+### [Subscriber](subscriber)
 Subscriber configuration
 
-### [System](system.md)
+### [System](system)
 System configuration.
 
-### [Tm](tm.md)
+### [Tm](tm)
 TM session/policy configuration.
 
-### [Transform](transform.md)
+### [Transform](transform)
 URL Transformation configuration.
 
-### [Tunnel](tunnel.md)
+### [Tunnel](tunnel)
 SSL VPN Tunnel Configuration.
 
-### [Ulfd](ulfd.md)
+### [Ulfd](ulfd)
 ULFD server configuration.
 
-### [Urlfiltering](urlfiltering.md)
+### [Urlfiltering](urlfiltering)
 URL Filtering feature is used control access to webpages based on category.
 
-### [User](user.md)
+### [User](user)
 User protocol configuration.
 
-### [Utility](utility.md)
+### [Utility](utility)
 Utilities.
 
-### [Videooptimization](videooptimization.md)
+### [Videooptimization](videooptimization)
 Video optimization feature is used to show (i) the stats of different media types that are being served by the Citrix ADC and (ii) the details of optimization applied on ABR videos
 
-### [Vpn](vpn.md)
+### [Vpn](vpn)
 Virtual Private Network configuration.
 
-### [Wf](wf.md)
+### [Wf](wf)
 Web Front configuration.
 
-### [Wi](wi.md)
+### [Wi](wi)
 Web Interface configuration.
 
-### [Xm](xm.md)
+### [Xm](xm)
 XenMobile deployment configuration.
+
+

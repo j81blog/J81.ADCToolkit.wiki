@@ -1,10 +1,3 @@
----
-external help file: J81.ADCToolkit-help.xml
-Module Name: J81.ADCToolkit
-online version:
-schema: 2.0.0
----
-
 # Invoke-ADCNitroApi
 
 ## SYNOPSIS

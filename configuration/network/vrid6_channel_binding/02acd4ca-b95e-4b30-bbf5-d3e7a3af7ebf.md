@@ -1,0 +1,107 @@
+# Invoke-ADCDeleteVrid6channelbinding
+
+## SYNOPSIS
+Delete Network configuration Object.
+
+## SYNTAX
+
+```
+Invoke-ADCDeleteVrid6channelbinding [-Id] <Double> [[-Ifnum] <String>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
+```
+
+## DESCRIPTION
+Binding object showing the channel that can be bound to vrid6.
+
+## EXAMPLES
+
+### EXAMPLE 1
+```
+Invoke-ADCDeleteVrid6channelbinding -Id <double>
+```
+
+An example how to delete vrid6_channel_binding configuration Object(s).
+
+## PARAMETERS
+
+### -Id
+Integer value that uniquely identifies a VMAC6 address.
+
+```yaml
+Type: Double
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 2
+Default value: 0
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Ifnum
+Interfaces to bind to the VMAC6, specified in (slot/port) notation (for example, 1/2).Use spaces to separate multiple entries.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: 3
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -WhatIf
+Shows what would happen if the cmdlet runs.
+The cmdlet is not run.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: wi
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Confirm
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: cf
+
+Required: False
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### CommonParameters
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see [about_CommonParameters](http://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+## OUTPUTS
+
+## NOTES
+File Name : Invoke-ADCDeleteVrid6channelbinding
+Version   : v2111.2111
+Author    : John Billekens
+Reference : https://developer-docs.citrix.com/projects/citrix-adc-nitro-api-reference/en/latest/configuration/network/vrid6_channel_binding/
+Requires  : PowerShell v5.1 and up
+            ADC 13.x and up.
+            ADC 12 and lower may work, not guaranteed.
+
+## RELATED LINKS
+
+[https://blog.j81.nl](https://blog.j81.nl)
+
