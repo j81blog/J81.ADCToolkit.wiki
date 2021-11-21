@@ -1,4 +1,4 @@
 * [Home](Home)
-* [General Cmdlets](general)
-* [Configuration Cmdlets](configuration)
-* [Statistics Cmdlets](statistics)
+* [General Cmdlets](/general/general)
+* [Configuration Cmdlets](/configuration/configuration)
+* [Statistics Cmdlets](/statistics/statistics)
