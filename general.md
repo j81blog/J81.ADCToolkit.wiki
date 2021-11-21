@@ -2,23 +2,23 @@
 ## Description
 General Cmdlets
 
-### [Connect-ADCHANodes](Connect-ADCHANodes.md)
+### [Connect-ADCHANodes](Connect-ADCHANodes)
 .
 
-### [Connect-ADCNode](Connect-ADCNode.md)
+### [Connect-ADCNode](Connect-ADCNode)
 .
 
-### [Expand-ADCResult](Expand-ADCResult.md)
+### [Expand-ADCResult](Expand-ADCResult)
 .
 
-### [Get-ADCSession](Get-ADCSession.md)
+### [Get-ADCSession](Get-ADCSession)
 .
 
-### [Invoke-ADCCleanCertKeyFiles](Invoke-ADCCleanCertKeyFiles.md)
+### [Invoke-ADCCleanCertKeyFiles](Invoke-ADCCleanCertKeyFiles)
 .
 
-### [Invoke-ADCGetSystemFileDirectories](Invoke-ADCGetSystemFileDirectories.md)
+### [Invoke-ADCGetSystemFileDirectories](Invoke-ADCGetSystemFileDirectories)
 .
 
-### [Invoke-ADCNitroApi](Invoke-ADCNitroApi.md).
+### [Invoke-ADCNitroApi](Invoke-ADCNitroApi).
 .
