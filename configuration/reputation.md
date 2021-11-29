@@ -2,7 +2,7 @@
 ## Description
 Reputation services configuration.
 
-### [reputationsettings](configuration\reputation\reputationsettings)
+### [reputationsettings](configuration/reputation/reputationsettings)
 Configuration for Reputation service settings resource.
 
 

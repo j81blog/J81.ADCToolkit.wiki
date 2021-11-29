@@ -2,16 +2,16 @@
 ## Description
 NTP configuration.
 
-### [ntpparam](configuration\ntp\ntpparam)
+### [ntpparam](configuration/ntp/ntpparam)
 Configuration for NTP parameter resource.
 
-### [ntpserver](configuration\ntp\ntpserver)
+### [ntpserver](configuration/ntp/ntpserver)
 Configuration for NTP server resource.
 
-### [ntpstatus](configuration\ntp\ntpstatus)
+### [ntpstatus](configuration/ntp/ntpstatus)
 Configuration for ntp status resource.
 
-### [ntpsync](configuration\ntp\ntpsync)
+### [ntpsync](configuration/ntp/ntpsync)
 Configuration for NTP sync resource.
 
 

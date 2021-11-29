@@ -2,7 +2,7 @@
 ## Description
 Router configuration.
 
-### [routerdynamicrouting](configuration\router\routerdynamicrouting)
+### [routerdynamicrouting](configuration/router/routerdynamicrouting)
 Configuration for dynamic routing config resource.
 
 

@@ -2,10 +2,10 @@
 ## Description
 Link Layer Discovery Protocol.
 
-### [lldpneighbors](configuration\lldp\lldpneighbors)
+### [lldpneighbors](configuration/lldp/lldpneighbors)
 Configuration for lldp neighbors resource.
 
-### [lldpparam](configuration\lldp\lldpparam)
+### [lldpparam](configuration/lldp/lldpparam)
 Configuration for lldp params resource.
 
 

@@ -2,13 +2,13 @@
 ## Description
 RDP configuration.
 
-### [rdpclientprofile](configuration\rdp\rdpclientprofile)
+### [rdpclientprofile](configuration/rdp/rdpclientprofile)
 Configuration for RDP clientprofile resource.
 
-### [rdpconnections](configuration\rdp\rdpconnections)
+### [rdpconnections](configuration/rdp/rdpconnections)
 Configuration for active rdp connections resource.
 
-### [rdpserverprofile](configuration\rdp\rdpserverprofile)
+### [rdpserverprofile](configuration/rdp/rdpserverprofile)
 Configuration for RDP serverprofile resource.
 
 

@@ -2,7 +2,7 @@
 ## Description
 Application
 
-### [application](configuration\app\application)
+### [application](configuration/app/application)
 Configuration for application resource.
 
 

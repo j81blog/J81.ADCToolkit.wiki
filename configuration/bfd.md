@@ -2,7 +2,7 @@
 ## Description
 Bidirectional Forwarding Detection
 
-### [bfdsession](configuration\bfd\bfdsession)
+### [bfdsession](configuration/bfd/bfdsession)
 Configuration for BFD configuration resource.
 
 

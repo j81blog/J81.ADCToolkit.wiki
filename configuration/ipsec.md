@@ -2,10 +2,10 @@
 ## Description
 IPSEC configuration.
 
-### [ipsecparameter](configuration\ipsec\ipsecparameter)
+### [ipsecparameter](configuration/ipsec/ipsecparameter)
 Configuration for IPSEC paramter resource.
 
-### [ipsecprofile](configuration\ipsec\ipsecprofile)
+### [ipsecprofile](configuration/ipsec/ipsecprofile)
 Configuration for IPSEC profile resource.
 
 

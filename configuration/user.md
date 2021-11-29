@@ -2,10 +2,10 @@
 ## Description
 User protocol configuration.
 
-### [userprotocol](configuration\user\userprotocol)
+### [userprotocol](configuration/user/userprotocol)
 Configuration for user protocol resource.
 
-### [uservserver](configuration\user\uservserver)
+### [uservserver](configuration/user/uservserver)
 Configuration for virtual server resource.
 
 

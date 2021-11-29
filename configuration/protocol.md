@@ -2,7 +2,7 @@
 ## Description
 Protocol Configuration.
 
-### [protocolhttpband](configuration\protocol\protocolhttpband)
+### [protocolhttpband](configuration/protocol/protocolhttpband)
 Configuration for HTTP request/response band resource.
 
 

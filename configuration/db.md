@@ -2,10 +2,10 @@
 ## Description
 All the commands associated with database user
 
-### [dbdbprofile](configuration\db\dbdbprofile)
+### [dbdbprofile](configuration/db/dbdbprofile)
 Configuration for DB profile resource.
 
-### [dbuser](configuration\db\dbuser)
+### [dbuser](configuration/db/dbuser)
 Configuration for DB user resource.
 
 
