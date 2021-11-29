@@ -1,146 +1,146 @@
 ﻿# J81.ADCToolkit PowerShell Module - Statistics
 ## Description
-Statistics Configuration Cmdlets
+Statistics Cmdlets
 
-### [Aaa](aaa)
+### [Aaa](statistics\aaa)
 Authentication, authorization, and accounting service statistics.
 
-### [Appflow](appflow)
+### [Appflow](statistics\appflow)
 AppFlow statistics.
 
-### [Appfw](appfw)
+### [Appfw](statistics\appfw)
 Application Firewall statistics.
 
-### [Appqoe](appqoe)
+### [Appqoe](statistics\appqoe)
 Application Level Quality of Experience statistics
 
-### [Audit](audit)
+### [Audit](statistics\audit)
 Audit statistics.
 
-### [Authentication](authentication)
+### [Authentication](statistics\authentication)
 Authentication statistics.
 
-### [Authorization](authorization)
+### [Authorization](statistics\authorization)
 Authorization statistics. Authorization services check which resources users are authorized to access, and grant permissions accordingly.
 
-### [Autoscale](autoscale)
+### [Autoscale](statistics\autoscale)
 AutoScale statistics.
 
-### [Basic](basic)
+### [Basic](statistics\basic)
 Basic system statistics.
 
-### [Bot](bot)
+### [Bot](statistics\bot)
 Bot Management.
 
-### [Cache](cache)
+### [Cache](statistics\cache)
 Integrated Caching statistics. The Integrated Caching feature is used to cache static and dynamic web application data.
 
-### [Cluster](cluster)
+### [Cluster](statistics\cluster)
 Cluster commands.
 
-### [Cmp](cmp)
+### [Cmp](statistics\cmp)
 Compression statistics. The system's feature for compressing HTTP responses to compression-aware browsers.
 
-### [Contentinspection](contentinspection)
+### [Contentinspection](statistics\contentinspection)
 Content Inspection
 
-### [Cr](cr)
+### [Cr](statistics\cr)
 Cache redirection statistics. The cache redirection feature can transparently redirect cacheable HTTP requests to a cache and send non-cacheable or dynamic HTTP requests to the origin server. A cache stores or caches frequently requested web content and serves such web content to a client on behalf of the origin servers, alleviating the load on the origin server farm.
 
-### [Cs](cs)
+### [Cs](statistics\cs)
 Content Switching statistics. Content Switching feature that enables you to direct traffic to servers on the basis of content.
 
-### [Dns](dns)
+### [Dns](statistics\dns)
 Domain Name Service(DNS) statistics.
 
-### [Dos](dos)
+### [Dos](statistics\dos)
 HTTP DOS protection statistics.
 
-### [Feo](feo)
+### [Feo](statistics\feo)
 Front end optimization statistics. The system's feature to optimize Web content for performance.
 
-### [Gslb](gslb)
+### [Gslb](statistics\gslb)
 Global Server Load Balancing (GSLB) statistics. GSLB feature ensures that client requests are directed to a best performing site available in a global enterprise and distributed Internet environment.
 
-### [Ha](ha)
+### [Ha](statistics\ha)
 High-availability commands.
 
-### [Ica](ica)
+### [Ica](statistics\ica)
 ICA statistics.
 
-### [Ipsec](ipsec)
+### [Ipsec](statistics\ipsec)
 IPSEC statistics.
 
-### [Ipsecalg](ipsecalg)
+### [Ipsecalg](statistics\ipsecalg)
 IPSECALG statistics.
 
-### [Lb](lb)
+### [Lb](statistics\lb)
 Load Balancing statistics. The load balancing methods manage the selection of an appropriate physical server in a server farm.
 
-### [Lldp](lldp)
+### [Lldp](statistics\lldp)
 Link Layer Discovery Protocol.
 
-### [Lsn](lsn)
+### [Lsn](statistics\lsn)
 Large Scale NAT commands
 
-### [Network](network)
+### [Network](statistics\network)
 Networking commands.
 
-### [Ns](ns)
+### [Ns](statistics\ns)
 System/Global level statistics.
 
-### [Pcp](pcp)
+### [Pcp](statistics\pcp)
 Port Control Protocol statistics.
 
-### [Pq](pq)
+### [Pq](statistics\pq)
 Priority Queuing statistics. Priority Queuing ensures that key customer web sites get the timely responses they need. System provides priority-based queuing, which provides different levels of service to customers.
 
-### [Protocol](protocol)
+### [Protocol](statistics\protocol)
 Protocol statistics.
 
-### [Qos](qos)
+### [Qos](statistics\qos)
 QoS statistics.
 
-### [Responder](responder)
+### [Responder](statistics\responder)
 Responder statistics.
 
-### [Rewrite](rewrite)
+### [Rewrite](statistics\rewrite)
 Rewrite statistics.
 
-### [Sc](sc)
+### [Sc](statistics\sc)
 SureConnect statistics. SureConnect allows the system to deliver alternate content to clients when the system is under heavy load for the original URL. The original content will be served to the client, automatically, after an estimated delay period.
 
-### [Snmp](snmp)
+### [Snmp](statistics\snmp)
 SNMP(Simple Network Management Protocol) statistics.
 
-### [Spillover](spillover)
+### [Spillover](statistics\spillover)
 Spillover policies and actions.
 
-### [Ssl](ssl)
+### [Ssl](statistics\ssl)
 SSL statistics
 
-### [Stream](stream)
+### [Stream](statistics\stream)
 Stream statistics.
 
-### [System](system)
+### [System](statistics\system)
 System statistics.
 
-### [Tm](tm)
+### [Tm](statistics\tm)
 TM session/policy statistics.
 
-### [Transform](transform)
+### [Transform](statistics\transform)
 URL Transformation statistics.
 
-### [Tunnel](tunnel)
+### [Tunnel](statistics\tunnel)
 SSL VPN Tunnel statistics.
 
-### [User](user)
+### [User](statistics\user)
 User protocol statistics.
 
-### [Videooptimization](videooptimization)
+### [Videooptimization](statistics\videooptimization)
 Video optimization feature is used to show (i) the stats of different media types that are being served by the Citrix ADC and (ii) the details of optimization applied on ABR videos
 
-### [Vpn](vpn)
+### [Vpn](statistics\vpn)
 Virtual Private Network statistics.
 
 
