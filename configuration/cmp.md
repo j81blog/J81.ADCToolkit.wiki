@@ -2,112 +2,103 @@
 ## Description
 Compression configuration. The system's feature for compressing HTTP responses to compression-aware browsers.
 
-### [Invoke-ADCGetCmpStats](compression/cmp/6ed5c98b-4666-4773-b642-19b5ed7dd659)
-Statistics for cmp.
-
-### [Invoke-ADCRenameCmpaction](compression/cmpaction/8d4e5d62-f076-4bc1-b502-ec56ce1531ca)
+### [Invoke-ADCUnsetCmpaction](configuration/compression/cmpaction/15dee477-c157-4d7b-b686-a21bec6c1d42)
 Configuration for compression action resource.
 
-### [Invoke-ADCGetCmpaction](compression/cmpaction/db31a881-973a-4e37-aada-ade074dc318f)
+### [Invoke-ADCRenameCmpaction](configuration/compression/cmpaction/213aab11-a945-4c29-87be-5da1e87512f8)
 Configuration for compression action resource.
 
-### [Invoke-ADCUnsetCmpaction](compression/cmpaction/c068fe16-3262-4f58-85a1-bbd286805430)
+### [Invoke-ADCGetCmpaction](configuration/compression/cmpaction/c71a8d6a-b10e-4eb6-bff4-af2eab18e031)
 Configuration for compression action resource.
 
-### [Invoke-ADCAddCmpaction](compression/cmpaction/6f75dccb-e86a-4633-bcb7-7446fac8cb46)
+### [Invoke-ADCAddCmpaction](configuration/compression/cmpaction/12a20dab-c646-4b0c-8eb4-4ba3516abc1d)
 Configuration for compression action resource.
 
-### [Invoke-ADCDeleteCmpaction](compression/cmpaction/bc8aedad-564c-4cef-8009-f97ec3ebc7ad)
+### [Invoke-ADCDeleteCmpaction](configuration/compression/cmpaction/84b279fa-5d98-4a70-9600-a59fac090906)
 Configuration for compression action resource.
 
-### [Invoke-ADCUpdateCmpaction](compression/cmpaction/f159073c-ac5a-4cfd-b859-875150b719ab)
+### [Invoke-ADCUpdateCmpaction](configuration/compression/cmpaction/da97a1aa-1144-4370-b42d-55de4fcb9021)
 Configuration for compression action resource.
 
-### [Invoke-ADCGetCmpglobalbinding](compression/cmpglobal_binding/970388ed-5685-40e3-9138-cbc4c8274e2d)
+### [Invoke-ADCGetCmpglobalbinding](configuration/compression/cmpglobal_binding/58cca6b9-ce85-4971-b80c-ce2a2767555e)
 Binding object which returns the resources bound to cmpglobal.
 
-### [Invoke-ADCGetCmpglobalcmppolicybinding](compression/cmpglobal_cmppolicy_binding/9c87e827-5460-40c9-bc4f-d874fe3aed75)
+### [Invoke-ADCGetCmpglobalcmppolicybinding](configuration/compression/cmpglobal_cmppolicy_binding/f6b81294-f7df-4fdb-8b7e-1535f1ef9bca)
 Binding object showing the cmppolicy that can be bound to cmpglobal.
 
-### [Invoke-ADCAddCmpglobalcmppolicybinding](compression/cmpglobal_cmppolicy_binding/e40185ad-1af5-47ce-93a9-3deee008480e)
+### [Invoke-ADCDeleteCmpglobalcmppolicybinding](configuration/compression/cmpglobal_cmppolicy_binding/8e554868-4c11-4041-87ef-50d4b3fb6d56)
 Binding object showing the cmppolicy that can be bound to cmpglobal.
 
-### [Invoke-ADCDeleteCmpglobalcmppolicybinding](compression/cmpglobal_cmppolicy_binding/13c32659-992d-4fb8-9255-9c5c74bae4a0)
+### [Invoke-ADCAddCmpglobalcmppolicybinding](configuration/compression/cmpglobal_cmppolicy_binding/935b2070-5251-40c0-b363-bd5769d23a70)
 Binding object showing the cmppolicy that can be bound to cmpglobal.
 
-### [Invoke-ADCGetCmpparameter](compression/cmpparameter/8862c415-b703-4593-a747-4896e7676606)
+### [Invoke-ADCGetCmpparameter](configuration/compression/cmpparameter/80bb8742-4f8c-41dd-9ac8-8196599d4829)
 Configuration for CMP parameter resource.
 
-### [Invoke-ADCUpdateCmpparameter](compression/cmpparameter/a83290bc-b787-44db-9854-259ad744f3b4)
+### [Invoke-ADCUnsetCmpparameter](configuration/compression/cmpparameter/60e45a98-1361-4f10-a160-9c01c64ed150)
 Configuration for CMP parameter resource.
 
-### [Invoke-ADCUnsetCmpparameter](compression/cmpparameter/100abf73-f7da-484c-88a8-6b0794145348)
+### [Invoke-ADCUpdateCmpparameter](configuration/compression/cmpparameter/b72cfeff-e2a0-4896-89c0-df22ad28d56f)
 Configuration for CMP parameter resource.
 
-### [Invoke-ADCGetCmppolicy](compression/cmppolicy/31b491bd-b2e4-4902-801b-622ddc993e14)
+### [Invoke-ADCRenameCmppolicy](configuration/compression/cmppolicy/71bfe0b9-c603-463e-a6c5-cc18c2b2c3c5)
 Configuration for compression policy resource.
 
-### [Invoke-ADCGetCmppolicyStats](compression/cmppolicy/526141d8-8fb0-4a30-bec4-ae84eb524141)
-Statistics for compression policy resource.
-
-### [Invoke-ADCRenameCmppolicy](compression/cmppolicy/c692173e-ae43-4d0d-a6af-f8739cf41a4d)
+### [Invoke-ADCGetCmppolicy](configuration/compression/cmppolicy/795674a2-efff-436b-9284-8882b7179a3d)
 Configuration for compression policy resource.
 
-### [Invoke-ADCDeleteCmppolicy](compression/cmppolicy/8a61563d-a812-4dc8-bc1f-09ccba25196b)
+### [Invoke-ADCUpdateCmppolicy](configuration/compression/cmppolicy/bbc5ee26-22a0-4730-a4a6-425648626180)
 Configuration for compression policy resource.
 
-### [Invoke-ADCAddCmppolicy](compression/cmppolicy/026f7fc2-0dcd-4085-988f-50d6f3596822)
+### [Invoke-ADCAddCmppolicy](configuration/compression/cmppolicy/9b58f6d4-9501-487c-b770-2fb25b05bef2)
 Configuration for compression policy resource.
 
-### [Invoke-ADCUpdateCmppolicy](compression/cmppolicy/ca2f496f-35ac-448b-8098-1f39af0e1bd5)
+### [Invoke-ADCDeleteCmppolicy](configuration/compression/cmppolicy/2739d20e-e86f-4556-9b3b-69e9e9ff5dec)
 Configuration for compression policy resource.
 
-### [Invoke-ADCGetCmppolicybinding](compression/cmppolicy_binding/c452087d-71e7-4732-a014-ba6b8915e325)
+### [Invoke-ADCGetCmppolicybinding](configuration/compression/cmppolicy_binding/f48e6462-b9cc-4569-9484-62b8275bf14f)
 Binding object which returns the resources bound to cmppolicy.
 
-### [Invoke-ADCGetCmppolicycmpglobalbinding](compression/cmppolicy_cmpglobal_binding/27994d6d-251d-494f-9240-33ab65295514)
+### [Invoke-ADCGetCmppolicycmpglobalbinding](configuration/compression/cmppolicy_cmpglobal_binding/4b8a3996-4d78-4ac4-91cf-4589a8290179)
 Binding object showing the cmpglobal that can be bound to cmppolicy.
 
-### [Invoke-ADCGetCmppolicycmppolicylabelbinding](compression/cmppolicy_cmppolicylabel_binding/d29f044c-c406-407c-bbdf-2f9f7a0c2091)
+### [Invoke-ADCGetCmppolicycmppolicylabelbinding](configuration/compression/cmppolicy_cmppolicylabel_binding/c92f4121-a258-41d2-add0-129cb45ac4e4)
 Binding object showing the cmppolicylabel that can be bound to cmppolicy.
 
-### [Invoke-ADCGetCmppolicycrvserverbinding](compression/cmppolicy_crvserver_binding/c5cb421a-99fc-44ab-9fc9-3cb875170320)
+### [Invoke-ADCGetCmppolicycrvserverbinding](configuration/compression/cmppolicy_crvserver_binding/12d43df6-db0b-4098-8dd8-4fd0048bbad9)
 Binding object showing the crvserver that can be bound to cmppolicy.
 
-### [Invoke-ADCGetCmppolicycsvserverbinding](compression/cmppolicy_csvserver_binding/2c2c127f-5cce-492a-9f67-17b0c6b8a717)
+### [Invoke-ADCGetCmppolicycsvserverbinding](configuration/compression/cmppolicy_csvserver_binding/1380a8e6-7e5d-4c88-82c5-6ef700ccfe7e)
 Binding object showing the csvserver that can be bound to cmppolicy.
 
-### [Invoke-ADCGetCmppolicylbvserverbinding](compression/cmppolicy_lbvserver_binding/f437ecd1-e3ec-4115-ba3a-5d83052a0cda)
+### [Invoke-ADCGetCmppolicylbvserverbinding](configuration/compression/cmppolicy_lbvserver_binding/84e1e632-b947-414d-a0e8-88c6a7f0d1e3)
 Binding object showing the lbvserver that can be bound to cmppolicy.
 
-### [Invoke-ADCGetCmppolicylabelStats](compression/cmppolicylabel/caecdbf7-0110-43a1-bd4a-1460d18719d6)
-Statistics for compression policy label resource.
-
-### [Invoke-ADCDeleteCmppolicylabel](compression/cmppolicylabel/51738fb2-4a85-4e0c-8b47-9874540a3172)
+### [Invoke-ADCDeleteCmppolicylabel](configuration/compression/cmppolicylabel/8c2caa1a-b86d-46a6-ab21-69f78c06c433)
 Configuration for compression policy label resource.
 
-### [Invoke-ADCRenameCmppolicylabel](compression/cmppolicylabel/bdda3f11-12b3-440d-8f07-ee6eaa95a5aa)
+### [Invoke-ADCRenameCmppolicylabel](configuration/compression/cmppolicylabel/d7620313-ce7d-4316-a8cb-e46746cd4296)
 Configuration for compression policy label resource.
 
-### [Invoke-ADCGetCmppolicylabel](compression/cmppolicylabel/08061652-a2cb-499c-b57b-33292d9f1ce8)
+### [Invoke-ADCAddCmppolicylabel](configuration/compression/cmppolicylabel/b8f3a0dd-3705-4147-b122-52aa0656e36e)
 Configuration for compression policy label resource.
 
-### [Invoke-ADCAddCmppolicylabel](compression/cmppolicylabel/cbaaa746-a130-4e7d-ae1e-a79f5f5e3abe)
+### [Invoke-ADCGetCmppolicylabel](configuration/compression/cmppolicylabel/7c85cca9-546d-46fe-a969-f7ebd1b8a9fb)
 Configuration for compression policy label resource.
 
-### [Invoke-ADCGetCmppolicylabelbinding](compression/cmppolicylabel_binding/8239780e-70bd-467f-9103-d711d1de185b)
+### [Invoke-ADCGetCmppolicylabelbinding](configuration/compression/cmppolicylabel_binding/601d3ba6-6369-488c-9251-d10ea57e8792)
 Binding object which returns the resources bound to cmppolicylabel.
 
-### [Invoke-ADCDeleteCmppolicylabelcmppolicybinding](compression/cmppolicylabel_cmppolicy_binding/b836c2e9-aee7-47a8-9040-a53eba94c81e)
+### [Invoke-ADCDeleteCmppolicylabelcmppolicybinding](configuration/compression/cmppolicylabel_cmppolicy_binding/04dfee57-e42e-4086-beb0-a6c6e52eeee6)
 Binding object showing the cmppolicy that can be bound to cmppolicylabel.
 
-### [Invoke-ADCAddCmppolicylabelcmppolicybinding](compression/cmppolicylabel_cmppolicy_binding/a5edb778-a049-4936-a5db-cff2269852a2)
+### [Invoke-ADCGetCmppolicylabelcmppolicybinding](configuration/compression/cmppolicylabel_cmppolicy_binding/3ea33c75-a15d-455c-a938-036783d02013)
 Binding object showing the cmppolicy that can be bound to cmppolicylabel.
 
-### [Invoke-ADCGetCmppolicylabelcmppolicybinding](compression/cmppolicylabel_cmppolicy_binding/fe50e0db-23b6-42dc-ac0a-63c7180caf3d)
+### [Invoke-ADCAddCmppolicylabelcmppolicybinding](configuration/compression/cmppolicylabel_cmppolicy_binding/1fd24ae0-dac1-4b23-9fa4-05ff130fbb94)
 Binding object showing the cmppolicy that can be bound to cmppolicylabel.
 
-### [Invoke-ADCGetCmppolicylabelpolicybindingbinding](compression/cmppolicylabel_policybinding_binding/b4687a57-7d37-419f-8edf-abdc7297434e)
+### [Invoke-ADCGetCmppolicylabelpolicybindingbinding](configuration/compression/cmppolicylabel_policybinding_binding/0fc00032-ff73-435c-a2ea-bcb84dfe82e8)
 Binding object showing the policybinding that can be bound to cmppolicylabel.
 
 

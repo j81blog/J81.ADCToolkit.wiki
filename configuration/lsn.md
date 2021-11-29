@@ -2,382 +2,367 @@
 ## Description
 Large Scale NAT commands
 
-### [Invoke-ADCGetLsnStats](lsn/lsn/69347cab-3867-47e3-b99b-c8c55cc6c462)
-Statistics for lsn.
-
-### [Invoke-ADCGetLsnappsattributes](lsn/lsnappsattributes/702f7bed-04a5-4e52-8fce-26768ae7f8ed)
+### [Invoke-ADCUnsetLsnappsattributes](configuration/lsn/lsnappsattributes/62de5274-315c-432c-8ade-7eebe1816bc8)
 Configuration for LSN Application Attributes resource.
 
-### [Invoke-ADCAddLsnappsattributes](lsn/lsnappsattributes/4488fac7-ef58-4e2e-94e0-1feeb516264e)
+### [Invoke-ADCGetLsnappsattributes](configuration/lsn/lsnappsattributes/c16c5dd2-0c4d-41a8-b287-1f9a4063055c)
 Configuration for LSN Application Attributes resource.
 
-### [Invoke-ADCUnsetLsnappsattributes](lsn/lsnappsattributes/0fd3c933-da98-4e6f-8e41-f2f9570f5fa4)
+### [Invoke-ADCUpdateLsnappsattributes](configuration/lsn/lsnappsattributes/8de37e2c-301c-491c-807a-06a08b8cd8c4)
 Configuration for LSN Application Attributes resource.
 
-### [Invoke-ADCDeleteLsnappsattributes](lsn/lsnappsattributes/8980700e-f794-4416-ac39-6a516fa14216)
+### [Invoke-ADCAddLsnappsattributes](configuration/lsn/lsnappsattributes/c22ef1dd-6052-4649-8c27-bac904e3f752)
 Configuration for LSN Application Attributes resource.
 
-### [Invoke-ADCUpdateLsnappsattributes](lsn/lsnappsattributes/f7692fa5-f6a0-45b4-bf76-c36cb242b47f)
+### [Invoke-ADCDeleteLsnappsattributes](configuration/lsn/lsnappsattributes/186fcaab-447b-4330-9e19-1839c7df6f96)
 Configuration for LSN Application Attributes resource.
 
-### [Invoke-ADCGetLsnappsprofile](lsn/lsnappsprofile/45a093a0-fb00-420c-baf9-1fc8d6dc7ba7)
+### [Invoke-ADCUnsetLsnappsprofile](configuration/lsn/lsnappsprofile/772d78c3-c600-4d95-bcea-e88dd6acac7e)
 Configuration for LSN Application Profile resource.
 
-### [Invoke-ADCAddLsnappsprofile](lsn/lsnappsprofile/619fd490-4de2-4587-af69-75e05e71ebb7)
+### [Invoke-ADCGetLsnappsprofile](configuration/lsn/lsnappsprofile/cb6960a6-2bfb-4528-9ae3-108371d70c2c)
 Configuration for LSN Application Profile resource.
 
-### [Invoke-ADCUnsetLsnappsprofile](lsn/lsnappsprofile/1b3e9627-2557-4fac-85b6-8625b8b8928a)
+### [Invoke-ADCUpdateLsnappsprofile](configuration/lsn/lsnappsprofile/08bb79ac-9906-4cd7-9eee-f6718e16a9a2)
 Configuration for LSN Application Profile resource.
 
-### [Invoke-ADCDeleteLsnappsprofile](lsn/lsnappsprofile/c067a76f-dc45-4f23-9577-7d9415786a79)
+### [Invoke-ADCAddLsnappsprofile](configuration/lsn/lsnappsprofile/8bfe0952-f246-40a7-8166-9b56c6806405)
 Configuration for LSN Application Profile resource.
 
-### [Invoke-ADCUpdateLsnappsprofile](lsn/lsnappsprofile/2f056190-c3cb-48e8-b57c-c9577f715677)
+### [Invoke-ADCDeleteLsnappsprofile](configuration/lsn/lsnappsprofile/9e93b194-b382-4d9f-a116-bc2a4491d1ab)
 Configuration for LSN Application Profile resource.
 
-### [Invoke-ADCGetLsnappsprofilebinding](lsn/lsnappsprofile_binding/b0ca18fc-8f81-4c2c-8349-9e6e597a27e2)
+### [Invoke-ADCGetLsnappsprofilebinding](configuration/lsn/lsnappsprofile_binding/7aa789f3-a6fe-4591-9fb6-c0bbdc5b3897)
 Binding object which returns the resources bound to lsnappsprofile.
 
-### [Invoke-ADCDeleteLsnappsprofilelsnappsattributesbinding](lsn/lsnappsprofile_lsnappsattributes_binding/9f077153-822b-4798-83c2-e5beefa1f238)
+### [Invoke-ADCGetLsnappsprofilelsnappsattributesbinding](configuration/lsn/lsnappsprofile_lsnappsattributes_binding/43ec3fa5-a982-4895-b167-be1c2024a5a2)
 Binding object showing the lsnappsattributes that can be bound to lsnappsprofile.
 
-### [Invoke-ADCGetLsnappsprofilelsnappsattributesbinding](lsn/lsnappsprofile_lsnappsattributes_binding/a98f68c4-841f-4d8b-9853-7ca946c16d3f)
+### [Invoke-ADCDeleteLsnappsprofilelsnappsattributesbinding](configuration/lsn/lsnappsprofile_lsnappsattributes_binding/3128caf0-d87d-49e7-b0d4-aad77ce48f46)
 Binding object showing the lsnappsattributes that can be bound to lsnappsprofile.
 
-### [Invoke-ADCAddLsnappsprofilelsnappsattributesbinding](lsn/lsnappsprofile_lsnappsattributes_binding/f03fc4fb-8e5a-4842-8500-c5724658ce10)
+### [Invoke-ADCAddLsnappsprofilelsnappsattributesbinding](configuration/lsn/lsnappsprofile_lsnappsattributes_binding/44d0974a-7503-4d8a-be5f-6e86762015ca)
 Binding object showing the lsnappsattributes that can be bound to lsnappsprofile.
 
-### [Invoke-ADCGetLsnappsprofileportbinding](lsn/lsnappsprofile_port_binding/c47a6419-1a01-4cc1-89f7-5b3bc50e9e61)
+### [Invoke-ADCGetLsnappsprofileportbinding](configuration/lsn/lsnappsprofile_port_binding/8f51f45e-e572-4ede-9286-74fa4393fee8)
 Binding object showing the port that can be bound to lsnappsprofile.
 
-### [Invoke-ADCAddLsnappsprofileportbinding](lsn/lsnappsprofile_port_binding/85f7f55c-74a2-4496-a5d5-dfbc3932dff9)
+### [Invoke-ADCDeleteLsnappsprofileportbinding](configuration/lsn/lsnappsprofile_port_binding/191830a8-0c62-47f4-9f50-8ae3a7f5122c)
 Binding object showing the port that can be bound to lsnappsprofile.
 
-### [Invoke-ADCDeleteLsnappsprofileportbinding](lsn/lsnappsprofile_port_binding/5507cce8-a4ab-4ede-9232-0e357a8dfcd6)
+### [Invoke-ADCAddLsnappsprofileportbinding](configuration/lsn/lsnappsprofile_port_binding/fc78ec9a-9a26-422e-bb74-d4fd4e6b3583)
 Binding object showing the port that can be bound to lsnappsprofile.
 
-### [Invoke-ADCAddLsnclient](lsn/lsnclient/9089ad49-97d6-4e7f-87e5-714d1ea29e0c)
+### [Invoke-ADCGetLsnclient](configuration/lsn/lsnclient/bf35b828-cacf-47ec-9d4f-b42b876f0457)
 Configuration for lsn client resource.
 
-### [Invoke-ADCGetLsnclient](lsn/lsnclient/2506f9be-486c-4e8c-ac6b-ed159b94490b)
+### [Invoke-ADCDeleteLsnclient](configuration/lsn/lsnclient/2cadf89d-d35d-48c8-b571-1023b5a06fc1)
 Configuration for lsn client resource.
 
-### [Invoke-ADCDeleteLsnclient](lsn/lsnclient/2931480d-970e-47f5-a95f-cae2cf7b45e2)
+### [Invoke-ADCAddLsnclient](configuration/lsn/lsnclient/22bc4264-964e-438b-9483-549782ccfba4)
 Configuration for lsn client resource.
 
-### [Invoke-ADCGetLsnclientbinding](lsn/lsnclient_binding/edd0e2b9-51b8-47f8-8a1a-e78b8560b33f)
+### [Invoke-ADCGetLsnclientbinding](configuration/lsn/lsnclient_binding/5a1decd2-7b42-4df1-9945-8a503e3a4030)
 Binding object which returns the resources bound to lsnclient.
 
-### [Invoke-ADCDeleteLsnclientnetworkbinding](lsn/lsnclient_network_binding/9ef5dd70-5ccd-4643-8b4e-766e830f15bd)
+### [Invoke-ADCAddLsnclientnetworkbinding](configuration/lsn/lsnclient_network_binding/e827d1af-b05d-4aaa-aaee-bb06617e9a64)
 Binding object showing the network that can be bound to lsnclient.
 
-### [Invoke-ADCGetLsnclientnetworkbinding](lsn/lsnclient_network_binding/e9ced2cd-91fc-45fc-9779-d68cd35ff973)
+### [Invoke-ADCDeleteLsnclientnetworkbinding](configuration/lsn/lsnclient_network_binding/552808f3-009c-4032-ac97-eda0829f1e5c)
 Binding object showing the network that can be bound to lsnclient.
 
-### [Invoke-ADCAddLsnclientnetworkbinding](lsn/lsnclient_network_binding/983de587-1eb8-433b-85df-a47bd0930d3c)
+### [Invoke-ADCGetLsnclientnetworkbinding](configuration/lsn/lsnclient_network_binding/350d5540-2aae-44dc-b4b5-4f5b82d71613)
 Binding object showing the network that can be bound to lsnclient.
 
-### [Invoke-ADCDeleteLsnclientnetwork6binding](lsn/lsnclient_network6_binding/7061e9a5-5520-4736-861c-3f1b2bed9bd7)
+### [Invoke-ADCAddLsnclientnetwork6binding](configuration/lsn/lsnclient_network6_binding/e9124f9b-7286-4aef-ac05-5da2673c7753)
 Binding object showing the network6 that can be bound to lsnclient.
 
-### [Invoke-ADCAddLsnclientnetwork6binding](lsn/lsnclient_network6_binding/773c65c1-b934-426a-a0b3-a85bba2685dd)
+### [Invoke-ADCDeleteLsnclientnetwork6binding](configuration/lsn/lsnclient_network6_binding/c9368e05-206c-487e-8ba5-5828ab339378)
 Binding object showing the network6 that can be bound to lsnclient.
 
-### [Invoke-ADCGetLsnclientnetwork6binding](lsn/lsnclient_network6_binding/04815fbc-8264-4d45-8edc-4576e8ae1e7f)
+### [Invoke-ADCGetLsnclientnetwork6binding](configuration/lsn/lsnclient_network6_binding/2d15d14a-f127-4349-b350-676a7bfdc9b1)
 Binding object showing the network6 that can be bound to lsnclient.
 
-### [Invoke-ADCDeleteLsnclientnsaclbinding](lsn/lsnclient_nsacl_binding/444d012b-bb90-4184-a480-8edfd45ca721)
+### [Invoke-ADCAddLsnclientnsaclbinding](configuration/lsn/lsnclient_nsacl_binding/bdb3f690-2211-4ab9-b08c-84a08038a7ed)
 Binding object showing the nsacl that can be bound to lsnclient.
 
-### [Invoke-ADCGetLsnclientnsaclbinding](lsn/lsnclient_nsacl_binding/1f409531-58bd-4e16-861e-1fba387cd106)
+### [Invoke-ADCDeleteLsnclientnsaclbinding](configuration/lsn/lsnclient_nsacl_binding/65db5272-8eaf-4ec5-8eaa-09ba848072aa)
 Binding object showing the nsacl that can be bound to lsnclient.
 
-### [Invoke-ADCAddLsnclientnsaclbinding](lsn/lsnclient_nsacl_binding/2ccd2fd8-b768-402e-834b-9bc552005b18)
+### [Invoke-ADCGetLsnclientnsaclbinding](configuration/lsn/lsnclient_nsacl_binding/066798d4-4b02-4932-ab5b-7eb96bd192ed)
 Binding object showing the nsacl that can be bound to lsnclient.
 
-### [Invoke-ADCAddLsnclientnsacl6binding](lsn/lsnclient_nsacl6_binding/7d32124b-048e-49ef-84df-e09d755ec319)
+### [Invoke-ADCAddLsnclientnsacl6binding](configuration/lsn/lsnclient_nsacl6_binding/e4b7ba1a-a19e-4782-bf57-de2a7ee87908)
 Binding object showing the nsacl6 that can be bound to lsnclient.
 
-### [Invoke-ADCDeleteLsnclientnsacl6binding](lsn/lsnclient_nsacl6_binding/e67bdd77-af22-4271-8e15-7be96dfa71ad)
+### [Invoke-ADCDeleteLsnclientnsacl6binding](configuration/lsn/lsnclient_nsacl6_binding/b01a4703-6dee-4406-9bb5-a0d7312eb6e2)
 Binding object showing the nsacl6 that can be bound to lsnclient.
 
-### [Invoke-ADCGetLsnclientnsacl6binding](lsn/lsnclient_nsacl6_binding/fec38370-6f8d-4576-aa36-f40ec66b4311)
+### [Invoke-ADCGetLsnclientnsacl6binding](configuration/lsn/lsnclient_nsacl6_binding/682b435d-395b-48dd-be2b-f062b4098635)
 Binding object showing the nsacl6 that can be bound to lsnclient.
 
-### [Invoke-ADCGetLsndeterministicnat](lsn/lsndeterministicnat/e56c13f1-d919-41e5-8088-3cb7999467b7)
+### [Invoke-ADCGetLsndeterministicnat](configuration/lsn/lsndeterministicnat/4a2f859c-d720-43ea-8a85-7a3a2fa09d3d)
 Configuration for deterministic NAT resource.
 
-### [Invoke-ADCGetLsndsliteStats](lsn/lsndslite/20855c75-2c1a-4d0e-93f4-0860d093e397)
-Read/write properties
-
-### [Invoke-ADCGetLsngroupStats](lsn/lsngroup/798181d2-fc02-4108-902c-0c93a1f94b05)
-Statistics for LSN group resource.
-
-### [Invoke-ADCAddLsngroup](lsn/lsngroup/f11c5abc-5b4c-483c-b640-44d3078a1ff6)
+### [Invoke-ADCUnsetLsngroup](configuration/lsn/lsngroup/ac452078-f473-40fb-9a3e-30087ad99609)
 Configuration for LSN group resource.
 
-### [Invoke-ADCGetLsngroup](lsn/lsngroup/b198dc5f-783b-4fab-ae49-f419649ad95b)
+### [Invoke-ADCGetLsngroup](configuration/lsn/lsngroup/05758b38-675e-4afb-97b4-215ee2855dfd)
 Configuration for LSN group resource.
 
-### [Invoke-ADCUnsetLsngroup](lsn/lsngroup/c2e419e9-7a76-4180-9f33-d64d34fc8444)
+### [Invoke-ADCUpdateLsngroup](configuration/lsn/lsngroup/bab7e2f1-a4ed-4927-a970-4b29ee3a62ca)
 Configuration for LSN group resource.
 
-### [Invoke-ADCUpdateLsngroup](lsn/lsngroup/d9cc65ba-5453-4606-b49a-2f2612545664)
+### [Invoke-ADCAddLsngroup](configuration/lsn/lsngroup/82ff49cf-7597-4b2a-bfa6-f59267d2b270)
 Configuration for LSN group resource.
 
-### [Invoke-ADCDeleteLsngroup](lsn/lsngroup/10a44f9d-5ea3-4840-b104-e9d42029dc2b)
+### [Invoke-ADCDeleteLsngroup](configuration/lsn/lsngroup/65e97463-582d-45f8-ac20-da40c3cba1f8)
 Configuration for LSN group resource.
 
-### [Invoke-ADCGetLsngroupbinding](lsn/lsngroup_binding/0c6e71de-3684-48f0-adc3-f9044b4e3eb7)
+### [Invoke-ADCGetLsngroupbinding](configuration/lsn/lsngroup_binding/6afc46be-a07f-4821-8634-201d91deeccd)
 Binding object which returns the resources bound to lsngroup.
 
-### [Invoke-ADCDeleteLsngroupipsecalgprofilebinding](lsn/lsngroup_ipsecalgprofile_binding/9f20f090-1609-4c8e-bdca-d67597e4fba0)
+### [Invoke-ADCGetLsngroupipsecalgprofilebinding](configuration/lsn/lsngroup_ipsecalgprofile_binding/6e050ec6-116a-4e56-abef-7f8e7665c1b0)
 Binding object showing the ipsecalgprofile that can be bound to lsngroup.
 
-### [Invoke-ADCAddLsngroupipsecalgprofilebinding](lsn/lsngroup_ipsecalgprofile_binding/3b35a0cb-ea0f-4607-8176-a7f463455081)
+### [Invoke-ADCDeleteLsngroupipsecalgprofilebinding](configuration/lsn/lsngroup_ipsecalgprofile_binding/e0b71a25-b95f-4050-bc94-a604af16da4c)
 Binding object showing the ipsecalgprofile that can be bound to lsngroup.
 
-### [Invoke-ADCGetLsngroupipsecalgprofilebinding](lsn/lsngroup_ipsecalgprofile_binding/a94fcbc9-c185-4bba-bba3-c4248999395c)
+### [Invoke-ADCAddLsngroupipsecalgprofilebinding](configuration/lsn/lsngroup_ipsecalgprofile_binding/c369bf02-6849-472b-a112-9c3579de07b4)
 Binding object showing the ipsecalgprofile that can be bound to lsngroup.
 
-### [Invoke-ADCAddLsngrouplsnappsprofilebinding](lsn/lsngroup_lsnappsprofile_binding/3220efc1-04eb-4097-9a78-a2b5dd060383)
+### [Invoke-ADCGetLsngrouplsnappsprofilebinding](configuration/lsn/lsngroup_lsnappsprofile_binding/7f8334b4-1aa2-4b90-8f33-e43fd7cd9a68)
 Binding object showing the lsnappsprofile that can be bound to lsngroup.
 
-### [Invoke-ADCGetLsngrouplsnappsprofilebinding](lsn/lsngroup_lsnappsprofile_binding/84fe0ec5-8bf0-43bb-91d7-9a4a72a1b59b)
+### [Invoke-ADCDeleteLsngrouplsnappsprofilebinding](configuration/lsn/lsngroup_lsnappsprofile_binding/41f33864-1892-4a92-a408-79401bf426a2)
 Binding object showing the lsnappsprofile that can be bound to lsngroup.
 
-### [Invoke-ADCDeleteLsngrouplsnappsprofilebinding](lsn/lsngroup_lsnappsprofile_binding/5f4181f4-be86-467f-a104-8d5a70dcfb18)
+### [Invoke-ADCAddLsngrouplsnappsprofilebinding](configuration/lsn/lsngroup_lsnappsprofile_binding/f3b114d2-b2bf-4cea-963e-470b54655bcd)
 Binding object showing the lsnappsprofile that can be bound to lsngroup.
 
-### [Invoke-ADCDeleteLsngrouplsnhttphdrlogprofilebinding](lsn/lsngroup_lsnhttphdrlogprofile_binding/f4426b9f-025f-4a61-b777-c0b068579e7a)
+### [Invoke-ADCGetLsngrouplsnhttphdrlogprofilebinding](configuration/lsn/lsngroup_lsnhttphdrlogprofile_binding/c91ad4e1-9e06-4dcf-8cac-e10ff0aaf7aa)
 Binding object showing the lsnhttphdrlogprofile that can be bound to lsngroup.
 
-### [Invoke-ADCGetLsngrouplsnhttphdrlogprofilebinding](lsn/lsngroup_lsnhttphdrlogprofile_binding/19e222d2-febd-4199-a482-d4c8f91faa82)
+### [Invoke-ADCDeleteLsngrouplsnhttphdrlogprofilebinding](configuration/lsn/lsngroup_lsnhttphdrlogprofile_binding/7239d378-8f0f-4db2-956e-4c29a69339cd)
 Binding object showing the lsnhttphdrlogprofile that can be bound to lsngroup.
 
-### [Invoke-ADCAddLsngrouplsnhttphdrlogprofilebinding](lsn/lsngroup_lsnhttphdrlogprofile_binding/654929e9-f392-420c-a82c-fc5f534ed520)
+### [Invoke-ADCAddLsngrouplsnhttphdrlogprofilebinding](configuration/lsn/lsngroup_lsnhttphdrlogprofile_binding/75aa365e-7447-44e1-995f-79e21224a8e7)
 Binding object showing the lsnhttphdrlogprofile that can be bound to lsngroup.
 
-### [Invoke-ADCAddLsngrouplsnlogprofilebinding](lsn/lsngroup_lsnlogprofile_binding/baf476e5-3677-43f5-a338-ab5f8682fb79)
+### [Invoke-ADCGetLsngrouplsnlogprofilebinding](configuration/lsn/lsngroup_lsnlogprofile_binding/15a5f428-5c70-439b-9527-710048e27d5e)
 Binding object showing the lsnlogprofile that can be bound to lsngroup.
 
-### [Invoke-ADCGetLsngrouplsnlogprofilebinding](lsn/lsngroup_lsnlogprofile_binding/c7a0a594-c105-4eeb-991c-4de5b4d21fdb)
+### [Invoke-ADCDeleteLsngrouplsnlogprofilebinding](configuration/lsn/lsngroup_lsnlogprofile_binding/0b461273-8334-44c8-b2be-bff502e778c3)
 Binding object showing the lsnlogprofile that can be bound to lsngroup.
 
-### [Invoke-ADCDeleteLsngrouplsnlogprofilebinding](lsn/lsngroup_lsnlogprofile_binding/c3fd211c-b896-4bd8-8899-e9acfc00245c)
+### [Invoke-ADCAddLsngrouplsnlogprofilebinding](configuration/lsn/lsngroup_lsnlogprofile_binding/4ba3686a-cab8-4573-9485-04e5d643b660)
 Binding object showing the lsnlogprofile that can be bound to lsngroup.
 
-### [Invoke-ADCDeleteLsngrouplsnpoolbinding](lsn/lsngroup_lsnpool_binding/c3917a39-9b99-4b59-9129-4b5b3ac06581)
+### [Invoke-ADCGetLsngrouplsnpoolbinding](configuration/lsn/lsngroup_lsnpool_binding/b5290591-ef55-4f88-9150-ee22282f958d)
 Binding object showing the lsnpool that can be bound to lsngroup.
 
-### [Invoke-ADCAddLsngrouplsnpoolbinding](lsn/lsngroup_lsnpool_binding/17996ce5-4cd8-4e39-aa57-bd1acec2b117)
+### [Invoke-ADCDeleteLsngrouplsnpoolbinding](configuration/lsn/lsngroup_lsnpool_binding/e851bb7e-952d-4d5f-9f34-9c09444e95c3)
 Binding object showing the lsnpool that can be bound to lsngroup.
 
-### [Invoke-ADCGetLsngrouplsnpoolbinding](lsn/lsngroup_lsnpool_binding/0495d05e-afce-486b-bf0c-a0db9d794a6f)
+### [Invoke-ADCAddLsngrouplsnpoolbinding](configuration/lsn/lsngroup_lsnpool_binding/a3dcb312-956a-4ce6-af6e-da0a14f38403)
 Binding object showing the lsnpool that can be bound to lsngroup.
 
-### [Invoke-ADCDeleteLsngrouplsnrtspalgprofilebinding](lsn/lsngroup_lsnrtspalgprofile_binding/6fbf93fd-9ffc-4ae6-9900-38f61bbab960)
+### [Invoke-ADCGetLsngrouplsnrtspalgprofilebinding](configuration/lsn/lsngroup_lsnrtspalgprofile_binding/959f6571-c9e8-4a35-95f9-6e33c70307c6)
 Binding object showing the lsnrtspalgprofile that can be bound to lsngroup.
 
-### [Invoke-ADCAddLsngrouplsnrtspalgprofilebinding](lsn/lsngroup_lsnrtspalgprofile_binding/59c278cb-783d-47c8-b998-269f1abd0914)
+### [Invoke-ADCDeleteLsngrouplsnrtspalgprofilebinding](configuration/lsn/lsngroup_lsnrtspalgprofile_binding/b709ca53-81ca-49a9-8fff-800acb0bb68c)
 Binding object showing the lsnrtspalgprofile that can be bound to lsngroup.
 
-### [Invoke-ADCGetLsngrouplsnrtspalgprofilebinding](lsn/lsngroup_lsnrtspalgprofile_binding/13628a32-6378-43dc-b01d-9e36dfe70302)
+### [Invoke-ADCAddLsngrouplsnrtspalgprofilebinding](configuration/lsn/lsngroup_lsnrtspalgprofile_binding/edba7e15-b490-4057-b77d-bdda59f8e718)
 Binding object showing the lsnrtspalgprofile that can be bound to lsngroup.
 
-### [Invoke-ADCAddLsngrouplsnsipalgprofilebinding](lsn/lsngroup_lsnsipalgprofile_binding/0f8f960e-19ff-4b36-bc9c-86152495a56e)
+### [Invoke-ADCGetLsngrouplsnsipalgprofilebinding](configuration/lsn/lsngroup_lsnsipalgprofile_binding/069e5034-fe32-48ae-9c95-3ea77613e900)
 Binding object showing the lsnsipalgprofile that can be bound to lsngroup.
 
-### [Invoke-ADCGetLsngrouplsnsipalgprofilebinding](lsn/lsngroup_lsnsipalgprofile_binding/2000c87b-b22c-4eb5-9888-ca3cbf78f72c)
+### [Invoke-ADCDeleteLsngrouplsnsipalgprofilebinding](configuration/lsn/lsngroup_lsnsipalgprofile_binding/5146d4a9-7e84-4cab-ba4d-521c196a2cef)
 Binding object showing the lsnsipalgprofile that can be bound to lsngroup.
 
-### [Invoke-ADCDeleteLsngrouplsnsipalgprofilebinding](lsn/lsngroup_lsnsipalgprofile_binding/aeb88466-4c66-473a-84d7-6c299a1904e7)
+### [Invoke-ADCAddLsngrouplsnsipalgprofilebinding](configuration/lsn/lsngroup_lsnsipalgprofile_binding/bedc8fef-f1b7-4008-9197-28949b314fbb)
 Binding object showing the lsnsipalgprofile that can be bound to lsngroup.
 
-### [Invoke-ADCDeleteLsngrouplsntransportprofilebinding](lsn/lsngroup_lsntransportprofile_binding/18b912d5-0430-48be-bde6-ddf064efef11)
+### [Invoke-ADCGetLsngrouplsntransportprofilebinding](configuration/lsn/lsngroup_lsntransportprofile_binding/811e7339-72eb-4e57-9cd3-d246fd4b0f37)
 Binding object showing the lsntransportprofile that can be bound to lsngroup.
 
-### [Invoke-ADCGetLsngrouplsntransportprofilebinding](lsn/lsngroup_lsntransportprofile_binding/0f373b1e-161a-45ad-8a72-4784a9b88664)
+### [Invoke-ADCDeleteLsngrouplsntransportprofilebinding](configuration/lsn/lsngroup_lsntransportprofile_binding/350c2a96-9e10-48d1-9461-26bbb66235e7)
 Binding object showing the lsntransportprofile that can be bound to lsngroup.
 
-### [Invoke-ADCAddLsngrouplsntransportprofilebinding](lsn/lsngroup_lsntransportprofile_binding/7e04676b-c230-44d7-9ddb-545aba70a1f0)
+### [Invoke-ADCAddLsngrouplsntransportprofilebinding](configuration/lsn/lsngroup_lsntransportprofile_binding/3864da73-f5de-41f8-93c7-aad6406f185d)
 Binding object showing the lsntransportprofile that can be bound to lsngroup.
 
-### [Invoke-ADCAddLsngrouppcpserverbinding](lsn/lsngroup_pcpserver_binding/e6aea573-0c2b-4049-87a2-f23a81cb335a)
+### [Invoke-ADCGetLsngrouppcpserverbinding](configuration/lsn/lsngroup_pcpserver_binding/99125ddb-1748-4eca-91ae-1b51c274214c)
 Binding object showing the pcpserver that can be bound to lsngroup.
 
-### [Invoke-ADCDeleteLsngrouppcpserverbinding](lsn/lsngroup_pcpserver_binding/a62f9858-a0b9-4e16-a1a8-f0decb4bdf23)
+### [Invoke-ADCDeleteLsngrouppcpserverbinding](configuration/lsn/lsngroup_pcpserver_binding/d0d4aa0f-f6fe-4c2b-9889-6132f40047df)
 Binding object showing the pcpserver that can be bound to lsngroup.
 
-### [Invoke-ADCGetLsngrouppcpserverbinding](lsn/lsngroup_pcpserver_binding/05126834-f407-4cc6-9449-8615e4fe85f9)
+### [Invoke-ADCAddLsngrouppcpserverbinding](configuration/lsn/lsngroup_pcpserver_binding/9ed12df1-5a02-4fa0-8b3a-d9437f3d04ea)
 Binding object showing the pcpserver that can be bound to lsngroup.
 
-### [Invoke-ADCGetLsnhttphdrlogprofile](lsn/lsnhttphdrlogprofile/1e6d8a32-6161-4581-918b-81b9eeed7586)
+### [Invoke-ADCUnsetLsnhttphdrlogprofile](configuration/lsn/lsnhttphdrlogprofile/75df7e98-f6b8-4c52-aada-65539b54b0da)
 Configuration for LSN HTTP header logging Profile resource.
 
-### [Invoke-ADCDeleteLsnhttphdrlogprofile](lsn/lsnhttphdrlogprofile/978f33b1-fc2e-48ae-9734-5785295dd139)
+### [Invoke-ADCGetLsnhttphdrlogprofile](configuration/lsn/lsnhttphdrlogprofile/b11842e8-d506-4e96-8557-dd8aa54539a0)
 Configuration for LSN HTTP header logging Profile resource.
 
-### [Invoke-ADCUpdateLsnhttphdrlogprofile](lsn/lsnhttphdrlogprofile/91ea8b34-ec17-485f-bdd9-0bc668e42091)
+### [Invoke-ADCUpdateLsnhttphdrlogprofile](configuration/lsn/lsnhttphdrlogprofile/70fdac38-dd03-4862-99cc-161fd66ea13a)
 Configuration for LSN HTTP header logging Profile resource.
 
-### [Invoke-ADCUnsetLsnhttphdrlogprofile](lsn/lsnhttphdrlogprofile/75461407-8f52-4868-8c5a-847034e35c65)
+### [Invoke-ADCAddLsnhttphdrlogprofile](configuration/lsn/lsnhttphdrlogprofile/4eca765f-53c8-4370-aaf1-63263eaad4c5)
 Configuration for LSN HTTP header logging Profile resource.
 
-### [Invoke-ADCAddLsnhttphdrlogprofile](lsn/lsnhttphdrlogprofile/f9d3b39d-62f9-460d-8bc1-064bbdb53344)
+### [Invoke-ADCDeleteLsnhttphdrlogprofile](configuration/lsn/lsnhttphdrlogprofile/db6f253d-4e16-4bca-8df1-e5327898a5df)
 Configuration for LSN HTTP header logging Profile resource.
 
-### [Invoke-ADCAddLsnip6profile](lsn/lsnip6profile/7df4cbd1-2860-47dc-8a61-a07083ad1854)
+### [Invoke-ADCGetLsnip6profile](configuration/lsn/lsnip6profile/75aea71f-3d28-42a2-baa5-c5cedeef1fda)
 Configuration for LSN ip6 Profile resource.
 
-### [Invoke-ADCDeleteLsnip6profile](lsn/lsnip6profile/ff7fa67f-5c31-43d4-8c49-480c1cbf8acb)
+### [Invoke-ADCDeleteLsnip6profile](configuration/lsn/lsnip6profile/7aba6eec-854d-4540-9075-a42331009d78)
 Configuration for LSN ip6 Profile resource.
 
-### [Invoke-ADCGetLsnip6profile](lsn/lsnip6profile/747aa385-60e4-4caf-ad09-8eb5d1293786)
+### [Invoke-ADCAddLsnip6profile](configuration/lsn/lsnip6profile/1e4792bb-e98d-4fa4-8fed-98f5b85993f1)
 Configuration for LSN ip6 Profile resource.
 
-### [Invoke-ADCGetLsnlogprofile](lsn/lsnlogprofile/e731c9d7-a347-4808-87d3-aa6e6cc40d55)
+### [Invoke-ADCUnsetLsnlogprofile](configuration/lsn/lsnlogprofile/687a8469-7b37-4e52-8337-751f6b899f7d)
 Configuration for LSN logging Profile resource.
 
-### [Invoke-ADCDeleteLsnlogprofile](lsn/lsnlogprofile/644e50e5-be57-46c3-92d8-5c5f4bd07471)
+### [Invoke-ADCGetLsnlogprofile](configuration/lsn/lsnlogprofile/3a924970-168f-4bd9-a52e-09d3f7242607)
 Configuration for LSN logging Profile resource.
 
-### [Invoke-ADCUpdateLsnlogprofile](lsn/lsnlogprofile/62dcde8c-7447-459f-b4bd-33e234993f3e)
+### [Invoke-ADCUpdateLsnlogprofile](configuration/lsn/lsnlogprofile/b41ba7b5-65cc-4635-a5a6-e410c4c7ce0d)
 Configuration for LSN logging Profile resource.
 
-### [Invoke-ADCUnsetLsnlogprofile](lsn/lsnlogprofile/3dd0cc83-2325-449d-aa20-083fe4231a23)
+### [Invoke-ADCAddLsnlogprofile](configuration/lsn/lsnlogprofile/ae7f6250-c528-4b46-a13f-8857686cffad)
 Configuration for LSN logging Profile resource.
 
-### [Invoke-ADCAddLsnlogprofile](lsn/lsnlogprofile/d3a972ea-19a7-498e-967a-74625d138b9a)
+### [Invoke-ADCDeleteLsnlogprofile](configuration/lsn/lsnlogprofile/7dacdeeb-a19c-420e-b9de-bd38cb1b3b2f)
 Configuration for LSN logging Profile resource.
 
-### [Invoke-ADCGetLsnnat64Stats](lsn/lsnnat64/1cd8835d-d8f8-4d61-9ef3-7bd117a8f672)
-Read/write properties
-
-### [Invoke-ADCUpdateLsnparameter](lsn/lsnparameter/e6fdeb40-1845-46b4-9491-47c118bb810a)
+### [Invoke-ADCGetLsnparameter](configuration/lsn/lsnparameter/eb8e1d24-67d1-44dc-be39-c1f05d23b6cc)
 Configuration for LSN parameter resource.
 
-### [Invoke-ADCUnsetLsnparameter](lsn/lsnparameter/e587edc9-c52f-448f-8390-d975c3d16c92)
+### [Invoke-ADCUnsetLsnparameter](configuration/lsn/lsnparameter/7daae698-fa6f-43fe-9b43-ccbba07406ce)
 Configuration for LSN parameter resource.
 
-### [Invoke-ADCGetLsnparameter](lsn/lsnparameter/715d0fd7-d967-4ec6-a09a-5dcfd7ff5658)
+### [Invoke-ADCUpdateLsnparameter](configuration/lsn/lsnparameter/776cfb18-32bd-432c-9229-65ac1da17a13)
 Configuration for LSN parameter resource.
 
-### [Invoke-ADCGetLsnpoolStats](lsn/lsnpool/2577e13f-eb34-4d90-89ac-725e5963f954)
-Statistics for LSN pool resource.
-
-### [Invoke-ADCGetLsnpool](lsn/lsnpool/f08b6362-9514-4bb4-9e86-527d809a3342)
+### [Invoke-ADCUnsetLsnpool](configuration/lsn/lsnpool/fe851cd6-a4da-4ead-9ba6-5a88fd4f71fe)
 Configuration for LSN pool resource.
 
-### [Invoke-ADCDeleteLsnpool](lsn/lsnpool/6b2dc77f-ad35-4739-bc37-d8a2e477a04e)
+### [Invoke-ADCGetLsnpool](configuration/lsn/lsnpool/bfcd86d3-88ff-4e49-9e31-44536a505ad6)
 Configuration for LSN pool resource.
 
-### [Invoke-ADCUpdateLsnpool](lsn/lsnpool/bdf62f32-cb47-40bc-baca-6da6c0ad90c0)
+### [Invoke-ADCUpdateLsnpool](configuration/lsn/lsnpool/c8e8755c-bd39-4dd4-bd3b-ebb689a11d2f)
 Configuration for LSN pool resource.
 
-### [Invoke-ADCAddLsnpool](lsn/lsnpool/154bc6e4-2cb8-4d33-b7cb-3c2d4dc11cb9)
+### [Invoke-ADCAddLsnpool](configuration/lsn/lsnpool/0e6d848b-acc3-40fb-acff-c385c1881fa9)
 Configuration for LSN pool resource.
 
-### [Invoke-ADCUnsetLsnpool](lsn/lsnpool/8533d8f4-0bc9-4fa8-8108-ebe7316eb386)
+### [Invoke-ADCDeleteLsnpool](configuration/lsn/lsnpool/68f0b8df-7d42-4faa-917b-dcf05b43590b)
 Configuration for LSN pool resource.
 
-### [Invoke-ADCGetLsnpoolbinding](lsn/lsnpool_binding/f0f916c6-8680-4e0f-8644-302b334ef731)
+### [Invoke-ADCGetLsnpoolbinding](configuration/lsn/lsnpool_binding/f84fdb9e-818c-4335-b21d-16dfe8d4abdf)
 Binding object which returns the resources bound to lsnpool.
 
-### [Invoke-ADCAddLsnpoollsnipbinding](lsn/lsnpool_lsnip_binding/538c646d-a766-4da1-86f4-672d4b97e5fa)
+### [Invoke-ADCGetLsnpoollsnipbinding](configuration/lsn/lsnpool_lsnip_binding/6675083c-e727-4fb2-9a07-2275f349495a)
 Binding object showing the lsnip that can be bound to lsnpool.
 
-### [Invoke-ADCDeleteLsnpoollsnipbinding](lsn/lsnpool_lsnip_binding/0bcb2374-ae86-4503-8bf2-990f833e336d)
+### [Invoke-ADCDeleteLsnpoollsnipbinding](configuration/lsn/lsnpool_lsnip_binding/4cd9df82-a467-40ff-bf6d-72a8634b3313)
 Binding object showing the lsnip that can be bound to lsnpool.
 
-### [Invoke-ADCGetLsnpoollsnipbinding](lsn/lsnpool_lsnip_binding/fb1b46dd-8655-4132-8418-925bd8363a2e)
+### [Invoke-ADCAddLsnpoollsnipbinding](configuration/lsn/lsnpool_lsnip_binding/dfe6f59f-9dc2-49b5-aa65-5b584f1df411)
 Binding object showing the lsnip that can be bound to lsnpool.
 
-### [Invoke-ADCUnsetLsnrtspalgprofile](lsn/lsnrtspalgprofile/cb9ebe25-dc2e-4671-89b8-e766b7086318)
+### [Invoke-ADCDeleteLsnrtspalgprofile](configuration/lsn/lsnrtspalgprofile/da5dea82-26df-443e-b2c1-1b15366b52fc)
 Configuration for LSN RTSPALG Profile resource.
 
-### [Invoke-ADCUpdateLsnrtspalgprofile](lsn/lsnrtspalgprofile/c2160639-2004-475d-aa15-43d6d8b3c4b2)
+### [Invoke-ADCGetLsnrtspalgprofile](configuration/lsn/lsnrtspalgprofile/7bc0657d-fc8c-4e48-a254-7974ac9a6e5a)
 Configuration for LSN RTSPALG Profile resource.
 
-### [Invoke-ADCAddLsnrtspalgprofile](lsn/lsnrtspalgprofile/0a5e89ae-37b7-41a7-bc68-86797dbc5cc6)
+### [Invoke-ADCUnsetLsnrtspalgprofile](configuration/lsn/lsnrtspalgprofile/c33d5352-583d-4549-aab9-ccd47c2e4999)
 Configuration for LSN RTSPALG Profile resource.
 
-### [Invoke-ADCGetLsnrtspalgprofile](lsn/lsnrtspalgprofile/5ca71588-c06d-472b-b489-e947cdebdfbc)
+### [Invoke-ADCAddLsnrtspalgprofile](configuration/lsn/lsnrtspalgprofile/aad0dbdd-5b63-4821-ab81-a031e69b873f)
 Configuration for LSN RTSPALG Profile resource.
 
-### [Invoke-ADCDeleteLsnrtspalgprofile](lsn/lsnrtspalgprofile/3a0a59fc-1510-4afd-a675-4eac002761e7)
+### [Invoke-ADCUpdateLsnrtspalgprofile](configuration/lsn/lsnrtspalgprofile/aa3c0728-4a0b-4b0a-a256-a2cca8f96b94)
 Configuration for LSN RTSPALG Profile resource.
 
-### [Invoke-ADCGetLsnrtspalgsession](lsn/lsnrtspalgsession/2b16453e-8ccc-4e18-b2d2-23dd1e7a906d)
+### [Invoke-ADCGetLsnrtspalgsession](configuration/lsn/lsnrtspalgsession/c4d78c3a-ce4b-42e4-8c11-5dbda74fdb3b)
 Configuration for LSN RTSPALG session resource.
 
-### [Invoke-ADCFlushLsnrtspalgsession](lsn/lsnrtspalgsession/64412b03-9a5a-4526-9a18-0239e115f4f0)
+### [Invoke-ADCFlushLsnrtspalgsession](configuration/lsn/lsnrtspalgsession/f72b8dbb-eecf-4f59-8ece-605108cf44b5)
 Configuration for LSN RTSPALG session resource.
 
-### [Invoke-ADCGetLsnrtspalgsessionbinding](lsn/lsnrtspalgsession_binding/61001036-90c9-4fd0-ae5a-8e440cdeaccd)
+### [Invoke-ADCGetLsnrtspalgsessionbinding](configuration/lsn/lsnrtspalgsession_binding/fd0e0fea-635e-43ea-b9df-20062822b69b)
 Binding object which returns the resources bound to lsnrtspalgsession.
 
-### [Invoke-ADCGetLsnrtspalgsessiondatachannelbinding](lsn/lsnrtspalgsession_datachannel_binding/051bd2f5-0cc8-4b41-98a5-2c0221e0d585)
+### [Invoke-ADCGetLsnrtspalgsessiondatachannelbinding](configuration/lsn/lsnrtspalgsession_datachannel_binding/41aa95da-d5db-4079-9cd0-645c07d32842)
 Binding object showing the datachannel that can be bound to lsnrtspalgsession.
 
-### [Invoke-ADCFlushLsnsession](lsn/lsnsession/66b8b469-e875-48bd-bc82-f78fbb3b606c)
+### [Invoke-ADCGetLsnsession](configuration/lsn/lsnsession/11031fa4-9808-4bfd-b289-6df93564f8b7)
 Configuration for lsn session resource.
 
-### [Invoke-ADCGetLsnsession](lsn/lsnsession/9c1c23db-400a-47bd-a274-53c12660bc40)
+### [Invoke-ADCFlushLsnsession](configuration/lsn/lsnsession/b572b714-4dd0-45ba-9844-f1d36dc46228)
 Configuration for lsn session resource.
 
-### [Invoke-ADCGetLsnsipalgcall](lsn/lsnsipalgcall/a0ca0e41-0b9f-48ee-89b6-e4e76c3a95ed)
+### [Invoke-ADCGetLsnsipalgcall](configuration/lsn/lsnsipalgcall/8987f5cd-9af9-4bd1-ae2f-ae246eb89266)
 Configuration for LSN SIPALG call resource.
 
-### [Invoke-ADCFlushLsnsipalgcall](lsn/lsnsipalgcall/fdb424c9-3d9e-4952-90a6-db56870f8cb0)
+### [Invoke-ADCFlushLsnsipalgcall](configuration/lsn/lsnsipalgcall/2684bfec-2827-4c06-a339-30100cb302d7)
 Configuration for LSN SIPALG call resource.
 
-### [Invoke-ADCGetLsnsipalgcallbinding](lsn/lsnsipalgcall_binding/0bcbd542-3ceb-4c0c-8849-00d63b00a06d)
+### [Invoke-ADCGetLsnsipalgcallbinding](configuration/lsn/lsnsipalgcall_binding/dd4b0516-9e49-4972-a8a0-9768d3c25bd1)
 Binding object which returns the resources bound to lsnsipalgcall.
 
-### [Invoke-ADCGetLsnsipalgcallcontrolchannelbinding](lsn/lsnsipalgcall_controlchannel_binding/02aaf671-2391-4691-b2ad-41756b741609)
+### [Invoke-ADCGetLsnsipalgcallcontrolchannelbinding](configuration/lsn/lsnsipalgcall_controlchannel_binding/76d6bf5e-902a-449d-ab55-941c2451862e)
 Binding object showing the controlchannel that can be bound to lsnsipalgcall.
 
-### [Invoke-ADCGetLsnsipalgcalldatachannelbinding](lsn/lsnsipalgcall_datachannel_binding/4ad4bd9b-40e2-4606-9670-0eac67c9c4c1)
+### [Invoke-ADCGetLsnsipalgcalldatachannelbinding](configuration/lsn/lsnsipalgcall_datachannel_binding/79924ddc-2ddb-4c91-90fc-4aba575cacad)
 Binding object showing the datachannel that can be bound to lsnsipalgcall.
 
-### [Invoke-ADCUnsetLsnsipalgprofile](lsn/lsnsipalgprofile/eb855bbe-aee0-423d-b106-70c218905643)
+### [Invoke-ADCDeleteLsnsipalgprofile](configuration/lsn/lsnsipalgprofile/af84371e-7148-464e-b467-bbdd2922fc01)
 Configuration for LSN SIPALG Profile resource.
 
-### [Invoke-ADCDeleteLsnsipalgprofile](lsn/lsnsipalgprofile/457a65ae-b8bb-42e4-8151-94a514aac515)
+### [Invoke-ADCGetLsnsipalgprofile](configuration/lsn/lsnsipalgprofile/5605035f-7a58-4980-9be8-71e694c3bc05)
 Configuration for LSN SIPALG Profile resource.
 
-### [Invoke-ADCAddLsnsipalgprofile](lsn/lsnsipalgprofile/089c429d-21f2-4d51-b4bb-8406d410eed4)
+### [Invoke-ADCUnsetLsnsipalgprofile](configuration/lsn/lsnsipalgprofile/5894d6cd-781b-4f19-8b81-3051eb48339e)
 Configuration for LSN SIPALG Profile resource.
 
-### [Invoke-ADCUpdateLsnsipalgprofile](lsn/lsnsipalgprofile/8cf59b27-68f4-4e48-a5d8-0c7c92d9b1c1)
+### [Invoke-ADCAddLsnsipalgprofile](configuration/lsn/lsnsipalgprofile/f7ac783c-639e-4f1d-b1a0-6f225d3b7c79)
 Configuration for LSN SIPALG Profile resource.
 
-### [Invoke-ADCGetLsnsipalgprofile](lsn/lsnsipalgprofile/84351dfc-6f6e-40c6-ab43-7315e7e51046)
+### [Invoke-ADCUpdateLsnsipalgprofile](configuration/lsn/lsnsipalgprofile/a763ad2e-4746-4361-bcae-c11329d37bca)
 Configuration for LSN SIPALG Profile resource.
 
-### [Invoke-ADCAddLsnstatic](lsn/lsnstatic/bfd1311e-dc34-4b1e-b7f4-2d91078b1dd4)
+### [Invoke-ADCGetLsnstatic](configuration/lsn/lsnstatic/665d3ab9-d8df-4d29-90ee-e160a279d69b)
 Configuration for static mapping resource.
 
-### [Invoke-ADCDeleteLsnstatic](lsn/lsnstatic/15500380-0110-438b-b2ff-a5514af2b585)
+### [Invoke-ADCDeleteLsnstatic](configuration/lsn/lsnstatic/12ef6a5a-314c-41fc-bc29-3e1ffb5ab3e4)
 Configuration for static mapping resource.
 
-### [Invoke-ADCGetLsnstatic](lsn/lsnstatic/91057e1e-4b58-49b8-ad83-cc17ece48f49)
+### [Invoke-ADCAddLsnstatic](configuration/lsn/lsnstatic/4458fa3c-8b0a-483d-9dca-f3eabdee8e8c)
 Configuration for static mapping resource.
 
-### [Invoke-ADCUpdateLsntransportprofile](lsn/lsntransportprofile/0e7e7b2a-4280-473c-b262-bcbfdbc84152)
+### [Invoke-ADCUnsetLsntransportprofile](configuration/lsn/lsntransportprofile/dc620eda-128d-4751-8ac0-9defa00f4930)
 Configuration for LSN Transport Profile resource.
 
-### [Invoke-ADCUnsetLsntransportprofile](lsn/lsntransportprofile/ce962015-93c7-4372-9b70-3dc68c14e67a)
+### [Invoke-ADCGetLsntransportprofile](configuration/lsn/lsntransportprofile/058b52b8-090c-4ee6-8bef-6024923bf11d)
 Configuration for LSN Transport Profile resource.
 
-### [Invoke-ADCAddLsntransportprofile](lsn/lsntransportprofile/75e37637-fb15-4cea-b93d-d5f8856b278d)
+### [Invoke-ADCUpdateLsntransportprofile](configuration/lsn/lsntransportprofile/da3d354a-28c3-4a5c-94cd-1f0b191fb3e7)
 Configuration for LSN Transport Profile resource.
 
-### [Invoke-ADCDeleteLsntransportprofile](lsn/lsntransportprofile/dfce7556-95e9-4a31-836b-bbe5bca810ed)
+### [Invoke-ADCAddLsntransportprofile](configuration/lsn/lsntransportprofile/aa2055ab-73b5-4f51-86b6-e20ee2502e78)
 Configuration for LSN Transport Profile resource.
 
-### [Invoke-ADCGetLsntransportprofile](lsn/lsntransportprofile/a6e4b5ed-aeda-4767-932f-94ee69a6add2)
+### [Invoke-ADCDeleteLsntransportprofile](configuration/lsn/lsntransportprofile/a2d79c19-1147-4d03-80dd-82877dd03db5)
 Configuration for LSN Transport Profile resource.
 
 

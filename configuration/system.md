@@ -2,295 +2,283 @@
 ## Description
 System configuration.
 
-### [Invoke-ADCGetSystemStats](system/system/08d77b81-ef06-4ef3-9034-4eab7b6bdd6a)
-Statistics for system.
-
-### [Invoke-ADCGetSystembackup](system/systembackup/43a05026-54b3-4883-b1ac-b0e944b6ba6e)
+### [Invoke-ADCDeleteSystembackup](configuration/system/systembackup/d0c70002-61b4-4a91-8de9-bfc962417745)
 Configuration for Backup Data for ns backup and restore resource.
 
-### [Invoke-ADCCreateSystembackup](system/systembackup/03994541-9d72-4575-b8e9-b58c0c99e4c9)
+### [Invoke-ADCGetSystembackup](configuration/system/systembackup/eb9cfb86-1955-4740-80ac-1733c31bff8c)
 Configuration for Backup Data for ns backup and restore resource.
 
-### [Invoke-ADCDeleteSystembackup](system/systembackup/31065248-f5e6-4ac8-acbd-98eb816543d2)
+### [Invoke-ADCAddSystembackup](configuration/system/systembackup/fcb455de-e2a9-496b-8742-c7f389f03427)
 Configuration for Backup Data for ns backup and restore resource.
 
-### [Invoke-ADCRestoreSystembackup](system/systembackup/2a442f54-0cfc-4d1c-a854-7739a0cace31)
+### [Invoke-ADCCreateSystembackup](configuration/system/systembackup/2ff31d9a-c5b9-43f4-8dac-fdbdb41aea42)
 Configuration for Backup Data for ns backup and restore resource.
 
-### [Invoke-ADCAddSystembackup](system/systembackup/4e201415-b1a9-4913-84ff-a4709a5a4301)
+### [Invoke-ADCRestoreSystembackup](configuration/system/systembackup/a2e79721-bb99-4509-a2a2-bcb79e9c73a8)
 Configuration for Backup Data for ns backup and restore resource.
 
-### [Invoke-ADCGetSystembwStats](system/systembw/93a86daa-ced0-465d-9ecc-2d756eb72f7c)
-Statistics for bw resource.
-
-### [Invoke-ADCDeleteSystemcmdpolicy](system/systemcmdpolicy/282539b2-3462-41d2-8a7b-fc25f1df9a92)
+### [Invoke-ADCUpdateSystemcmdpolicy](configuration/system/systemcmdpolicy/2ca1b581-aa71-4745-b983-f35ee9236cc7)
 Configuration for command policy resource.
 
-### [Invoke-ADCAddSystemcmdpolicy](system/systemcmdpolicy/1aa9c537-faee-418c-a1c7-bca1d8f690e5)
+### [Invoke-ADCGetSystemcmdpolicy](configuration/system/systemcmdpolicy/84793d5a-4de6-477c-90c9-5145f85a1b19)
 Configuration for command policy resource.
 
-### [Invoke-ADCUpdateSystemcmdpolicy](system/systemcmdpolicy/2fabff7e-3934-4cef-82ae-d48a59f1d08f)
+### [Invoke-ADCAddSystemcmdpolicy](configuration/system/systemcmdpolicy/e9f6e3e5-f47c-4099-a53c-b241d9f53998)
 Configuration for command policy resource.
 
-### [Invoke-ADCGetSystemcmdpolicy](system/systemcmdpolicy/63500b8f-a687-49b7-9c3c-07c493124cbb)
+### [Invoke-ADCDeleteSystemcmdpolicy](configuration/system/systemcmdpolicy/2f98890c-31bb-44b0-85eb-970db3aadd40)
 Configuration for command policy resource.
 
-### [Invoke-ADCUpdateSystemcollectionparam](system/systemcollectionparam/252d53b6-9ab9-4157-b625-93493e3b70c8)
+### [Invoke-ADCGetSystemcollectionparam](configuration/system/systemcollectionparam/cb21dee7-9672-4d4c-b9cb-0a8674953634)
 Configuration for collection parameter resource.
 
-### [Invoke-ADCGetSystemcollectionparam](system/systemcollectionparam/82a826cc-4fed-4e92-8015-d39517e0a336)
+### [Invoke-ADCUnsetSystemcollectionparam](configuration/system/systemcollectionparam/e93a536d-45fa-4849-8390-78b550fcd417)
 Configuration for collection parameter resource.
 
-### [Invoke-ADCUnsetSystemcollectionparam](system/systemcollectionparam/90e5abb8-bc69-4a3c-bfd9-fd460badf349)
+### [Invoke-ADCUpdateSystemcollectionparam](configuration/system/systemcollectionparam/915b669b-c247-4875-9956-c2c6680d8d37)
 Configuration for collection parameter resource.
 
-### [Invoke-ADCGetSystemcore](system/systemcore/c19e15bf-3fc5-4ff7-905e-bd3481034239)
+### [Invoke-ADCGetSystemcore](configuration/system/systemcore/82b58509-3a51-4e21-bb4a-a7aeb4e46972)
 Configuration for core resource.
 
-### [Invoke-ADCGetSystemcountergroup](system/systemcountergroup/6b045db5-a2c1-41ac-b804-72a3b48ce778)
+### [Invoke-ADCGetSystemcountergroup](configuration/system/systemcountergroup/388731d3-42b5-407d-971c-c65e469a21e1)
 Configuration for counter group resource.
 
-### [Invoke-ADCGetSystemcounters](system/systemcounters/0e562c78-53c0-4ea3-b43a-a0a2da880d7b)
+### [Invoke-ADCGetSystemcounters](configuration/system/systemcounters/f73efe20-e864-46ce-a8dc-078b0a0555df)
 Configuration for counters resource.
 
-### [Invoke-ADCGetSystemcpuStats](system/systemcpu/48bfc802-e915-44f0-8ab0-fc9fab2c7648)
-Statistics for cpu resource.
-
-### [Invoke-ADCGetSystemdatasource](system/systemdatasource/0ccf5c2e-f72f-4cb1-9925-e7397f2a1c96)
+### [Invoke-ADCGetSystemdatasource](configuration/system/systemdatasource/015daf9e-1544-4870-b261-3f1efe6bacd0)
 Configuration for historical datasource resource.
 
-### [Invoke-ADCGetSystementity](system/systementity/67ef850a-4c75-49bf-a4d1-c32e65ec3906)
+### [Invoke-ADCGetSystementity](configuration/system/systementity/fe3eddab-2434-4e0e-be8f-860088902d2e)
 Configuration for entity resource.
 
-### [Invoke-ADCDeleteSystementitydata](system/systementitydata/9c06171e-faef-4d1a-a6d7-0aa03ee525fa)
+### [Invoke-ADCGetSystementitydata](configuration/system/systementitydata/826d213a-19d1-46ad-b953-560481dd034b)
 Configuration for entity data resource.
 
-### [Invoke-ADCGetSystementitydata](system/systementitydata/34230acc-0ca4-4b85-93b2-99e51c1060fe)
+### [Invoke-ADCDeleteSystementitydata](configuration/system/systementitydata/f165f69a-6407-4cfc-bc63-162f839916c3)
 Configuration for entity data resource.
 
-### [Invoke-ADCGetSystementitytype](system/systementitytype/cc6a4cf6-fc35-47d9-af98-de1739acfe04)
+### [Invoke-ADCGetSystementitytype](configuration/system/systementitytype/7bea5600-47b7-4be4-bd40-2ae96c7ca7f8)
 Configuration for entity type resource.
 
-### [Invoke-ADCGetSystemeventhistory](system/systemeventhistory/3852bbce-8cbe-4d65-b7a3-b57ba09160f3)
+### [Invoke-ADCGetSystemeventhistory](configuration/system/systemeventhistory/b175855c-576e-481a-948b-2d5aca5e5df7)
 Configuration for event history resource.
 
-### [Invoke-ADCGetSystemextramgmtcpu](system/systemextramgmtcpu/cbb6de25-28a8-4e43-aa43-83ef6522ba1a)
+### [Invoke-ADCGetSystemextramgmtcpu](configuration/system/systemextramgmtcpu/9dd86f01-bb53-4d32-8c94-95d911583312)
 Configuration for 0 resource.
 
-### [Invoke-ADCDisableSystemextramgmtcpu](system/systemextramgmtcpu/4d53be71-50fd-4f4f-815f-61300ecd16af)
+### [Invoke-ADCDisableSystemextramgmtcpu](configuration/system/systemextramgmtcpu/728415c5-583d-4b3e-9a14-d68e86dcde26)
 Configuration for 0 resource.
 
-### [Invoke-ADCEnableSystemextramgmtcpu](system/systemextramgmtcpu/13aa546c-f211-4283-bed3-472297c527a2)
+### [Invoke-ADCEnableSystemextramgmtcpu](configuration/system/systemextramgmtcpu/96e67b94-a343-4fb2-9932-04bdac01f04a)
 Configuration for 0 resource.
 
-### [Invoke-ADCDeleteSystemfile](system/systemfile/dbcb8ed7-dfde-472f-b786-58f4aec0ea5e)
+### [Invoke-ADCGetSystemfile](configuration/system/systemfile/33a03841-d06a-4767-aca5-a806d20a7882)
 Configuration for file resource.
 
-### [Invoke-ADCAddSystemfile](system/systemfile/a8c183ee-9658-4ef7-9355-8ca10bfc86da)
+### [Invoke-ADCDeleteSystemfile](configuration/system/systemfile/f76ec195-f4a3-4ee2-9283-634e962b82a3)
 Configuration for file resource.
 
-### [Invoke-ADCGetSystemfile](system/systemfile/5506290c-e2ef-4a9f-8fbc-5a19246c38e2)
+### [Invoke-ADCAddSystemfile](configuration/system/systemfile/b6bb2cb6-4c44-4656-99a7-de7183dc7ed8)
 Configuration for file resource.
 
-### [Invoke-ADCAddSystemglobalauditnslogpolicybinding](system/systemglobal_auditnslogpolicy_binding/c556d1c2-d6e0-4659-b3c3-7776ce2d9c0e)
+### [Invoke-ADCDeleteSystemglobalauditnslogpolicybinding](configuration/system/systemglobal_auditnslogpolicy_binding/4176e0d1-523f-4e54-b267-39736b0678d8)
 Binding object showing the auditnslogpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCDeleteSystemglobalauditnslogpolicybinding](system/systemglobal_auditnslogpolicy_binding/3fd53a41-45ed-4bd7-9ac8-26af555781d3)
+### [Invoke-ADCGetSystemglobalauditnslogpolicybinding](configuration/system/systemglobal_auditnslogpolicy_binding/ab32eec7-1678-4ff6-94de-8096f48b37d1)
 Binding object showing the auditnslogpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCGetSystemglobalauditnslogpolicybinding](system/systemglobal_auditnslogpolicy_binding/a3488532-ce3c-4575-8a29-9f8b7009ec7a)
+### [Invoke-ADCAddSystemglobalauditnslogpolicybinding](configuration/system/systemglobal_auditnslogpolicy_binding/029a6fe3-07b1-4056-bbae-b35357442a19)
 Binding object showing the auditnslogpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCDeleteSystemglobalauditsyslogpolicybinding](system/systemglobal_auditsyslogpolicy_binding/07d13c87-0ed4-4e93-bb8c-401a9a584f63)
+### [Invoke-ADCDeleteSystemglobalauditsyslogpolicybinding](configuration/system/systemglobal_auditsyslogpolicy_binding/c4f79ce9-661a-4ccf-bd98-76bf261c1e67)
 Binding object showing the auditsyslogpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCAddSystemglobalauditsyslogpolicybinding](system/systemglobal_auditsyslogpolicy_binding/5e1d47c5-067c-45e6-b7c7-29cb31274a6b)
+### [Invoke-ADCGetSystemglobalauditsyslogpolicybinding](configuration/system/systemglobal_auditsyslogpolicy_binding/ec3a5a56-f8bc-42b1-83ca-30d59b99042a)
 Binding object showing the auditsyslogpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCGetSystemglobalauditsyslogpolicybinding](system/systemglobal_auditsyslogpolicy_binding/5b408fab-d08a-472b-8485-b4e95e83d11c)
+### [Invoke-ADCAddSystemglobalauditsyslogpolicybinding](configuration/system/systemglobal_auditsyslogpolicy_binding/b527081e-96a0-46d7-879d-0ad02dcee1da)
 Binding object showing the auditsyslogpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCGetSystemglobalauthenticationldappolicybinding](system/systemglobal_authenticationldappolicy_binding/a51a06a8-68a9-4883-9809-f19f80398ef9)
+### [Invoke-ADCDeleteSystemglobalauthenticationldappolicybinding](configuration/system/systemglobal_authenticationldappolicy_binding/8cf189e2-5359-43f1-982f-f991bd1f9410)
 Binding object showing the authenticationldappolicy that can be bound to systemglobal.
 
-### [Invoke-ADCAddSystemglobalauthenticationldappolicybinding](system/systemglobal_authenticationldappolicy_binding/56e1ab07-6352-4baa-9afb-94d712da9c68)
+### [Invoke-ADCGetSystemglobalauthenticationldappolicybinding](configuration/system/systemglobal_authenticationldappolicy_binding/0844459d-0128-4a75-ab9d-3b8c1e3defd2)
 Binding object showing the authenticationldappolicy that can be bound to systemglobal.
 
-### [Invoke-ADCDeleteSystemglobalauthenticationldappolicybinding](system/systemglobal_authenticationldappolicy_binding/99f549ad-6505-4148-8881-853e2d8d29ab)
+### [Invoke-ADCAddSystemglobalauthenticationldappolicybinding](configuration/system/systemglobal_authenticationldappolicy_binding/3fe784ef-8821-4619-898d-1d167b2b5021)
 Binding object showing the authenticationldappolicy that can be bound to systemglobal.
 
-### [Invoke-ADCAddSystemglobalauthenticationlocalpolicybinding](system/systemglobal_authenticationlocalpolicy_binding/8d0e2f78-8f3a-499f-8d8b-453bbd3b6f1f)
+### [Invoke-ADCDeleteSystemglobalauthenticationlocalpolicybinding](configuration/system/systemglobal_authenticationlocalpolicy_binding/81afc106-42a0-4b9b-aab8-9d3cd78d4087)
 Binding object showing the authenticationlocalpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCGetSystemglobalauthenticationlocalpolicybinding](system/systemglobal_authenticationlocalpolicy_binding/7249aa2c-2ec2-4d28-8137-a9607ac31ff6)
+### [Invoke-ADCGetSystemglobalauthenticationlocalpolicybinding](configuration/system/systemglobal_authenticationlocalpolicy_binding/3cabba3e-07c6-4350-aa18-4929bec2f6ea)
 Binding object showing the authenticationlocalpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCDeleteSystemglobalauthenticationlocalpolicybinding](system/systemglobal_authenticationlocalpolicy_binding/80b95288-5edb-4007-99a3-0bffa635cdfa)
+### [Invoke-ADCAddSystemglobalauthenticationlocalpolicybinding](configuration/system/systemglobal_authenticationlocalpolicy_binding/1e37e64c-23a4-4f3a-a995-52a16a49b18f)
 Binding object showing the authenticationlocalpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCGetSystemglobalauthenticationpolicybinding](system/systemglobal_authenticationpolicy_binding/dff6d6c7-860d-4a66-a12b-bcc1155750c8)
+### [Invoke-ADCDeleteSystemglobalauthenticationpolicybinding](configuration/system/systemglobal_authenticationpolicy_binding/9e15005b-e1a9-4156-a86e-0d20734b562f)
 Binding object showing the authenticationpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCAddSystemglobalauthenticationpolicybinding](system/systemglobal_authenticationpolicy_binding/41d12211-53df-4d5e-9881-d03cd4922ba8)
+### [Invoke-ADCGetSystemglobalauthenticationpolicybinding](configuration/system/systemglobal_authenticationpolicy_binding/4f2d477d-6838-47b7-aba8-51aae580d191)
 Binding object showing the authenticationpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCDeleteSystemglobalauthenticationpolicybinding](system/systemglobal_authenticationpolicy_binding/7230553c-c78b-440b-8a7b-5bbee1a32dfe)
+### [Invoke-ADCAddSystemglobalauthenticationpolicybinding](configuration/system/systemglobal_authenticationpolicy_binding/bab93d87-c20c-40cf-b600-be3f30b85a21)
 Binding object showing the authenticationpolicy that can be bound to systemglobal.
 
-### [Invoke-ADCAddSystemglobalauthenticationradiuspolicybinding](system/systemglobal_authenticationradiuspolicy_binding/0988c142-05d4-415b-a48e-20817a91827c)
+### [Invoke-ADCDeleteSystemglobalauthenticationradiuspolicybinding](configuration/system/systemglobal_authenticationradiuspolicy_binding/5fddd3d6-85c4-4e70-b664-cf32e4787022)
 Binding object showing the authenticationradiuspolicy that can be bound to systemglobal.
 
-### [Invoke-ADCDeleteSystemglobalauthenticationradiuspolicybinding](system/systemglobal_authenticationradiuspolicy_binding/e9464076-3779-4fbe-a10d-76f997709e09)
+### [Invoke-ADCGetSystemglobalauthenticationradiuspolicybinding](configuration/system/systemglobal_authenticationradiuspolicy_binding/834620d6-069c-42af-b738-fc778d989b53)
 Binding object showing the authenticationradiuspolicy that can be bound to systemglobal.
 
-### [Invoke-ADCGetSystemglobalauthenticationradiuspolicybinding](system/systemglobal_authenticationradiuspolicy_binding/7a3ba71c-d932-40d1-9b2d-b93f8651108b)
+### [Invoke-ADCAddSystemglobalauthenticationradiuspolicybinding](configuration/system/systemglobal_authenticationradiuspolicy_binding/20f4c24e-f9ba-4be8-8fb8-448291517604)
 Binding object showing the authenticationradiuspolicy that can be bound to systemglobal.
 
-### [Invoke-ADCGetSystemglobalauthenticationtacacspolicybinding](system/systemglobal_authenticationtacacspolicy_binding/dfff234d-ad46-48a2-b001-325d4dc075f8)
+### [Invoke-ADCDeleteSystemglobalauthenticationtacacspolicybinding](configuration/system/systemglobal_authenticationtacacspolicy_binding/866e9cc9-c6ee-4283-99fe-179038af1ec8)
 Binding object showing the authenticationtacacspolicy that can be bound to systemglobal.
 
-### [Invoke-ADCAddSystemglobalauthenticationtacacspolicybinding](system/systemglobal_authenticationtacacspolicy_binding/2849162c-a16f-4156-b7c7-a6d6b1d1f08f)
+### [Invoke-ADCGetSystemglobalauthenticationtacacspolicybinding](configuration/system/systemglobal_authenticationtacacspolicy_binding/373a8a73-b27f-4c6a-80f4-d76ba67e15b0)
 Binding object showing the authenticationtacacspolicy that can be bound to systemglobal.
 
-### [Invoke-ADCDeleteSystemglobalauthenticationtacacspolicybinding](system/systemglobal_authenticationtacacspolicy_binding/c7fedc33-abe7-4e7f-be63-8dd39b95fb16)
+### [Invoke-ADCAddSystemglobalauthenticationtacacspolicybinding](configuration/system/systemglobal_authenticationtacacspolicy_binding/74f70e44-37a5-452d-91c6-2ffd19e8b607)
 Binding object showing the authenticationtacacspolicy that can be bound to systemglobal.
 
-### [Invoke-ADCGetSystemglobalbinding](system/systemglobal_binding/9d11f474-92bb-48a1-b6aa-8b1f898d8c6e)
+### [Invoke-ADCGetSystemglobalbinding](configuration/system/systemglobal_binding/25b10577-7ecc-43c2-b079-1fcd136a6efe)
 Binding object which returns the resources bound to systemglobal.
 
-### [Invoke-ADCGetSystemglobaldata](system/systemglobaldata/e926b62b-38b7-4344-bb54-60575f8f229e)
+### [Invoke-ADCGetSystemglobaldata](configuration/system/systemglobaldata/20072d6c-6970-46f3-b2f6-bdf9d30df1a6)
 Configuration for global counter data resource.
 
-### [Invoke-ADCUpdateSystemgroup](system/systemgroup/46c8fbe4-5665-4f03-bea0-969221a8bae2)
+### [Invoke-ADCUnsetSystemgroup](configuration/system/systemgroup/0a71ca8f-423a-4d51-ae1d-c4f90e9bd9c4)
 Configuration for system group resource.
 
-### [Invoke-ADCDeleteSystemgroup](system/systemgroup/4c29206f-884e-4ac1-aadc-8c3018a55fb1)
+### [Invoke-ADCGetSystemgroup](configuration/system/systemgroup/b3d68e8d-2266-4381-b2f2-02cdab07ab1d)
 Configuration for system group resource.
 
-### [Invoke-ADCAddSystemgroup](system/systemgroup/431844b6-5009-4cb1-94fd-829f0af65e28)
+### [Invoke-ADCUpdateSystemgroup](configuration/system/systemgroup/a48dabae-123d-42f7-adb9-f41b3f564727)
 Configuration for system group resource.
 
-### [Invoke-ADCGetSystemgroup](system/systemgroup/0208e176-86bf-40b5-b4fc-0832a77c9fa2)
+### [Invoke-ADCAddSystemgroup](configuration/system/systemgroup/0179e49f-2e9f-4333-bbdf-37c63185663b)
 Configuration for system group resource.
 
-### [Invoke-ADCUnsetSystemgroup](system/systemgroup/45567b3e-d81f-48b2-9cd0-1270ff578c6b)
+### [Invoke-ADCDeleteSystemgroup](configuration/system/systemgroup/dee5f41a-99fd-4026-8adf-fd56dc2b72d6)
 Configuration for system group resource.
 
-### [Invoke-ADCGetSystemgroupbinding](system/systemgroup_binding/23ab4f2c-aa9d-43ea-94a0-e0c9513e020a)
+### [Invoke-ADCGetSystemgroupbinding](configuration/system/systemgroup_binding/0cd2f7ed-0932-4dd5-98e0-d0f0b7f39ecb)
 Binding object which returns the resources bound to systemgroup.
 
-### [Invoke-ADCDeleteSystemgroupnspartitionbinding](system/systemgroup_nspartition_binding/1e2de722-35ec-4058-bff3-ca29836b6f55)
+### [Invoke-ADCGetSystemgroupnspartitionbinding](configuration/system/systemgroup_nspartition_binding/1f7221af-119b-4b39-811f-eb0e136c816a)
 Binding object showing the nspartition that can be bound to systemgroup.
 
-### [Invoke-ADCAddSystemgroupnspartitionbinding](system/systemgroup_nspartition_binding/ed3fdb08-b4ef-4630-a06b-f7c9e6ee45f3)
+### [Invoke-ADCDeleteSystemgroupnspartitionbinding](configuration/system/systemgroup_nspartition_binding/74bb114e-a191-49d5-89ac-67afeb4bcd14)
 Binding object showing the nspartition that can be bound to systemgroup.
 
-### [Invoke-ADCGetSystemgroupnspartitionbinding](system/systemgroup_nspartition_binding/e7ced502-eaed-45ef-8a4e-c27957a1d040)
+### [Invoke-ADCAddSystemgroupnspartitionbinding](configuration/system/systemgroup_nspartition_binding/8be5b688-c0d7-43cf-ab6c-d25508b8b2f7)
 Binding object showing the nspartition that can be bound to systemgroup.
 
-### [Invoke-ADCDeleteSystemgroupsystemcmdpolicybinding](system/systemgroup_systemcmdpolicy_binding/79593c04-330a-4fba-aa38-edd319fd7097)
+### [Invoke-ADCGetSystemgroupsystemcmdpolicybinding](configuration/system/systemgroup_systemcmdpolicy_binding/04d240f6-24ee-49c5-92e4-46a963dff557)
 Binding object showing the systemcmdpolicy that can be bound to systemgroup.
 
-### [Invoke-ADCGetSystemgroupsystemcmdpolicybinding](system/systemgroup_systemcmdpolicy_binding/bd6b55f6-1dcd-4cb1-bb9f-ba386531a830)
+### [Invoke-ADCDeleteSystemgroupsystemcmdpolicybinding](configuration/system/systemgroup_systemcmdpolicy_binding/e97d031c-3ffb-4ac3-973e-2c8266876580)
 Binding object showing the systemcmdpolicy that can be bound to systemgroup.
 
-### [Invoke-ADCAddSystemgroupsystemcmdpolicybinding](system/systemgroup_systemcmdpolicy_binding/6a6df333-4f3b-48d1-8dae-df92886354f5)
+### [Invoke-ADCAddSystemgroupsystemcmdpolicybinding](configuration/system/systemgroup_systemcmdpolicy_binding/f5ff5b08-db08-423e-9284-c785a17ef1d3)
 Binding object showing the systemcmdpolicy that can be bound to systemgroup.
 
-### [Invoke-ADCDeleteSystemgroupsystemuserbinding](system/systemgroup_systemuser_binding/362d3892-f595-496c-a7b5-49263842ddbe)
+### [Invoke-ADCGetSystemgroupsystemuserbinding](configuration/system/systemgroup_systemuser_binding/ab0694da-755a-4076-8310-ddbcaf60ab11)
 Binding object showing the systemuser that can be bound to systemgroup.
 
-### [Invoke-ADCAddSystemgroupsystemuserbinding](system/systemgroup_systemuser_binding/84126014-82e9-4886-8e26-60be54f5807e)
+### [Invoke-ADCDeleteSystemgroupsystemuserbinding](configuration/system/systemgroup_systemuser_binding/46f907df-0c70-499a-9a36-867da649c928)
 Binding object showing the systemuser that can be bound to systemgroup.
 
-### [Invoke-ADCGetSystemgroupsystemuserbinding](system/systemgroup_systemuser_binding/f1b6ab3e-d879-4149-a8d2-ee22a16510cc)
+### [Invoke-ADCAddSystemgroupsystemuserbinding](configuration/system/systemgroup_systemuser_binding/dfe7fc8d-476e-4657-86b4-cdcf0fab5d3b)
 Binding object showing the systemuser that can be bound to systemgroup.
 
-### [Invoke-ADCCheckSystemhwerror](system/systemhwerror/ee121e99-b3f1-485b-8700-f3782cfeb753)
+### [Invoke-ADCCheckSystemhwerror](configuration/system/systemhwerror/47fb8c06-629c-4113-99b2-57a4dfa16387)
 Configuration for Hardware errors resource.
 
-### [Invoke-ADCExportSystemkek](system/systemkek/09d67569-7c19-405c-a4af-6ccac2efd7c0)
+### [Invoke-ADCImportSystemkek](configuration/system/systemkek/4ac82d29-3542-4567-bd0f-b633c1b539a6)
 Configuration for 0 resource.
 
-### [Invoke-ADCImportSystemkek](system/systemkek/5519ef63-1ccb-4b87-bf84-2f83124e4dad)
+### [Invoke-ADCExportSystemkek](configuration/system/systemkek/f5e5a6ae-b8e3-4707-a27c-d20bec4732e9)
 Configuration for 0 resource.
 
-### [Invoke-ADCCreateSystemkek](system/systemkek/0dbf0ccb-331b-4e01-8313-d219f2ff6fc0)
+### [Invoke-ADCCreateSystemkek](configuration/system/systemkek/44af2931-598a-4bed-8180-d9da0d59cab0)
 Configuration for 0 resource.
 
-### [Invoke-ADCGetSystemmemoryStats](system/systemmemory/5a31b59a-8e5b-4d9f-81b1-e44bdc9b4ef2)
-Statistics for Global system memory stats resource.
-
-### [Invoke-ADCGetSystemparameter](system/systemparameter/22ae3fe4-3ba6-4766-b1cd-799dc9ffe5cd)
+### [Invoke-ADCGetSystemparameter](configuration/system/systemparameter/16e0d43f-5d10-4710-a1ad-b70f1f8f001a)
 Configuration for system parameter resource.
 
-### [Invoke-ADCUnsetSystemparameter](system/systemparameter/238909fa-e632-4efc-be81-04118b061e01)
+### [Invoke-ADCUnsetSystemparameter](configuration/system/systemparameter/5ce7fcd3-760c-401b-affd-7f9734162529)
 Configuration for system parameter resource.
 
-### [Invoke-ADCUpdateSystemparameter](system/systemparameter/97f9febf-40f2-4787-9727-0588739f04a2)
+### [Invoke-ADCUpdateSystemparameter](configuration/system/systemparameter/3f868fa1-5065-4dce-806b-cc32dde13915)
 Configuration for system parameter resource.
 
-### [Invoke-ADCCreateSystemrestorepoint](system/systemrestorepoint/8f225035-d1cb-46af-97a8-9df259f7bc19)
+### [Invoke-ADCGetSystemrestorepoint](configuration/system/systemrestorepoint/d1df163e-116b-4f38-ac51-426b19f51044)
 Configuration for Setting restorepoints for auto restore resource.
 
-### [Invoke-ADCGetSystemrestorepoint](system/systemrestorepoint/5e3ddc17-9619-493c-8931-f5c2d316b695)
+### [Invoke-ADCDeleteSystemrestorepoint](configuration/system/systemrestorepoint/0759750a-a217-4aaf-9379-238c80243576)
 Configuration for Setting restorepoints for auto restore resource.
 
-### [Invoke-ADCDeleteSystemrestorepoint](system/systemrestorepoint/ad62232c-0b39-4f96-b666-df2256826a46)
+### [Invoke-ADCCreateSystemrestorepoint](configuration/system/systemrestorepoint/67ca905e-c8a1-41c8-a3a9-f9686ed2bd65)
 Configuration for Setting restorepoints for auto restore resource.
 
-### [Invoke-ADCKillSystemsession](system/systemsession/f349067a-5f18-456d-9d22-2a9e534abcea)
+### [Invoke-ADCGetSystemsession](configuration/system/systemsession/31b66f83-d02e-43a6-9e49-9bedba1df182)
 Configuration for system session resource.
 
-### [Invoke-ADCGetSystemsession](system/systemsession/dc4fb32e-2597-4a23-bb23-cb2dd467c4e2)
+### [Invoke-ADCKillSystemsession](configuration/system/systemsession/3953a0df-22ae-4142-9f93-0cf46c802b42)
 Configuration for system session resource.
 
-### [Invoke-ADCDeleteSystemsshkey](system/systemsshkey/b5a9112c-01d7-4fb1-936d-d543479678f9)
+### [Invoke-ADCGetSystemsshkey](configuration/system/systemsshkey/60e60464-fd3a-45ae-b340-c5edbe7c215c)
 Configuration for 0 resource.
 
-### [Invoke-ADCImportSystemsshkey](system/systemsshkey/8c3f921c-0a0a-4b15-a5b3-c477dc88ace2)
+### [Invoke-ADCImportSystemsshkey](configuration/system/systemsshkey/9d1e511b-f827-4dd3-a319-767fa0ccfee0)
 Configuration for 0 resource.
 
-### [Invoke-ADCGetSystemsshkey](system/systemsshkey/ccdcc3b5-1658-4337-9661-7c39102aee02)
+### [Invoke-ADCDeleteSystemsshkey](configuration/system/systemsshkey/9e01fdc8-4471-459d-91b0-8443aeaf56f7)
 Configuration for 0 resource.
 
-### [Invoke-ADCGetSystemuser](system/systemuser/8e2ec001-5ec3-4834-aaaa-c8a98653b8a0)
+### [Invoke-ADCUnsetSystemuser](configuration/system/systemuser/ee890b41-6e66-40e6-807c-288ebda192a1)
 Configuration for system user resource.
 
-### [Invoke-ADCUpdateSystemuser](system/systemuser/fae22558-34d7-4f3c-a275-a267bce3df05)
+### [Invoke-ADCGetSystemuser](configuration/system/systemuser/eac569eb-4644-45c4-b0ab-b6ecedf99748)
 Configuration for system user resource.
 
-### [Invoke-ADCDeleteSystemuser](system/systemuser/5c13b46c-efc0-4b53-8643-8642bd8c069b)
+### [Invoke-ADCUpdateSystemuser](configuration/system/systemuser/5e34e2a1-39ef-44cb-86ab-ade3ace0525e)
 Configuration for system user resource.
 
-### [Invoke-ADCAddSystemuser](system/systemuser/52061cd6-fa95-4139-9b05-88e1b7e52d51)
+### [Invoke-ADCAddSystemuser](configuration/system/systemuser/af1d132a-1d91-40d3-87d0-85bf09174e44)
 Configuration for system user resource.
 
-### [Invoke-ADCUnsetSystemuser](system/systemuser/a9121134-b9b2-4b49-9914-4cd0473f1735)
+### [Invoke-ADCDeleteSystemuser](configuration/system/systemuser/3a5c1d88-ac84-4909-9105-e9bbd3994b02)
 Configuration for system user resource.
 
-### [Invoke-ADCGetSystemuserbinding](system/systemuser_binding/6cbcac7c-54df-446c-8626-126f81b21d65)
+### [Invoke-ADCGetSystemuserbinding](configuration/system/systemuser_binding/bf1fa891-534f-4c99-a907-39901ea6b01d)
 Binding object which returns the resources bound to systemuser.
 
-### [Invoke-ADCAddSystemusernspartitionbinding](system/systemuser_nspartition_binding/0ddae91b-5685-43ed-9fdb-01f819666601)
+### [Invoke-ADCGetSystemusernspartitionbinding](configuration/system/systemuser_nspartition_binding/9ea8a2b4-31a4-40c9-b0e9-aeefd94a5535)
 Binding object showing the nspartition that can be bound to systemuser.
 
-### [Invoke-ADCGetSystemusernspartitionbinding](system/systemuser_nspartition_binding/9be13dcd-b06d-4337-b6fe-b4ace65dcde2)
+### [Invoke-ADCDeleteSystemusernspartitionbinding](configuration/system/systemuser_nspartition_binding/5d054796-6354-4e17-8e1e-ab956e31e912)
 Binding object showing the nspartition that can be bound to systemuser.
 
-### [Invoke-ADCDeleteSystemusernspartitionbinding](system/systemuser_nspartition_binding/89fa4b6f-bc24-41c1-8468-829c7117e9f9)
+### [Invoke-ADCAddSystemusernspartitionbinding](configuration/system/systemuser_nspartition_binding/e6c4c82d-f3e2-4ebb-8d33-8d4d525e19bc)
 Binding object showing the nspartition that can be bound to systemuser.
 
-### [Invoke-ADCDeleteSystemusersystemcmdpolicybinding](system/systemuser_systemcmdpolicy_binding/0f6ef96e-86db-44df-80da-3e0d56f897f1)
+### [Invoke-ADCGetSystemusersystemcmdpolicybinding](configuration/system/systemuser_systemcmdpolicy_binding/3a7311e2-9099-41b0-b5fd-967231f8486a)
 Binding object showing the systemcmdpolicy that can be bound to systemuser.
 
-### [Invoke-ADCGetSystemusersystemcmdpolicybinding](system/systemuser_systemcmdpolicy_binding/c99eb46f-0382-4288-83e3-1cacebd6cf3a)
+### [Invoke-ADCDeleteSystemusersystemcmdpolicybinding](configuration/system/systemuser_systemcmdpolicy_binding/af9e2f1b-5b93-4d3f-94e4-85f4bbc9e5c7)
 Binding object showing the systemcmdpolicy that can be bound to systemuser.
 
-### [Invoke-ADCAddSystemusersystemcmdpolicybinding](system/systemuser_systemcmdpolicy_binding/c60057b8-6bc9-4d62-9f42-f09d094e8713)
+### [Invoke-ADCAddSystemusersystemcmdpolicybinding](configuration/system/systemuser_systemcmdpolicy_binding/27edbcaa-4e35-480e-9936-42833b1eb0b3)
 Binding object showing the systemcmdpolicy that can be bound to systemuser.
 
-### [Invoke-ADCGetSystemusersystemgroupbinding](system/systemuser_systemgroup_binding/3feca7de-3615-4636-af21-2b393d15e90f)
+### [Invoke-ADCGetSystemusersystemgroupbinding](configuration/system/systemuser_systemgroup_binding/36e89cca-12a3-4fa5-8a82-66c11af17204)
 Binding object showing the systemgroup that can be bound to systemuser.
 
 

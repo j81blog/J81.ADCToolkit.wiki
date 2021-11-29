@@ -2,25 +2,22 @@
 ## Description
 IPSEC configuration.
 
-### [Invoke-ADCGetIpseccountersStats](ipsec/ipseccounters/ef87d0a9-c308-4e3b-89b0-0ba83bf9dda3)
-Statistics for counters resource.
-
-### [Invoke-ADCUpdateIpsecparameter](ipsec/ipsecparameter/dc7b60c9-aa14-409b-b0c9-ccc0cb1f39f0)
+### [Invoke-ADCGetIpsecparameter](configuration/ipsec/ipsecparameter/0faca00e-35ee-4962-a145-117fdbe431fe)
 Configuration for IPSEC paramter resource.
 
-### [Invoke-ADCGetIpsecparameter](ipsec/ipsecparameter/bf33a340-7a36-488f-ac7a-bc94e45fe58f)
+### [Invoke-ADCUnsetIpsecparameter](configuration/ipsec/ipsecparameter/9d44c1d7-5fc8-494d-9b8d-281b72fce46f)
 Configuration for IPSEC paramter resource.
 
-### [Invoke-ADCUnsetIpsecparameter](ipsec/ipsecparameter/fe45300e-6c62-480b-8219-2b33e3e79c88)
+### [Invoke-ADCUpdateIpsecparameter](configuration/ipsec/ipsecparameter/8e022198-40bd-46b4-9473-67dff73c1f86)
 Configuration for IPSEC paramter resource.
 
-### [Invoke-ADCAddIpsecprofile](ipsec/ipsecprofile/13b6ad84-5ed6-4f87-8d0e-9c03a925f789)
+### [Invoke-ADCGetIpsecprofile](configuration/ipsec/ipsecprofile/990d1469-6083-496f-80f2-924375d6a3d1)
 Configuration for IPSEC profile resource.
 
-### [Invoke-ADCGetIpsecprofile](ipsec/ipsecprofile/886502e7-7a83-4699-add9-ada095b9657d)
+### [Invoke-ADCDeleteIpsecprofile](configuration/ipsec/ipsecprofile/013e1d91-f732-4764-bb31-2bbd97ace815)
 Configuration for IPSEC profile resource.
 
-### [Invoke-ADCDeleteIpsecprofile](ipsec/ipsecprofile/d1b871eb-39ef-4666-947e-3c01eb6ddeb2)
+### [Invoke-ADCAddIpsecprofile](configuration/ipsec/ipsecprofile/7fdc2ff9-5a00-46d5-966e-a0ee1553b5a0)
 Configuration for IPSEC profile resource.
 
 

@@ -2,13 +2,13 @@
 ## Description
 Reputation services configuration.
 
-### [Invoke-ADCGetReputationsettings](reputation/reputationsettings/a8e509a8-a11e-40f2-ab1d-56702c151c4a)
+### [Invoke-ADCGetReputationsettings](configuration/reputation/reputationsettings/17519a7e-bf7e-4412-9013-0dde607176be)
 Configuration for Reputation service settings resource.
 
-### [Invoke-ADCUnsetReputationsettings](reputation/reputationsettings/27483fd3-61e9-4233-b61b-185aba46af19)
+### [Invoke-ADCUnsetReputationsettings](configuration/reputation/reputationsettings/726f92c2-8760-438c-8c58-76254c6fe9e2)
 Configuration for Reputation service settings resource.
 
-### [Invoke-ADCUpdateReputationsettings](reputation/reputationsettings/8407ff7a-454b-47d0-ade1-28f5cc3e1c48)
+### [Invoke-ADCUpdateReputationsettings](configuration/reputation/reputationsettings/d3e57a09-53e3-4fff-8aba-291a6ec18edd)
 Configuration for Reputation service settings resource.
 
 

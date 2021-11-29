@@ -2,367 +2,358 @@
 ## Description
 Domain Name Service(DNS) configuration.
 
-### [Invoke-ADCGetDnsStats](domain-name-service/dns/84ee7163-f140-4998-a71e-c9b3d2132ffd)
-Statistics for dns.
-
-### [Invoke-ADCGetDnsaaaarec](domain-name-service/dnsaaaarec/ccfc3eea-7a71-417c-8276-84ffbb5eb79c)
+### [Invoke-ADCGetDnsaaaarec](configuration/domain-name-service/dnsaaaarec/3dff4466-1fb5-4de6-b329-2c5a995037d2)
 Configuration for IPv6 address type record resource.
 
-### [Invoke-ADCAddDnsaaaarec](domain-name-service/dnsaaaarec/a6cc44c4-d72b-48af-b93d-2ce2ca099c90)
+### [Invoke-ADCDeleteDnsaaaarec](configuration/domain-name-service/dnsaaaarec/4e88d023-d013-46f8-871e-9a9d33c3d7b8)
 Configuration for IPv6 address type record resource.
 
-### [Invoke-ADCDeleteDnsaaaarec](domain-name-service/dnsaaaarec/25bbfba2-5ffd-4162-907e-8bd04d31b488)
+### [Invoke-ADCAddDnsaaaarec](configuration/domain-name-service/dnsaaaarec/d976e04f-f1b6-4d9f-91fa-d2f0ddbd3231)
 Configuration for IPv6 address type record resource.
 
-### [Invoke-ADCUnsetDnsaction](domain-name-service/dnsaction/838745c6-9cc1-48f6-848d-2f490ccef7bf)
+### [Invoke-ADCUnsetDnsaction](configuration/domain-name-service/dnsaction/98a8535b-9f18-4efa-a2ca-18faf3fa86c7)
 Configuration for DNS action resource.
 
-### [Invoke-ADCGetDnsaction](domain-name-service/dnsaction/e28469a4-b39c-4c74-a1b0-370444b5d286)
+### [Invoke-ADCGetDnsaction](configuration/domain-name-service/dnsaction/2f3631ab-7ce9-43e9-b56f-c11d900d2bb6)
 Configuration for DNS action resource.
 
-### [Invoke-ADCAddDnsaction](domain-name-service/dnsaction/59385d51-6ce8-422e-9a80-4a91ae2101d3)
+### [Invoke-ADCUpdateDnsaction](configuration/domain-name-service/dnsaction/6a656ac8-e8a6-4564-b3a7-4881d9793da9)
 Configuration for DNS action resource.
 
-### [Invoke-ADCDeleteDnsaction](domain-name-service/dnsaction/39684348-82a9-4661-86b9-229511ee6ef0)
+### [Invoke-ADCAddDnsaction](configuration/domain-name-service/dnsaction/ae2a200a-0f82-41db-9ddc-a6099e42c8a9)
 Configuration for DNS action resource.
 
-### [Invoke-ADCUpdateDnsaction](domain-name-service/dnsaction/6081dafb-4b51-4724-bdde-e524c3f57aae)
+### [Invoke-ADCDeleteDnsaction](configuration/domain-name-service/dnsaction/1dfc6dc1-f870-41f8-bcbf-97072521fcd1)
 Configuration for DNS action resource.
 
-### [Invoke-ADCUnsetDnsaction64](domain-name-service/dnsaction64/93a542bd-f2f9-4e3c-a463-12042e88ca4c)
+### [Invoke-ADCUnsetDnsaction64](configuration/domain-name-service/dnsaction64/70d15e0c-5bc1-4bd6-8663-85d71c4d4324)
 Configuration for dns64 action resource.
 
-### [Invoke-ADCGetDnsaction64](domain-name-service/dnsaction64/1271cbf5-6179-4776-ab8d-654d5dfca142)
+### [Invoke-ADCGetDnsaction64](configuration/domain-name-service/dnsaction64/8a635e94-211e-4aba-8821-2f1168f4910b)
 Configuration for dns64 action resource.
 
-### [Invoke-ADCAddDnsaction64](domain-name-service/dnsaction64/de3e9f29-a2ed-43ef-9756-ce331f529240)
+### [Invoke-ADCUpdateDnsaction64](configuration/domain-name-service/dnsaction64/86a21b46-e2d2-4fa8-b1dc-a616f1b86728)
 Configuration for dns64 action resource.
 
-### [Invoke-ADCDeleteDnsaction64](domain-name-service/dnsaction64/d34747ff-bfa7-4112-8f37-6e9535c66ba1)
+### [Invoke-ADCAddDnsaction64](configuration/domain-name-service/dnsaction64/b1e97f7f-fb29-4610-87fe-dfa2245baf8b)
 Configuration for dns64 action resource.
 
-### [Invoke-ADCUpdateDnsaction64](domain-name-service/dnsaction64/e90602d6-2140-4c7d-aa21-c12b4d49dcd4)
+### [Invoke-ADCDeleteDnsaction64](configuration/domain-name-service/dnsaction64/59612fba-b71a-45be-9be7-6ab6846f9ea4)
 Configuration for dns64 action resource.
 
-### [Invoke-ADCGetDnsaddrec](domain-name-service/dnsaddrec/5fce39c7-fb58-43d1-9998-a30faef70dc5)
+### [Invoke-ADCGetDnsaddrec](configuration/domain-name-service/dnsaddrec/c34da0ec-7d44-481d-bfd0-82ec00dac099)
 Configuration for address type record resource.
 
-### [Invoke-ADCAddDnsaddrec](domain-name-service/dnsaddrec/ca84f0fb-62d4-4b81-b886-e21cbc66d68c)
+### [Invoke-ADCDeleteDnsaddrec](configuration/domain-name-service/dnsaddrec/4213b995-c799-484f-b3d9-a78923a0dfdb)
 Configuration for address type record resource.
 
-### [Invoke-ADCDeleteDnsaddrec](domain-name-service/dnsaddrec/c1279380-240b-470d-a736-06d4a8cde918)
+### [Invoke-ADCAddDnsaddrec](configuration/domain-name-service/dnsaddrec/1a8fd156-e661-4583-8645-13b9d83f416b)
 Configuration for address type record resource.
 
-### [Invoke-ADCGetDnscnamerec](domain-name-service/dnscnamerec/80821b97-5ca7-4b2f-b410-aa5f2f517308)
+### [Invoke-ADCGetDnscnamerec](configuration/domain-name-service/dnscnamerec/1092ed22-5f96-4df9-9354-f26c0a7f8f42)
 Configuration for CNAME record resource.
 
-### [Invoke-ADCAddDnscnamerec](domain-name-service/dnscnamerec/0d4db18e-dc47-43b4-85a7-891fcc3b487a)
+### [Invoke-ADCDeleteDnscnamerec](configuration/domain-name-service/dnscnamerec/71eb65b5-e86f-401d-a8a6-fdbcab15ef6d)
 Configuration for CNAME record resource.
 
-### [Invoke-ADCDeleteDnscnamerec](domain-name-service/dnscnamerec/b4a88322-af77-441b-a780-c6d6a3307f1b)
+### [Invoke-ADCAddDnscnamerec](configuration/domain-name-service/dnscnamerec/1420b8f5-ffdb-4881-a7b6-e710fccfe8a8)
 Configuration for CNAME record resource.
 
-### [Invoke-ADCGetDnsglobalbinding](domain-name-service/dnsglobal_binding/82b465a3-0cf6-4cdf-a4b5-149eb1dc0bdb)
+### [Invoke-ADCGetDnsglobalbinding](configuration/domain-name-service/dnsglobal_binding/3da20bd1-92e5-4b37-bf07-0e9314ce7883)
 Binding object which returns the resources bound to dnsglobal.
 
-### [Invoke-ADCGetDnsglobaldnspolicybinding](domain-name-service/dnsglobal_dnspolicy_binding/36ef8a82-6f40-4114-9411-1778b6b45702)
+### [Invoke-ADCGetDnsglobaldnspolicybinding](configuration/domain-name-service/dnsglobal_dnspolicy_binding/a11fddc8-c4cc-40af-9701-61160f3aa754)
 Binding object showing the dnspolicy that can be bound to dnsglobal.
 
-### [Invoke-ADCAddDnsglobaldnspolicybinding](domain-name-service/dnsglobal_dnspolicy_binding/a7c6304e-0525-40d4-9b5a-98812bb956f0)
+### [Invoke-ADCDeleteDnsglobaldnspolicybinding](configuration/domain-name-service/dnsglobal_dnspolicy_binding/36c64edb-81e7-45c3-88f0-9d23106e6c9e)
 Binding object showing the dnspolicy that can be bound to dnsglobal.
 
-### [Invoke-ADCDeleteDnsglobaldnspolicybinding](domain-name-service/dnsglobal_dnspolicy_binding/b40f1bf8-275b-497a-99da-18509f2ae6d8)
+### [Invoke-ADCAddDnsglobaldnspolicybinding](configuration/domain-name-service/dnsglobal_dnspolicy_binding/62ace9bb-676a-4312-af7e-27775497a4bf)
 Binding object showing the dnspolicy that can be bound to dnsglobal.
 
-### [Invoke-ADCDeleteDnskey](domain-name-service/dnskey/09d8a075-bf53-43f7-a705-08d02dff5853)
+### [Invoke-ADCDeleteDnskey](configuration/domain-name-service/dnskey/53cd8e16-2187-4e59-963a-1fb9218defe7)
 Configuration for dns key resource.
 
-### [Invoke-ADCImportDnskey](domain-name-service/dnskey/c9f2ffe8-4737-4f11-9c21-fc89541ec73e)
+### [Invoke-ADCImportDnskey](configuration/domain-name-service/dnskey/d68f31e0-c1be-4726-b8ce-f3048b7380a0)
 Configuration for dns key resource.
 
-### [Invoke-ADCGetDnskey](domain-name-service/dnskey/472f9cd7-aee5-4173-a083-d6b725bf28fa)
+### [Invoke-ADCGetDnskey](configuration/domain-name-service/dnskey/701e67f7-28a5-47bf-a59b-860970088afd)
 Configuration for dns key resource.
 
-### [Invoke-ADCCreateDnskey](domain-name-service/dnskey/573c481e-9d5d-4096-adcb-141a73142533)
+### [Invoke-ADCUnsetDnskey](configuration/domain-name-service/dnskey/cb88988b-f27a-4bd1-9821-93594313a8ab)
 Configuration for dns key resource.
 
-### [Invoke-ADCAddDnskey](domain-name-service/dnskey/c258b755-109b-479a-95c8-71fe9d17f573)
+### [Invoke-ADCAddDnskey](configuration/domain-name-service/dnskey/6feef4d3-63d3-4fc7-8103-12db788c1560)
 Configuration for dns key resource.
 
-### [Invoke-ADCUnsetDnskey](domain-name-service/dnskey/f635d33a-12fd-423a-ab72-4c63d830eec1)
+### [Invoke-ADCCreateDnskey](configuration/domain-name-service/dnskey/650e3a4d-8d48-4a6b-9b9c-8796212f9c85)
 Configuration for dns key resource.
 
-### [Invoke-ADCUpdateDnskey](domain-name-service/dnskey/fa17f226-5037-44a2-bffe-c9d092e11d38)
+### [Invoke-ADCUpdateDnskey](configuration/domain-name-service/dnskey/0531e42f-d822-4a6b-b69f-7c545eb3c49a)
 Configuration for dns key resource.
 
-### [Invoke-ADCUnsetDnsmxrec](domain-name-service/dnsmxrec/11e5733b-8f7d-43fe-b9b0-fa5558b1705a)
+### [Invoke-ADCUnsetDnsmxrec](configuration/domain-name-service/dnsmxrec/cc4e3139-724f-4ae8-a6b3-1282f2809843)
 Configuration for MX record resource.
 
-### [Invoke-ADCGetDnsmxrec](domain-name-service/dnsmxrec/8c239f5b-589d-4f90-ba04-c2cf8f7c1203)
+### [Invoke-ADCGetDnsmxrec](configuration/domain-name-service/dnsmxrec/9615f2b1-ae1f-454c-aad4-7a608a58b58c)
 Configuration for MX record resource.
 
-### [Invoke-ADCAddDnsmxrec](domain-name-service/dnsmxrec/f61c6a40-1c07-4291-8b2a-47e69ad925b0)
+### [Invoke-ADCUpdateDnsmxrec](configuration/domain-name-service/dnsmxrec/bf812eae-ab64-4bfc-b0ed-5f840990f009)
 Configuration for MX record resource.
 
-### [Invoke-ADCDeleteDnsmxrec](domain-name-service/dnsmxrec/f87abb14-047b-4715-9164-0dc0dfa3c471)
+### [Invoke-ADCAddDnsmxrec](configuration/domain-name-service/dnsmxrec/236492fa-325a-471a-890b-30e88385c73c)
 Configuration for MX record resource.
 
-### [Invoke-ADCUpdateDnsmxrec](domain-name-service/dnsmxrec/8a3e4f8e-8c17-49fb-af12-67fda1307c1e)
+### [Invoke-ADCDeleteDnsmxrec](configuration/domain-name-service/dnsmxrec/0cc55745-e442-45bb-be99-c29b927b21f3)
 Configuration for MX record resource.
 
-### [Invoke-ADCEnableDnsnameserver](domain-name-service/dnsnameserver/6d8032ef-4a64-4299-9d0d-2392fa0b0802)
+### [Invoke-ADCEnableDnsnameserver](configuration/domain-name-service/dnsnameserver/047af943-960f-43eb-9e5a-7d91a8449782)
 Configuration for name server resource.
 
-### [Invoke-ADCDisableDnsnameserver](domain-name-service/dnsnameserver/29373dc0-e428-4982-bf73-a2c69985b34b)
+### [Invoke-ADCDisableDnsnameserver](configuration/domain-name-service/dnsnameserver/ba8e8e59-8707-4b68-aec7-17907d8dbab0)
 Configuration for name server resource.
 
-### [Invoke-ADCGetDnsnameserver](domain-name-service/dnsnameserver/9ff6db44-7bda-449f-ac25-541e60797e28)
+### [Invoke-ADCGetDnsnameserver](configuration/domain-name-service/dnsnameserver/31419f37-3885-42ae-8c36-178b8554c1c8)
 Configuration for name server resource.
 
-### [Invoke-ADCUpdateDnsnameserver](domain-name-service/dnsnameserver/eb45d8f4-dd0c-4e7f-9f78-1eb08140947f)
+### [Invoke-ADCDeleteDnsnameserver](configuration/domain-name-service/dnsnameserver/da2f8e94-5624-42d6-8ab4-c32548fcd977)
 Configuration for name server resource.
 
-### [Invoke-ADCAddDnsnameserver](domain-name-service/dnsnameserver/f7a0e743-0478-4194-aaee-c68b51455516)
+### [Invoke-ADCAddDnsnameserver](configuration/domain-name-service/dnsnameserver/054cdd51-c064-4192-8289-923c0e5c2ac3)
 Configuration for name server resource.
 
-### [Invoke-ADCDeleteDnsnameserver](domain-name-service/dnsnameserver/fb57ff38-22ce-45aa-8082-ea5d7064c8cc)
+### [Invoke-ADCUpdateDnsnameserver](configuration/domain-name-service/dnsnameserver/852a6e74-202a-4296-9d59-52e81a7cba25)
 Configuration for name server resource.
 
-### [Invoke-ADCUnsetDnsnameserver](domain-name-service/dnsnameserver/fd5d7a0e-a3a0-4c28-a3cb-edb5b6cf5414)
+### [Invoke-ADCUnsetDnsnameserver](configuration/domain-name-service/dnsnameserver/8e602b93-e593-4279-93d7-3826ca856666)
 Configuration for name server resource.
 
-### [Invoke-ADCGetDnsnaptrrec](domain-name-service/dnsnaptrrec/a7018f2f-f68b-4818-8fe3-d6533437a338)
+### [Invoke-ADCGetDnsnaptrrec](configuration/domain-name-service/dnsnaptrrec/c676b6a2-d9ab-4951-89bc-a719c630e53d)
 Configuration for NAPTR record resource.
 
-### [Invoke-ADCAddDnsnaptrrec](domain-name-service/dnsnaptrrec/ce55b4f6-a3d3-4156-80ff-e9b993f4b396)
+### [Invoke-ADCDeleteDnsnaptrrec](configuration/domain-name-service/dnsnaptrrec/15ff4c83-be18-42ba-b362-76b1739dd71e)
 Configuration for NAPTR record resource.
 
-### [Invoke-ADCDeleteDnsnaptrrec](domain-name-service/dnsnaptrrec/c07ec559-74b2-49be-ba7c-1afd9031572c)
+### [Invoke-ADCAddDnsnaptrrec](configuration/domain-name-service/dnsnaptrrec/f1034540-d032-42cf-a17e-e07d5ef5605e)
 Configuration for NAPTR record resource.
 
-### [Invoke-ADCGetDnsnsecrec](domain-name-service/dnsnsecrec/5590cc24-0e4e-464c-834a-a01b808a8de6)
+### [Invoke-ADCGetDnsnsecrec](configuration/domain-name-service/dnsnsecrec/f47cdc54-1cdb-4c77-a224-2f284bd1195c)
 Configuration for 0 resource.
 
-### [Invoke-ADCGetDnsnsrec](domain-name-service/dnsnsrec/66c1aebf-874c-4aa5-a41f-cd6bb06b8780)
+### [Invoke-ADCGetDnsnsrec](configuration/domain-name-service/dnsnsrec/eece870f-c57e-4a0e-b5ab-5b09a7ccc23f)
 Configuration for name server record resource.
 
-### [Invoke-ADCAddDnsnsrec](domain-name-service/dnsnsrec/3de79d76-0bca-4dd1-b89a-64884e60ffbe)
+### [Invoke-ADCDeleteDnsnsrec](configuration/domain-name-service/dnsnsrec/a7caf880-f55d-461e-b709-e5b0866ea181)
 Configuration for name server record resource.
 
-### [Invoke-ADCDeleteDnsnsrec](domain-name-service/dnsnsrec/f13e9525-99be-4329-a3e6-0c8440a47696)
+### [Invoke-ADCAddDnsnsrec](configuration/domain-name-service/dnsnsrec/eb834a87-28cd-4e88-8979-c74a22ddd8f8)
 Configuration for name server record resource.
 
-### [Invoke-ADCGetDnsparameter](domain-name-service/dnsparameter/8cb4d65a-11b6-4725-8023-bd97500dc261)
+### [Invoke-ADCGetDnsparameter](configuration/domain-name-service/dnsparameter/046d298b-494c-4509-93c4-19b2fdeb08cd)
 Configuration for DNS parameter resource.
 
-### [Invoke-ADCUpdateDnsparameter](domain-name-service/dnsparameter/e6ae2ac0-6401-4dc4-9c84-f62798f84050)
+### [Invoke-ADCUnsetDnsparameter](configuration/domain-name-service/dnsparameter/0e6b8893-bf22-4295-9b48-ab0ebc487393)
 Configuration for DNS parameter resource.
 
-### [Invoke-ADCUnsetDnsparameter](domain-name-service/dnsparameter/2e7d8b54-1d61-45e1-a472-dfa66cfd4a6e)
+### [Invoke-ADCUpdateDnsparameter](configuration/domain-name-service/dnsparameter/168f7345-d9d8-44a6-9f85-346d3ea7102f)
 Configuration for DNS parameter resource.
 
-### [Invoke-ADCUnsetDnspolicy](domain-name-service/dnspolicy/93e94b74-3135-46a1-9781-8cf760c4a70d)
+### [Invoke-ADCUnsetDnspolicy](configuration/domain-name-service/dnspolicy/0e0be070-ad70-41fa-b2d0-049e9dd65462)
 Configuration for DNS policy resource.
 
-### [Invoke-ADCGetDnspolicy](domain-name-service/dnspolicy/6dfb5fd0-b058-49d1-9364-1f125be6faed)
+### [Invoke-ADCGetDnspolicy](configuration/domain-name-service/dnspolicy/925bc153-958e-4131-ac27-81644e44cd3c)
 Configuration for DNS policy resource.
 
-### [Invoke-ADCAddDnspolicy](domain-name-service/dnspolicy/e07eeae0-a239-4d79-ae5e-ad22adf51197)
+### [Invoke-ADCUpdateDnspolicy](configuration/domain-name-service/dnspolicy/df40e0b4-64b5-40ee-b6f6-753e647b4ac0)
 Configuration for DNS policy resource.
 
-### [Invoke-ADCDeleteDnspolicy](domain-name-service/dnspolicy/df8e0e43-6d30-4382-ad74-d347fd597c09)
+### [Invoke-ADCAddDnspolicy](configuration/domain-name-service/dnspolicy/3bde0200-e676-4520-bce9-41dda912f5d5)
 Configuration for DNS policy resource.
 
-### [Invoke-ADCUpdateDnspolicy](domain-name-service/dnspolicy/18edd2be-47ce-42ae-ab96-a4f52027017b)
+### [Invoke-ADCDeleteDnspolicy](configuration/domain-name-service/dnspolicy/df670d86-58d6-4eae-997e-d48c6e7b43ac)
 Configuration for DNS policy resource.
 
-### [Invoke-ADCGetDnspolicybinding](domain-name-service/dnspolicy_binding/671f932f-5526-407b-a08a-b873bcbe22d0)
+### [Invoke-ADCGetDnspolicybinding](configuration/domain-name-service/dnspolicy_binding/e07dc9ed-79d3-49a4-9d52-d10ac881014a)
 Binding object which returns the resources bound to dnspolicy.
 
-### [Invoke-ADCGetDnspolicydnsglobalbinding](domain-name-service/dnspolicy_dnsglobal_binding/1948ac46-a97e-4798-a4cf-a0bb768ec0f0)
+### [Invoke-ADCGetDnspolicydnsglobalbinding](configuration/domain-name-service/dnspolicy_dnsglobal_binding/1db4de2e-868c-4bba-bd78-c797d9904122)
 Binding object showing the dnsglobal that can be bound to dnspolicy.
 
-### [Invoke-ADCGetDnspolicydnspolicylabelbinding](domain-name-service/dnspolicy_dnspolicylabel_binding/4d6bc259-3f84-4551-95f4-416bf2b4bf90)
+### [Invoke-ADCGetDnspolicydnspolicylabelbinding](configuration/domain-name-service/dnspolicy_dnspolicylabel_binding/5a8bcfa8-2888-41ba-b5e3-de89f38e4919)
 Binding object showing the dnspolicylabel that can be bound to dnspolicy.
 
-### [Invoke-ADCDeleteDnspolicy64](domain-name-service/dnspolicy64/31386a8d-4b7d-4825-b6f4-a75fd07e7557)
+### [Invoke-ADCGetDnspolicy64](configuration/domain-name-service/dnspolicy64/8c8f5bc2-f32e-43c7-9bf1-ee1496c73e78)
 Configuration for dns64 policy resource.
 
-### [Invoke-ADCGetDnspolicy64](domain-name-service/dnspolicy64/93078a24-5a2f-463e-8206-8a5514a02c1e)
+### [Invoke-ADCAddDnspolicy64](configuration/domain-name-service/dnspolicy64/3d4f1af9-b439-4e3e-b0c3-15479c1ecae9)
 Configuration for dns64 policy resource.
 
-### [Invoke-ADCUpdateDnspolicy64](domain-name-service/dnspolicy64/79570e92-e212-469a-b53e-764b117bc7e5)
+### [Invoke-ADCDeleteDnspolicy64](configuration/domain-name-service/dnspolicy64/25ef216e-0f05-4dd0-8e33-ce01a3564a73)
 Configuration for dns64 policy resource.
 
-### [Invoke-ADCAddDnspolicy64](domain-name-service/dnspolicy64/35f6af2a-c3db-4236-86e8-803ff26be41a)
+### [Invoke-ADCUpdateDnspolicy64](configuration/domain-name-service/dnspolicy64/b3fc2d8d-eb8a-4ed0-ad60-4d252dc6e1cf)
 Configuration for dns64 policy resource.
 
-### [Invoke-ADCGetDnspolicy64binding](domain-name-service/dnspolicy64_binding/def04846-d55f-4cfc-9e44-4edac5c96017)
+### [Invoke-ADCGetDnspolicy64binding](configuration/domain-name-service/dnspolicy64_binding/d9c92828-0c12-4053-ba34-4363f0aafec5)
 Binding object which returns the resources bound to dnspolicy64.
 
-### [Invoke-ADCGetDnspolicy64lbvserverbinding](domain-name-service/dnspolicy64_lbvserver_binding/17b4ab0b-8611-4fa8-97fb-018236d99229)
+### [Invoke-ADCGetDnspolicy64lbvserverbinding](configuration/domain-name-service/dnspolicy64_lbvserver_binding/0def0c89-c7e4-4a71-b98b-03997a52dd22)
 Binding object showing the lbvserver that can be bound to dnspolicy64.
 
-### [Invoke-ADCRenameDnspolicylabel](domain-name-service/dnspolicylabel/a952e771-9d46-4c7d-a3b4-f19796a9a479)
+### [Invoke-ADCAddDnspolicylabel](configuration/domain-name-service/dnspolicylabel/c0797d3b-a4ee-43af-82aa-08b7cac79b9a)
 Configuration for dns policy label resource.
 
-### [Invoke-ADCGetDnspolicylabelStats](domain-name-service/dnspolicylabel/7241a279-f450-4f89-a0ef-2a67ead3db5e)
-Statistics for dns policy label resource.
-
-### [Invoke-ADCAddDnspolicylabel](domain-name-service/dnspolicylabel/190b13a0-a374-459d-9949-08d33e3fe79a)
+### [Invoke-ADCRenameDnspolicylabel](configuration/domain-name-service/dnspolicylabel/b2088dbf-f06f-48fa-a505-e856ca56923e)
 Configuration for dns policy label resource.
 
-### [Invoke-ADCDeleteDnspolicylabel](domain-name-service/dnspolicylabel/84a9401d-5ab4-4314-a4f8-b9739f71f8fc)
+### [Invoke-ADCDeleteDnspolicylabel](configuration/domain-name-service/dnspolicylabel/57dfd12e-8f1a-4813-a656-3d56e558a13a)
 Configuration for dns policy label resource.
 
-### [Invoke-ADCGetDnspolicylabel](domain-name-service/dnspolicylabel/b4e5a739-4e9b-4940-992a-dba0d4af6b78)
+### [Invoke-ADCGetDnspolicylabel](configuration/domain-name-service/dnspolicylabel/a91fb31f-a163-4f63-a9aa-75dcb1c095c4)
 Configuration for dns policy label resource.
 
-### [Invoke-ADCGetDnspolicylabelbinding](domain-name-service/dnspolicylabel_binding/55434a62-0a3b-4461-9116-7b9a2297aadc)
+### [Invoke-ADCGetDnspolicylabelbinding](configuration/domain-name-service/dnspolicylabel_binding/3e543632-30d9-4e54-bfd2-0cdd49cb072f)
 Binding object which returns the resources bound to dnspolicylabel.
 
-### [Invoke-ADCGetDnspolicylabeldnspolicybinding](domain-name-service/dnspolicylabel_dnspolicy_binding/47b203f7-834c-4312-bbe5-c05f2bc3d0af)
+### [Invoke-ADCAddDnspolicylabeldnspolicybinding](configuration/domain-name-service/dnspolicylabel_dnspolicy_binding/ffeb7ee4-8ae1-4fc8-bcaa-b145a0e7f1ac)
 Binding object showing the dnspolicy that can be bound to dnspolicylabel.
 
-### [Invoke-ADCDeleteDnspolicylabeldnspolicybinding](domain-name-service/dnspolicylabel_dnspolicy_binding/3ad84a7d-d904-4391-a726-6aa1c911906f)
+### [Invoke-ADCGetDnspolicylabeldnspolicybinding](configuration/domain-name-service/dnspolicylabel_dnspolicy_binding/75e945f8-6e7f-40b7-9f24-0cbeda4b4bae)
 Binding object showing the dnspolicy that can be bound to dnspolicylabel.
 
-### [Invoke-ADCAddDnspolicylabeldnspolicybinding](domain-name-service/dnspolicylabel_dnspolicy_binding/642267fb-f6de-49f7-94fb-85b91512bd4f)
+### [Invoke-ADCDeleteDnspolicylabeldnspolicybinding](configuration/domain-name-service/dnspolicylabel_dnspolicy_binding/c60401f9-c731-4468-827a-e359b8eb4534)
 Binding object showing the dnspolicy that can be bound to dnspolicylabel.
 
-### [Invoke-ADCGetDnspolicylabelpolicybindingbinding](domain-name-service/dnspolicylabel_policybinding_binding/2ed66b24-0311-4c2d-86e7-167093330939)
+### [Invoke-ADCGetDnspolicylabelpolicybindingbinding](configuration/domain-name-service/dnspolicylabel_policybinding_binding/1dc5b10c-3e45-4731-824f-f670bced8858)
 Binding object showing the policybinding that can be bound to dnspolicylabel.
 
-### [Invoke-ADCGetDnsprofile](domain-name-service/dnsprofile/a878bcd2-f253-4648-8156-9dce6b0902c9)
+### [Invoke-ADCDeleteDnsprofile](configuration/domain-name-service/dnsprofile/35da05ee-b73e-4148-9df8-4a709046af0a)
 Configuration for DNS profile resource.
 
-### [Invoke-ADCDeleteDnsprofile](domain-name-service/dnsprofile/3bdc314b-20fd-4e3c-8a1e-d83f119c1c47)
+### [Invoke-ADCGetDnsprofile](configuration/domain-name-service/dnsprofile/a383a254-2b15-4e23-be7a-79e464727fd7)
 Configuration for DNS profile resource.
 
-### [Invoke-ADCAddDnsprofile](domain-name-service/dnsprofile/04b9c6ab-3a0c-4365-a90e-162970b3c2e7)
+### [Invoke-ADCUnsetDnsprofile](configuration/domain-name-service/dnsprofile/c0cf777f-b069-4c19-93b2-b358015ec0de)
 Configuration for DNS profile resource.
 
-### [Invoke-ADCUpdateDnsprofile](domain-name-service/dnsprofile/513b54f7-2dcf-4288-a784-5b468d4b8ac4)
+### [Invoke-ADCAddDnsprofile](configuration/domain-name-service/dnsprofile/a904a13b-ba1d-41ae-9a70-584fdb563e2d)
 Configuration for DNS profile resource.
 
-### [Invoke-ADCUnsetDnsprofile](domain-name-service/dnsprofile/4316bbd8-d2f4-42a9-9b35-a81759346675)
+### [Invoke-ADCUpdateDnsprofile](configuration/domain-name-service/dnsprofile/aba1c362-f4c3-48ba-9910-afdb6ef0d36b)
 Configuration for DNS profile resource.
 
-### [Invoke-ADCFlushDnsproxyrecords](domain-name-service/dnsproxyrecords/2a686654-162d-4d6b-9bd8-8e081b6e66b3)
+### [Invoke-ADCFlushDnsproxyrecords](configuration/domain-name-service/dnsproxyrecords/c9652aa5-b66b-4bdc-b6c6-11dc7c41e69b)
 Configuration for proxy record resource.
 
-### [Invoke-ADCGetDnsptrrec](domain-name-service/dnsptrrec/b6f33a5f-84c5-4c64-9474-92ece2de25cd)
+### [Invoke-ADCGetDnsptrrec](configuration/domain-name-service/dnsptrrec/30241836-8949-454b-9f21-d1d15390bcb6)
 Configuration for PTR record resource.
 
-### [Invoke-ADCAddDnsptrrec](domain-name-service/dnsptrrec/31489086-2a06-4903-9010-7b5cdb561af3)
+### [Invoke-ADCDeleteDnsptrrec](configuration/domain-name-service/dnsptrrec/9f4d2abb-fdb2-4ff2-ae9d-9f044cdfdabe)
 Configuration for PTR record resource.
 
-### [Invoke-ADCDeleteDnsptrrec](domain-name-service/dnsptrrec/b9f8e438-1962-4eb7-b1dd-09b91e481e00)
+### [Invoke-ADCAddDnsptrrec](configuration/domain-name-service/dnsptrrec/4e8deb4b-980c-49ad-8623-71a388d524e3)
 Configuration for PTR record resource.
 
-### [Invoke-ADCGetDnsrecordsStats](domain-name-service/dnsrecords/d96fbfc9-c8a6-4f06-afc5-1965a8591b4e)
-Read/write properties
-
-### [Invoke-ADCUpdateDnssoarec](domain-name-service/dnssoarec/43c29321-9310-4a0d-a179-8b1704e67b42)
+### [Invoke-ADCUnsetDnssoarec](configuration/domain-name-service/dnssoarec/7123cb79-08dd-40e1-87e0-e61738b6feb2)
 Configuration for SOA record resource.
 
-### [Invoke-ADCDeleteDnssoarec](domain-name-service/dnssoarec/16bbf479-b75b-4349-b449-6729fa828fa6)
+### [Invoke-ADCGetDnssoarec](configuration/domain-name-service/dnssoarec/03ce7f36-16ed-468e-9635-398309f3f65e)
 Configuration for SOA record resource.
 
-### [Invoke-ADCAddDnssoarec](domain-name-service/dnssoarec/189e62bb-e9e8-4af1-9c15-b9e96ac48c0b)
+### [Invoke-ADCUpdateDnssoarec](configuration/domain-name-service/dnssoarec/4845d652-23ce-4eee-aa48-3fd2dcf7b1cf)
 Configuration for SOA record resource.
 
-### [Invoke-ADCUnsetDnssoarec](domain-name-service/dnssoarec/fe33e1f9-308e-45a3-8195-a2940c8be2ba)
+### [Invoke-ADCAddDnssoarec](configuration/domain-name-service/dnssoarec/41e078d3-2350-4a9d-9ed3-c72d00da10d5)
 Configuration for SOA record resource.
 
-### [Invoke-ADCGetDnssoarec](domain-name-service/dnssoarec/6b815403-2102-4810-8772-5fbafd070bc3)
+### [Invoke-ADCDeleteDnssoarec](configuration/domain-name-service/dnssoarec/ba75ddc3-1b09-46fe-be21-a3d428b2ccde)
 Configuration for SOA record resource.
 
-### [Invoke-ADCDeleteDnssrvrec](domain-name-service/dnssrvrec/81218619-53b4-463b-873c-277a548298d7)
+### [Invoke-ADCUnsetDnssrvrec](configuration/domain-name-service/dnssrvrec/19554491-91ea-4f70-b0a6-962b31449387)
 Configuration for server record resource.
 
-### [Invoke-ADCGetDnssrvrec](domain-name-service/dnssrvrec/f3e0cbc6-a463-4b33-a306-94562861bba1)
+### [Invoke-ADCGetDnssrvrec](configuration/domain-name-service/dnssrvrec/eb1afcb5-25db-44db-8d11-9986543adf47)
 Configuration for server record resource.
 
-### [Invoke-ADCUpdateDnssrvrec](domain-name-service/dnssrvrec/1d6302df-89cd-4cb8-af22-f41d92108436)
+### [Invoke-ADCUpdateDnssrvrec](configuration/domain-name-service/dnssrvrec/668304d3-3e4e-4e8e-8dec-5e3f1c9677f8)
 Configuration for server record resource.
 
-### [Invoke-ADCUnsetDnssrvrec](domain-name-service/dnssrvrec/a302cf8b-8938-4156-a5f1-dcd47491a005)
+### [Invoke-ADCAddDnssrvrec](configuration/domain-name-service/dnssrvrec/3c914e44-3e14-4d6e-87b0-a3526aac677c)
 Configuration for server record resource.
 
-### [Invoke-ADCAddDnssrvrec](domain-name-service/dnssrvrec/76a0d7c5-17ed-437a-a0d2-630778a964f6)
+### [Invoke-ADCDeleteDnssrvrec](configuration/domain-name-service/dnssrvrec/4d69b7f5-66fa-4022-9379-f8f60ce8a039)
 Configuration for server record resource.
 
-### [Invoke-ADCFlushDnssubnetcache](domain-name-service/dnssubnetcache/0e9e91cf-eee9-4077-811a-03f14e4ab3d9)
+### [Invoke-ADCGetDnssubnetcache](configuration/domain-name-service/dnssubnetcache/66210ad7-74a3-4c2b-b507-e9c46a7746a9)
 Configuration for subnet cache resource.
 
-### [Invoke-ADCGetDnssubnetcache](domain-name-service/dnssubnetcache/77b93b60-f154-4469-aa3c-eb49b2c1c4f1)
+### [Invoke-ADCFlushDnssubnetcache](configuration/domain-name-service/dnssubnetcache/9a4ae180-af2c-4311-b0c9-f058b9f271ad)
 Configuration for subnet cache resource.
 
-### [Invoke-ADCDeleteDnssuffix](domain-name-service/dnssuffix/1672f083-e55c-412e-b125-84e581e35b2b)
+### [Invoke-ADCGetDnssuffix](configuration/domain-name-service/dnssuffix/82cebbca-e76d-4bcb-b114-16e15ea7088d)
 Configuration for DNS suffix resource.
 
-### [Invoke-ADCGetDnssuffix](domain-name-service/dnssuffix/98fda271-696f-47c1-892e-45d6d475c442)
+### [Invoke-ADCDeleteDnssuffix](configuration/domain-name-service/dnssuffix/1af13222-882b-48fb-b38f-01ee64ff6b11)
 Configuration for DNS suffix resource.
 
-### [Invoke-ADCAddDnssuffix](domain-name-service/dnssuffix/e8fefaf7-108a-4ed6-94df-649dcb0949b1)
+### [Invoke-ADCAddDnssuffix](configuration/domain-name-service/dnssuffix/db3e0558-5999-4b71-9c93-c3dd7a45f513)
 Configuration for DNS suffix resource.
 
-### [Invoke-ADCAddDnstxtrec](domain-name-service/dnstxtrec/b1a0964c-90db-44ab-8f3f-494f5c3bbbbc)
+### [Invoke-ADCGetDnstxtrec](configuration/domain-name-service/dnstxtrec/bf397863-8570-47c6-982d-0862ef3c9d40)
 Configuration for TXT record resource.
 
-### [Invoke-ADCDeleteDnstxtrec](domain-name-service/dnstxtrec/9407f372-6e04-4ba9-b3d1-646482e7d491)
+### [Invoke-ADCDeleteDnstxtrec](configuration/domain-name-service/dnstxtrec/2bcbac0f-458c-4857-8884-34ed72a391b4)
 Configuration for TXT record resource.
 
-### [Invoke-ADCGetDnstxtrec](domain-name-service/dnstxtrec/01a5a0c0-2bb5-4476-86ee-a42b335b1762)
+### [Invoke-ADCAddDnstxtrec](configuration/domain-name-service/dnstxtrec/5e055398-7dcf-4aae-9ea5-af7efd1ad2bb)
 Configuration for TXT record resource.
 
-### [Invoke-ADCDeleteDnsview](domain-name-service/dnsview/851aba53-f4f6-4785-b5ed-eb3bdeadc471)
+### [Invoke-ADCGetDnsview](configuration/domain-name-service/dnsview/bae5dcd9-33fd-45f5-b360-2266433f2fc2)
 Configuration for DNS view resource.
 
-### [Invoke-ADCGetDnsview](domain-name-service/dnsview/d1957427-04d6-421a-b87b-bd6efd911c25)
+### [Invoke-ADCDeleteDnsview](configuration/domain-name-service/dnsview/d8d1d8ad-3974-4b97-b81e-58589e4d559f)
 Configuration for DNS view resource.
 
-### [Invoke-ADCAddDnsview](domain-name-service/dnsview/f9cbcd92-2419-411c-bfbd-ecbb2ee523af)
+### [Invoke-ADCAddDnsview](configuration/domain-name-service/dnsview/4bb4a1e2-5dea-4567-bf95-6b97b20898ff)
 Configuration for DNS view resource.
 
-### [Invoke-ADCGetDnsviewbinding](domain-name-service/dnsview_binding/1643817d-fa10-40ac-971f-45ee46ec54ad)
+### [Invoke-ADCGetDnsviewbinding](configuration/domain-name-service/dnsview_binding/875a853d-248d-4f76-b44a-81ebbd0470cd)
 Binding object which returns the resources bound to dnsview.
 
-### [Invoke-ADCGetDnsviewdnspolicybinding](domain-name-service/dnsview_dnspolicy_binding/d2742b83-6b28-45f0-a0d5-78fa798fdf9a)
+### [Invoke-ADCGetDnsviewdnspolicybinding](configuration/domain-name-service/dnsview_dnspolicy_binding/bae66fc9-ff55-42df-8cf0-9c8b03aa166d)
 Binding object showing the dnspolicy that can be bound to dnsview.
 
-### [Invoke-ADCGetDnsviewgslbservicebinding](domain-name-service/dnsview_gslbservice_binding/3e0d322b-1d33-4d63-b17d-64778050edaa)
+### [Invoke-ADCGetDnsviewgslbservicebinding](configuration/domain-name-service/dnsview_gslbservice_binding/9db26afc-fdf5-45c6-8aef-134ff6b39075)
 Binding object showing the gslbservice that can be bound to dnsview.
 
-### [Invoke-ADCUnsignDnszone](domain-name-service/dnszone/84b3a005-4080-4300-b18d-39a354798469)
+### [Invoke-ADCSignDnszone](configuration/domain-name-service/dnszone/fdd16c05-1f83-495f-8780-52cd06436db7)
 Configuration for DNS zone resource.
 
-### [Invoke-ADCUpdateDnszone](domain-name-service/dnszone/4222746e-4837-4b7f-b6bb-86d42b206487)
+### [Invoke-ADCUnsignDnszone](configuration/domain-name-service/dnszone/18ff8afc-6585-4a07-91c1-b20c0e5ca825)
 Configuration for DNS zone resource.
 
-### [Invoke-ADCAddDnszone](domain-name-service/dnszone/c69fc811-50b0-4912-84da-5a3bf3ae6aa6)
+### [Invoke-ADCGetDnszone](configuration/domain-name-service/dnszone/cebcec34-6d0b-4b28-985f-643a753bf8fc)
 Configuration for DNS zone resource.
 
-### [Invoke-ADCGetDnszone](domain-name-service/dnszone/7d193452-81b7-4ad9-bb58-5a3a4119a5d9)
+### [Invoke-ADCDeleteDnszone](configuration/domain-name-service/dnszone/787ed997-12be-4d0e-9ca3-23272d17b0d4)
 Configuration for DNS zone resource.
 
-### [Invoke-ADCSignDnszone](domain-name-service/dnszone/da0f066b-1903-4169-abd1-6ead597594d5)
+### [Invoke-ADCAddDnszone](configuration/domain-name-service/dnszone/67dadb84-752f-4760-a838-5ab5226e83a3)
 Configuration for DNS zone resource.
 
-### [Invoke-ADCDeleteDnszone](domain-name-service/dnszone/f9f5a8f9-080f-4c37-9bba-48cce9d99d33)
+### [Invoke-ADCUpdateDnszone](configuration/domain-name-service/dnszone/8cd6f999-3326-4912-80e4-c8f93e745950)
 Configuration for DNS zone resource.
 
-### [Invoke-ADCUnsetDnszone](domain-name-service/dnszone/12a27a1c-a097-4ebe-9826-314afa435cd3)
+### [Invoke-ADCUnsetDnszone](configuration/domain-name-service/dnszone/a7ccf166-2ff9-4b83-b104-13d3e9c65f04)
 Configuration for DNS zone resource.
 
-### [Invoke-ADCGetDnszonebinding](domain-name-service/dnszone_binding/23b9eb13-0ea3-4017-a17c-48ad0686bc11)
+### [Invoke-ADCGetDnszonebinding](configuration/domain-name-service/dnszone_binding/ef6d219c-4ae3-438e-9ea7-8d87637163ff)
 Binding object which returns the resources bound to dnszone.
 
-### [Invoke-ADCGetDnszonednskeybinding](domain-name-service/dnszone_dnskey_binding/86d88127-a045-4a4c-be5e-d8da2f29ddba)
+### [Invoke-ADCGetDnszonednskeybinding](configuration/domain-name-service/dnszone_dnskey_binding/d4c60fa5-8989-4f47-b2e6-0e9fb883b006)
 Binding object showing the dnskey that can be bound to dnszone.
 
-### [Invoke-ADCGetDnszonedomainbinding](domain-name-service/dnszone_domain_binding/17467079-7c6c-45fe-a759-74b2901c60c8)
+### [Invoke-ADCGetDnszonedomainbinding](configuration/domain-name-service/dnszone_domain_binding/b4b28772-3742-4e46-8bba-2e6a3224f22b)
 Binding object showing the domain that can be bound to dnszone.
 
 

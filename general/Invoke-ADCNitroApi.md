@@ -24,10 +24,10 @@ Invoke-ADCNitroApi -ADCSession $ADCSession -Method GET -Type nsip
 
 ### EXAMPLE 2
 ```
-$Payload = @{ name = $name }
+$Payload = @{ name = $name }; Invoke-ADCNitroApi -ADCSession $ADCSession -Method POST -NitroPath nitro/v1/config -Type lbvserver -Action enable -Payload $Payload
 ```
 
-Invoke-ADCNitroApi -ADCSession $ADCSession -Method POST -NitroPath nitro/v1/config -Type lbvserver -Action enable -Payload $Payload
+Specify payload and invoke the specified api
 
 ## PARAMETERS
 

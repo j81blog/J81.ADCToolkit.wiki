@@ -2,7 +2,7 @@
 ## Description
 Bidirectional Forwarding Detection
 
-### [Invoke-ADCGetBfdsession](bfd/bfdsession/783dfc72-e487-42be-a865-31521834d935)
+### [Invoke-ADCGetBfdsession](configuration/bfd/bfdsession/a997008f-eb9c-418d-a574-b345191e39ad)
 Configuration for BFD configuration resource.
 
 

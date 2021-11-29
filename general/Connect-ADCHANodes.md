@@ -17,8 +17,10 @@ Establish a session with (all) Citrix ADCs in a HA configuration
 
 ### EXAMPLE 1
 ```
-Connect-ADCNode -ManagementURL https://citrixacd.domain.local -Credential (Get-Credential)
+Connect-ADCHANode -ManagementURL https://citrixacd.domain.local -Credential (Get-Credential)
 ```
+
+Connect to the ADC  nodes with specified management url and credential
 
 ## PARAMETERS
 
@@ -107,7 +109,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## NOTES
 File Name : Connect-ADCHANodes
-Version   : v2111.1520
+Version   : v2111.2522
 Author    : John Billekens
 Requires  : PowerShell v5.1 and up
             ADC 11.x and up

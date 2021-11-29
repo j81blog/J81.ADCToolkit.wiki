@@ -2,64 +2,58 @@
 ## Description
 Application Level Quality of Experience configuration
 
-### [Invoke-ADCGetAppqoeStats](appqoe/appqoe/4b237088-1ffd-4ec8-b159-b6494b181aad)
-Statistics for appqoe.
-
-### [Invoke-ADCAddAppqoeaction](appqoe/appqoeaction/544f05bd-1edb-4572-b3fd-759f70e415ab)
+### [Invoke-ADCAddAppqoeaction](configuration/appqoe/appqoeaction/5796f6ae-82b7-4fdf-97e9-7f26520b6235)
 Configuration for AppQoS action resource.
 
-### [Invoke-ADCGetAppqoeaction](appqoe/appqoeaction/7b712afe-3a57-417d-840c-7905563c9d6c)
+### [Invoke-ADCGetAppqoeaction](configuration/appqoe/appqoeaction/b68cdb4e-93d4-4ecc-8132-2173211603f7)
 Configuration for AppQoS action resource.
 
-### [Invoke-ADCUnsetAppqoeaction](appqoe/appqoeaction/ec6b9b16-6c5b-43b5-82ef-9d88bb94ae73)
+### [Invoke-ADCUpdateAppqoeaction](configuration/appqoe/appqoeaction/e77b9232-541c-4c1c-a96a-35cc4ff3a4bf)
 Configuration for AppQoS action resource.
 
-### [Invoke-ADCDeleteAppqoeaction](appqoe/appqoeaction/895ebef7-1f2d-4c51-a20d-d21806cfda73)
+### [Invoke-ADCUnsetAppqoeaction](configuration/appqoe/appqoeaction/00b8055b-0b42-4734-8930-272839907c6a)
 Configuration for AppQoS action resource.
 
-### [Invoke-ADCUpdateAppqoeaction](appqoe/appqoeaction/4d2fc3d8-a385-4d45-bf5f-4e5584be15d7)
+### [Invoke-ADCDeleteAppqoeaction](configuration/appqoe/appqoeaction/0b57a097-caa9-4095-a7c9-30a440fae561)
 Configuration for AppQoS action resource.
 
-### [Invoke-ADCGetAppqoecustomresp](appqoe/appqoecustomresp/dad4fa2c-6b1a-4297-9aec-de4df4457ec2)
+### [Invoke-ADCImportAppqoecustomresp](configuration/appqoe/appqoecustomresp/a77b0ee0-88e2-4ca7-93a3-92ea59f39beb)
 Configuration for AppQoE custom response page resource.
 
-### [Invoke-ADCImportAppqoecustomresp](appqoe/appqoecustomresp/c7849579-5907-4428-a601-3469e5167e31)
+### [Invoke-ADCGetAppqoecustomresp](configuration/appqoe/appqoecustomresp/4e4a4b60-ad18-4987-ae8f-2b8dfcd8cfc5)
 Configuration for AppQoE custom response page resource.
 
-### [Invoke-ADCChangeAppqoecustomresp](appqoe/appqoecustomresp/20d7b323-5441-4e0b-8141-c481f061d216)
+### [Invoke-ADCChangeAppqoecustomresp](configuration/appqoe/appqoecustomresp/ef405f52-689a-4fd8-85f6-491713439d26)
 Configuration for AppQoE custom response page resource.
 
-### [Invoke-ADCDeleteAppqoecustomresp](appqoe/appqoecustomresp/ae105051-6972-470d-9554-dd85dac489d8)
+### [Invoke-ADCDeleteAppqoecustomresp](configuration/appqoe/appqoecustomresp/e1aa9a1b-549b-4fb3-b329-0ad03cb9d287)
 Configuration for AppQoE custom response page resource.
 
-### [Invoke-ADCGetAppqoeparameter](appqoe/appqoeparameter/e5f8e9ca-33c4-44b2-ab5e-3626293b3e71)
+### [Invoke-ADCGetAppqoeparameter](configuration/appqoe/appqoeparameter/f90a9c1e-2fdf-4f43-8150-e13d4bb8dcc9)
 Configuration for QOS parameter resource.
 
-### [Invoke-ADCUpdateAppqoeparameter](appqoe/appqoeparameter/31b8f8b5-0244-4014-a6db-c0879eb82670)
+### [Invoke-ADCUnsetAppqoeparameter](configuration/appqoe/appqoeparameter/c3bf430d-e5b0-4efa-a330-9411784102b6)
 Configuration for QOS parameter resource.
 
-### [Invoke-ADCUnsetAppqoeparameter](appqoe/appqoeparameter/cd3a8c03-c59f-4382-a6a5-f204a97ded54)
+### [Invoke-ADCUpdateAppqoeparameter](configuration/appqoe/appqoeparameter/c54406b9-b21f-4dd0-adba-a4c1fc2016ea)
 Configuration for QOS parameter resource.
 
-### [Invoke-ADCGetAppqoepolicy](appqoe/appqoepolicy/6a09b574-3473-42b8-a00e-0498e7f5e726)
+### [Invoke-ADCAddAppqoepolicy](configuration/appqoe/appqoepolicy/f55c9ef0-713d-4049-8696-281ba9e1d5dd)
 Configuration for AppQoS policy resource.
 
-### [Invoke-ADCGetAppqoepolicyStats](appqoe/appqoepolicy/586f9694-f36e-4d5e-97d6-6d9af3117fd4)
-Statistics for AppQoS policy resource.
-
-### [Invoke-ADCDeleteAppqoepolicy](appqoe/appqoepolicy/3c94f10f-73d9-417c-bea1-3abe583050da)
+### [Invoke-ADCGetAppqoepolicy](configuration/appqoe/appqoepolicy/efd8aa80-8f3d-4b83-93e2-845c5ced3742)
 Configuration for AppQoS policy resource.
 
-### [Invoke-ADCUpdateAppqoepolicy](appqoe/appqoepolicy/9a0f8b31-7866-47d0-b9eb-aa4f66ac9ce5)
+### [Invoke-ADCDeleteAppqoepolicy](configuration/appqoe/appqoepolicy/c74fcc7d-87b8-43ea-ac84-bd305ebd483a)
 Configuration for AppQoS policy resource.
 
-### [Invoke-ADCAddAppqoepolicy](appqoe/appqoepolicy/2ad8c575-aa2d-49ec-a93e-d51cf7acd0db)
+### [Invoke-ADCUpdateAppqoepolicy](configuration/appqoe/appqoepolicy/d3138024-a24b-4bae-8e24-84566b737824)
 Configuration for AppQoS policy resource.
 
-### [Invoke-ADCGetAppqoepolicybinding](appqoe/appqoepolicy_binding/3e015d9a-c698-4b59-af8e-cd3bc586d9a0)
+### [Invoke-ADCGetAppqoepolicybinding](configuration/appqoe/appqoepolicy_binding/6db31ce7-c09e-4d52-abcc-3d13bec5cc2a)
 Binding object which returns the resources bound to appqoepolicy.
 
-### [Invoke-ADCGetAppqoepolicylbvserverbinding](appqoe/appqoepolicy_lbvserver_binding/383e69ef-b333-4c9c-8627-6eb1f0efabe6)
+### [Invoke-ADCGetAppqoepolicylbvserverbinding](configuration/appqoe/appqoepolicy_lbvserver_binding/5a99d313-c457-4ecf-8897-f7c6bb6edf42)
 Binding object showing the lbvserver that can be bound to appqoepolicy.
 
 

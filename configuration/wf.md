@@ -2,22 +2,22 @@
 ## Description
 Web Front configuration.
 
-### [Invoke-ADCGetWfpackage](wf/wfpackage/81152160-491b-4259-a8d0-7f621734e166)
+### [Invoke-ADCGetWfpackage](configuration/wf/wfpackage/76a274bb-d699-4a1e-904d-400de56992d9)
 Configuration for Web Front resource.
 
-### [Invoke-ADCInstallWfpackage](wf/wfpackage/c18b178f-2bb2-450e-9fb5-73b8a61ab36e)
+### [Invoke-ADCInstallWfpackage](configuration/wf/wfpackage/e1502c71-0f18-4f92-89a2-2163be29878c)
 Configuration for Web Front resource.
 
-### [Invoke-ADCUpdateWfsite](wf/wfsite/0b7ce0fa-48da-4f69-8a01-d0dfe39c4562)
+### [Invoke-ADCUpdateWfsite](configuration/wf/wfsite/99cce4f9-27bd-4b29-977d-9c9c96ee2d85)
 Configuration for WF site resource.
 
-### [Invoke-ADCGetWfsite](wf/wfsite/2be5d0d3-c3dc-4584-a227-93e57c010ea9)
+### [Invoke-ADCGetWfsite](configuration/wf/wfsite/257e2045-3001-475e-a0fa-cfcee33bca39)
 Configuration for WF site resource.
 
-### [Invoke-ADCAddWfsite](wf/wfsite/c189bcbd-e646-4f98-b40c-c6cc7ee304d9)
+### [Invoke-ADCAddWfsite](configuration/wf/wfsite/443b3b8f-efd6-4fe6-9510-a0904a3da92f)
 Configuration for WF site resource.
 
-### [Invoke-ADCDeleteWfsite](wf/wfsite/c04bd186-64cb-44a2-a7f6-45f325c3dc9e)
+### [Invoke-ADCDeleteWfsite](configuration/wf/wfsite/ac138fce-c14c-45fe-847a-3b73ab21ebc5)
 Configuration for WF site resource.
 
 

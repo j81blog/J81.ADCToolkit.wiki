@@ -2,193 +2,190 @@
 ## Description
 Audit configuration.
 
-### [Invoke-ADCGetAuditStats](audit/audit/f1c9e9c7-b015-4be2-8a24-1e50f7411132)
-Statistics for audit.
-
-### [Invoke-ADCGetAuditmessageaction](audit/auditmessageaction/10ee2b25-3113-439f-95f0-ba384990f6d2)
+### [Invoke-ADCAddAuditmessageaction](configuration/audit/auditmessageaction/db6966d3-b880-4c58-8421-e12ee4acb938)
 Configuration for message action resource.
 
-### [Invoke-ADCDeleteAuditmessageaction](audit/auditmessageaction/ffee9282-0750-4366-8efc-260250fed81d)
+### [Invoke-ADCGetAuditmessageaction](configuration/audit/auditmessageaction/c4c1b6bf-d49b-4315-a13d-ba4d4963e0b2)
 Configuration for message action resource.
 
-### [Invoke-ADCAddAuditmessageaction](audit/auditmessageaction/94d741f0-40d5-4b79-baad-952de164b63e)
+### [Invoke-ADCUnsetAuditmessageaction](configuration/audit/auditmessageaction/8f465d6c-b782-4f19-bbb6-6e43f1977785)
 Configuration for message action resource.
 
-### [Invoke-ADCUpdateAuditmessageaction](audit/auditmessageaction/e9ff0cf3-f8ab-4870-8c63-56e594dabd02)
+### [Invoke-ADCDeleteAuditmessageaction](configuration/audit/auditmessageaction/8a19e55d-1eac-41ba-a7c4-a44fb3b5e6a5)
 Configuration for message action resource.
 
-### [Invoke-ADCUnsetAuditmessageaction](audit/auditmessageaction/6437d96d-9682-427a-a2c7-65fcc7dc9fbc)
+### [Invoke-ADCUpdateAuditmessageaction](configuration/audit/auditmessageaction/8cce4d47-20f7-4657-96e7-1f5bc9fba054)
 Configuration for message action resource.
 
-### [Invoke-ADCGetAuditmessages](audit/auditmessages/810db95f-cb1f-4914-8bb1-977cc9ca2289)
+### [Invoke-ADCGetAuditmessages](configuration/audit/auditmessages/b2189ddb-2dbf-4fd1-96c3-53ad19fe33c1)
 Configuration for audit message resource.
 
-### [Invoke-ADCAddAuditnslogaction](audit/auditnslogaction/8bc93b8f-591a-415b-b35d-b334b9c8ed8d)
+### [Invoke-ADCAddAuditnslogaction](configuration/audit/auditnslogaction/e8215e2f-61c4-4284-bc4c-a63b7a72f6fc)
 Configuration for ns log action resource.
 
-### [Invoke-ADCGetAuditnslogaction](audit/auditnslogaction/b4c3d3b8-530e-429a-98d2-061267c8efd1)
+### [Invoke-ADCGetAuditnslogaction](configuration/audit/auditnslogaction/9890d225-c1ce-4472-8ea6-bdeb369db0ed)
 Configuration for ns log action resource.
 
-### [Invoke-ADCUnsetAuditnslogaction](audit/auditnslogaction/6caea9f1-39a9-43e2-88e4-2492cc3afc52)
+### [Invoke-ADCUpdateAuditnslogaction](configuration/audit/auditnslogaction/8dc55cd9-7e0f-4027-8436-5bb52ef8d81a)
 Configuration for ns log action resource.
 
-### [Invoke-ADCDeleteAuditnslogaction](audit/auditnslogaction/306eca13-f8ad-481c-90d2-a0cf1003a40c)
+### [Invoke-ADCUnsetAuditnslogaction](configuration/audit/auditnslogaction/6407e141-d5c6-40b7-9573-86be906d2b46)
 Configuration for ns log action resource.
 
-### [Invoke-ADCUpdateAuditnslogaction](audit/auditnslogaction/004cd0ba-8ad4-417b-8415-cc11743f840a)
+### [Invoke-ADCDeleteAuditnslogaction](configuration/audit/auditnslogaction/03623f7a-2433-4749-9811-27d23cf1a1d8)
 Configuration for ns log action resource.
 
-### [Invoke-ADCGetAuditnslogglobalauditnslogpolicybinding](audit/auditnslogglobal_auditnslogpolicy_binding/b401877c-65e4-4d8e-89c0-6e15e074003f)
+### [Invoke-ADCGetAuditnslogglobalauditnslogpolicybinding](configuration/audit/auditnslogglobal_auditnslogpolicy_binding/7acf423f-327b-41c5-87a5-c777ff173afc)
 Binding object showing the auditnslogpolicy that can be bound to auditnslogglobal.
 
-### [Invoke-ADCAddAuditnslogglobalauditnslogpolicybinding](audit/auditnslogglobal_auditnslogpolicy_binding/3e23a4f5-fd5f-4252-9128-ee797a698c51)
+### [Invoke-ADCDeleteAuditnslogglobalauditnslogpolicybinding](configuration/audit/auditnslogglobal_auditnslogpolicy_binding/1429a2ed-8e65-4060-b1c8-5acdf8e88a11)
 Binding object showing the auditnslogpolicy that can be bound to auditnslogglobal.
 
-### [Invoke-ADCDeleteAuditnslogglobalauditnslogpolicybinding](audit/auditnslogglobal_auditnslogpolicy_binding/853baf3b-2cf7-4032-aac8-eca631459bb8)
+### [Invoke-ADCAddAuditnslogglobalauditnslogpolicybinding](configuration/audit/auditnslogglobal_auditnslogpolicy_binding/7c2175d2-b471-4dd2-bf04-4aec639df70d)
 Binding object showing the auditnslogpolicy that can be bound to auditnslogglobal.
 
-### [Invoke-ADCGetAuditnslogglobalbinding](audit/auditnslogglobal_binding/a14f3ead-766b-495e-866e-adff3e09fbc9)
+### [Invoke-ADCGetAuditnslogglobalbinding](configuration/audit/auditnslogglobal_binding/aee68b31-a1f9-4f3a-bca4-fa6c9d34c7d8)
 Binding object which returns the resources bound to auditnslogglobal.
 
-### [Invoke-ADCGetAuditnslogparams](audit/auditnslogparams/0352cf59-603b-4436-a15c-2525ed6a38c9)
+### [Invoke-ADCGetAuditnslogparams](configuration/audit/auditnslogparams/695adc3e-5a7e-4b7a-a91f-002c35176f26)
 Configuration for ns log parameters resource.
 
-### [Invoke-ADCUnsetAuditnslogparams](audit/auditnslogparams/8f6f3c95-7f37-439c-9765-10ab78153545)
+### [Invoke-ADCUpdateAuditnslogparams](configuration/audit/auditnslogparams/7e880d68-dcaa-4a1d-9ea9-f501a1b97858)
 Configuration for ns log parameters resource.
 
-### [Invoke-ADCUpdateAuditnslogparams](audit/auditnslogparams/7d7aef36-ab06-4926-8976-6264af3326d8)
+### [Invoke-ADCUnsetAuditnslogparams](configuration/audit/auditnslogparams/019ecc19-f5c7-41de-909f-37c2db083b1f)
 Configuration for ns log parameters resource.
 
-### [Invoke-ADCGetAuditnslogpolicy](audit/auditnslogpolicy/63bcf75b-fa87-4410-8c95-06c343ba2956)
+### [Invoke-ADCUpdateAuditnslogpolicy](configuration/audit/auditnslogpolicy/aae879f1-f731-4f44-a704-119727e39bd8)
 Configuration for ns log policy resource.
 
-### [Invoke-ADCUpdateAuditnslogpolicy](audit/auditnslogpolicy/10a586da-9295-4efc-90c5-f1debc8b5f13)
+### [Invoke-ADCGetAuditnslogpolicy](configuration/audit/auditnslogpolicy/cbab3404-d734-44f5-b536-017486e6297d)
 Configuration for ns log policy resource.
 
-### [Invoke-ADCAddAuditnslogpolicy](audit/auditnslogpolicy/917e1b74-aa4b-4a17-ab4e-db0657f8630e)
+### [Invoke-ADCAddAuditnslogpolicy](configuration/audit/auditnslogpolicy/d17c460b-60f6-4439-9ca3-6d34f9799e15)
 Configuration for ns log policy resource.
 
-### [Invoke-ADCDeleteAuditnslogpolicy](audit/auditnslogpolicy/0f48d792-b72a-491e-a3ef-d818312a304f)
+### [Invoke-ADCDeleteAuditnslogpolicy](configuration/audit/auditnslogpolicy/698f0716-888c-4b20-a814-757b1d675e2a)
 Configuration for ns log policy resource.
 
-### [Invoke-ADCGetAuditnslogpolicyaaagroupbinding](audit/auditnslogpolicy_aaagroup_binding/f4ebc442-dfa4-405b-a5f3-4839a36c9ab8)
+### [Invoke-ADCGetAuditnslogpolicyaaagroupbinding](configuration/audit/auditnslogpolicy_aaagroup_binding/39f38648-9864-45b9-b239-d561081743d0)
 Binding object showing the aaagroup that can be bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditnslogpolicyaaauserbinding](audit/auditnslogpolicy_aaauser_binding/3a13df1c-0e4d-485f-9e5e-40b8518c4808)
+### [Invoke-ADCGetAuditnslogpolicyaaauserbinding](configuration/audit/auditnslogpolicy_aaauser_binding/a6e9180f-17e8-4d75-895b-f034fc09a597)
 Binding object showing the aaauser that can be bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditnslogpolicyappfwglobalbinding](audit/auditnslogpolicy_appfwglobal_binding/1e00d8c0-51f4-4c47-b1c7-47d257385376)
+### [Invoke-ADCGetAuditnslogpolicyappfwglobalbinding](configuration/audit/auditnslogpolicy_appfwglobal_binding/a96215b3-5a65-41c3-bc54-88d7c2a4ba26)
 Binding object showing the appfwglobal that can be bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditnslogpolicyauditnslogglobalbinding](audit/auditnslogpolicy_auditnslogglobal_binding/3dbf4df7-a6dc-406b-8981-4d1325807c63)
+### [Invoke-ADCGetAuditnslogpolicyauditnslogglobalbinding](configuration/audit/auditnslogpolicy_auditnslogglobal_binding/615fb3eb-f5ba-4961-a216-2f86c7365317)
 Binding object showing the auditnslogglobal that can be bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditnslogpolicyauthenticationvserverbinding](audit/auditnslogpolicy_authenticationvserver_binding/fcf8e521-2b8f-4303-a2c6-6089abf548c2)
+### [Invoke-ADCGetAuditnslogpolicyauthenticationvserverbinding](configuration/audit/auditnslogpolicy_authenticationvserver_binding/a7c2f6dd-2476-4e09-b40c-24f40936364f)
 Binding object showing the authenticationvserver that can be bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditnslogpolicybinding](audit/auditnslogpolicy_binding/4b4fdf59-7421-4c2d-a465-d0e9c22ea104)
+### [Invoke-ADCGetAuditnslogpolicybinding](configuration/audit/auditnslogpolicy_binding/6565e669-f173-4045-a962-5374b28d4bfa)
 Binding object which returns the resources bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditnslogpolicycsvserverbinding](audit/auditnslogpolicy_csvserver_binding/5fee1570-1b1d-41a9-bc1a-2faf2d44a866)
+### [Invoke-ADCGetAuditnslogpolicycsvserverbinding](configuration/audit/auditnslogpolicy_csvserver_binding/a37e220c-ef7e-4252-b7dc-ccfe97f9b04a)
 Binding object showing the csvserver that can be bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditnslogpolicylbvserverbinding](audit/auditnslogpolicy_lbvserver_binding/7d977826-7b48-404e-880a-9546db90056e)
+### [Invoke-ADCGetAuditnslogpolicylbvserverbinding](configuration/audit/auditnslogpolicy_lbvserver_binding/68fd3e44-4e92-4d4b-916c-777868894feb)
 Binding object showing the lbvserver that can be bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditnslogpolicysystemglobalbinding](audit/auditnslogpolicy_systemglobal_binding/af293032-c2f5-4e86-91f6-36c7905cbbbd)
+### [Invoke-ADCGetAuditnslogpolicysystemglobalbinding](configuration/audit/auditnslogpolicy_systemglobal_binding/74236714-0e34-4af7-b5a0-197fc88b127d)
 Binding object showing the systemglobal that can be bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditnslogpolicytmglobalbinding](audit/auditnslogpolicy_tmglobal_binding/a2dfceb7-840b-4abc-b03e-2dc91d0876d4)
+### [Invoke-ADCGetAuditnslogpolicytmglobalbinding](configuration/audit/auditnslogpolicy_tmglobal_binding/96dabad5-06b7-4a85-be88-40489e1ee953)
 Binding object showing the tmglobal that can be bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditnslogpolicyvpnglobalbinding](audit/auditnslogpolicy_vpnglobal_binding/8875599a-9351-4a84-9751-8da6ed3c67d1)
+### [Invoke-ADCGetAuditnslogpolicyvpnglobalbinding](configuration/audit/auditnslogpolicy_vpnglobal_binding/70fd7f5f-ff4e-47c7-93e7-34b4bb155035)
 Binding object showing the vpnglobal that can be bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditnslogpolicyvpnvserverbinding](audit/auditnslogpolicy_vpnvserver_binding/dd528879-945e-4927-8661-3dce40491301)
+### [Invoke-ADCGetAuditnslogpolicyvpnvserverbinding](configuration/audit/auditnslogpolicy_vpnvserver_binding/6f4b3493-4c08-464c-a79c-17f1304ca230)
 Binding object showing the vpnvserver that can be bound to auditnslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogaction](audit/auditsyslogaction/7f073c1e-a328-4aee-9c3f-5206eac16f1f)
+### [Invoke-ADCAddAuditsyslogaction](configuration/audit/auditsyslogaction/fdcbc9a5-5668-4aec-a1ed-ddea81a61166)
 Configuration for system log action resource.
 
-### [Invoke-ADCUnsetAuditsyslogaction](audit/auditsyslogaction/5b2d2a1d-7920-46bd-be72-f15c3ccbc14f)
+### [Invoke-ADCGetAuditsyslogaction](configuration/audit/auditsyslogaction/c97a6bce-ff0c-4e31-8d50-9fa061429871)
 Configuration for system log action resource.
 
-### [Invoke-ADCAddAuditsyslogaction](audit/auditsyslogaction/7e1ca755-0af5-48f5-bb3b-fa6608330d52)
+### [Invoke-ADCDeleteAuditsyslogaction](configuration/audit/auditsyslogaction/db70adbc-a647-41bd-beda-c8e110fb3522)
 Configuration for system log action resource.
 
-### [Invoke-ADCUpdateAuditsyslogaction](audit/auditsyslogaction/f77582d0-54ea-4e36-8787-67e703f393ca)
+### [Invoke-ADCUnsetAuditsyslogaction](configuration/audit/auditsyslogaction/6c85275a-9bd8-4ad5-b3d5-221289e99ad9)
 Configuration for system log action resource.
 
-### [Invoke-ADCDeleteAuditsyslogaction](audit/auditsyslogaction/b0121ee4-bb40-425f-a023-5cb89048d8bc)
+### [Invoke-ADCUpdateAuditsyslogaction](configuration/audit/auditsyslogaction/65257298-1484-4d16-be7e-1333b5040a82)
 Configuration for system log action resource.
 
-### [Invoke-ADCGetAuditsyslogglobalauditsyslogpolicybinding](audit/auditsyslogglobal_auditsyslogpolicy_binding/2fa49985-5b7b-4af2-9982-657c5a32d9a6)
+### [Invoke-ADCGetAuditsyslogglobalauditsyslogpolicybinding](configuration/audit/auditsyslogglobal_auditsyslogpolicy_binding/5b968ef6-b66c-4da5-9564-3fa3a0091e01)
 Binding object showing the auditsyslogpolicy that can be bound to auditsyslogglobal.
 
-### [Invoke-ADCAddAuditsyslogglobalauditsyslogpolicybinding](audit/auditsyslogglobal_auditsyslogpolicy_binding/d178d816-c599-4b13-a153-6b6d6ce253b0)
+### [Invoke-ADCDeleteAuditsyslogglobalauditsyslogpolicybinding](configuration/audit/auditsyslogglobal_auditsyslogpolicy_binding/12464634-670a-467a-abcb-2f53ec1fc2bb)
 Binding object showing the auditsyslogpolicy that can be bound to auditsyslogglobal.
 
-### [Invoke-ADCDeleteAuditsyslogglobalauditsyslogpolicybinding](audit/auditsyslogglobal_auditsyslogpolicy_binding/08cadcca-d899-4c47-b21e-9252a2655fa8)
+### [Invoke-ADCAddAuditsyslogglobalauditsyslogpolicybinding](configuration/audit/auditsyslogglobal_auditsyslogpolicy_binding/ca4b95e1-f17e-44c1-a36b-32cbb1f6d574)
 Binding object showing the auditsyslogpolicy that can be bound to auditsyslogglobal.
 
-### [Invoke-ADCGetAuditsyslogglobalbinding](audit/auditsyslogglobal_binding/d0f76ae5-188d-4d77-8b6c-b52d9920ea64)
+### [Invoke-ADCGetAuditsyslogglobalbinding](configuration/audit/auditsyslogglobal_binding/8da2d0b1-6940-49be-bcb0-a0c50117d30a)
 Binding object which returns the resources bound to auditsyslogglobal.
 
-### [Invoke-ADCGetAuditsyslogparams](audit/auditsyslogparams/caa4cbd9-c32b-458a-b4a8-e3c3b0ec1cd5)
+### [Invoke-ADCGetAuditsyslogparams](configuration/audit/auditsyslogparams/29217972-7303-4259-b647-a9319fcbfae7)
 Configuration for system log parameters resource.
 
-### [Invoke-ADCUnsetAuditsyslogparams](audit/auditsyslogparams/f98ca92c-4752-4eb5-8bbd-e32ad648f221)
+### [Invoke-ADCUpdateAuditsyslogparams](configuration/audit/auditsyslogparams/a1923dd3-5691-493c-91c6-8bdebea80c31)
 Configuration for system log parameters resource.
 
-### [Invoke-ADCUpdateAuditsyslogparams](audit/auditsyslogparams/04b6e77f-27c1-470d-a8f5-438a6480edf8)
+### [Invoke-ADCUnsetAuditsyslogparams](configuration/audit/auditsyslogparams/19e16d3e-527b-497c-9808-4e14c60ed958)
 Configuration for system log parameters resource.
 
-### [Invoke-ADCGetAuditsyslogpolicy](audit/auditsyslogpolicy/77955103-db3a-47da-8f42-9a6f4e58c853)
+### [Invoke-ADCDeleteAuditsyslogpolicy](configuration/audit/auditsyslogpolicy/e37ea50c-7c02-4186-80d0-461b14a0ddfd)
 Configuration for system log policy resource.
 
-### [Invoke-ADCAddAuditsyslogpolicy](audit/auditsyslogpolicy/0aa7e8ed-f2b3-431d-9577-6bae68bb80bb)
+### [Invoke-ADCGetAuditsyslogpolicy](configuration/audit/auditsyslogpolicy/1e7337b3-a458-418a-9a24-fa6f1f920a2f)
 Configuration for system log policy resource.
 
-### [Invoke-ADCUpdateAuditsyslogpolicy](audit/auditsyslogpolicy/b2adfbac-7c41-482b-bca2-7ec8674b1be8)
+### [Invoke-ADCUpdateAuditsyslogpolicy](configuration/audit/auditsyslogpolicy/d935dbe6-f22e-4a4e-a50f-8e35759181cf)
 Configuration for system log policy resource.
 
-### [Invoke-ADCDeleteAuditsyslogpolicy](audit/auditsyslogpolicy/e1a1cece-c564-4006-8462-07091ce94d66)
+### [Invoke-ADCAddAuditsyslogpolicy](configuration/audit/auditsyslogpolicy/d24e5be1-8089-4e41-82d9-3e38c37a6620)
 Configuration for system log policy resource.
 
-### [Invoke-ADCGetAuditsyslogpolicyaaagroupbinding](audit/auditsyslogpolicy_aaagroup_binding/a485193d-020d-4180-ba1e-42d0ef40589a)
+### [Invoke-ADCGetAuditsyslogpolicyaaagroupbinding](configuration/audit/auditsyslogpolicy_aaagroup_binding/2b092ac0-e442-47c0-9d9e-c16728cf45d6)
 Binding object showing the aaagroup that can be bound to auditsyslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogpolicyaaauserbinding](audit/auditsyslogpolicy_aaauser_binding/a1f5abd9-74f4-4a5d-ba7f-4c2a27882743)
+### [Invoke-ADCGetAuditsyslogpolicyaaauserbinding](configuration/audit/auditsyslogpolicy_aaauser_binding/6fb24be9-0ca2-4bd6-b9cf-f83cc42e5410)
 Binding object showing the aaauser that can be bound to auditsyslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogpolicyauditsyslogglobalbinding](audit/auditsyslogpolicy_auditsyslogglobal_binding/7842cc0b-c5a1-4d84-b5dc-cb60983ca12a)
+### [Invoke-ADCGetAuditsyslogpolicyauditsyslogglobalbinding](configuration/audit/auditsyslogpolicy_auditsyslogglobal_binding/0def061f-9171-454b-a71a-cd9377e806ff)
 Binding object showing the auditsyslogglobal that can be bound to auditsyslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogpolicyauthenticationvserverbinding](audit/auditsyslogpolicy_authenticationvserver_binding/629d5d35-b268-4229-9722-df1ede812ef8)
+### [Invoke-ADCGetAuditsyslogpolicyauthenticationvserverbinding](configuration/audit/auditsyslogpolicy_authenticationvserver_binding/0f65dd58-0fa7-4837-b130-dbe43ceb0c79)
 Binding object showing the authenticationvserver that can be bound to auditsyslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogpolicybinding](audit/auditsyslogpolicy_binding/ad1ea906-c575-4da1-933d-5a36f87c209a)
+### [Invoke-ADCGetAuditsyslogpolicybinding](configuration/audit/auditsyslogpolicy_binding/45db0be7-b96a-43f0-977e-e86f0d64c5e9)
 Binding object which returns the resources bound to auditsyslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogpolicycsvserverbinding](audit/auditsyslogpolicy_csvserver_binding/8c674d7e-787e-492d-acdd-bd24248f83e3)
+### [Invoke-ADCGetAuditsyslogpolicycsvserverbinding](configuration/audit/auditsyslogpolicy_csvserver_binding/db0e0864-d8ab-43e9-95c8-206cceae1e51)
 Binding object showing the csvserver that can be bound to auditsyslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogpolicylbvserverbinding](audit/auditsyslogpolicy_lbvserver_binding/1cc0b443-a815-4af7-9621-14e809cd0c3a)
+### [Invoke-ADCGetAuditsyslogpolicylbvserverbinding](configuration/audit/auditsyslogpolicy_lbvserver_binding/522495c8-b26e-4554-82cb-31010cab4615)
 Binding object showing the lbvserver that can be bound to auditsyslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogpolicyrnatglobalbinding](audit/auditsyslogpolicy_rnatglobal_binding/0e7f61e5-ff8a-4cbb-a970-c384c13d22d9)
+### [Invoke-ADCGetAuditsyslogpolicyrnatglobalbinding](configuration/audit/auditsyslogpolicy_rnatglobal_binding/24286be0-41d3-43cf-8c8d-733663694508)
 Binding object showing the rnatglobal that can be bound to auditsyslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogpolicysystemglobalbinding](audit/auditsyslogpolicy_systemglobal_binding/23e24837-f678-4bf5-af16-7522a7c24b48)
+### [Invoke-ADCGetAuditsyslogpolicysystemglobalbinding](configuration/audit/auditsyslogpolicy_systemglobal_binding/054de673-257e-4665-b624-01a82e55c913)
 Binding object showing the systemglobal that can be bound to auditsyslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogpolicytmglobalbinding](audit/auditsyslogpolicy_tmglobal_binding/b02e8f82-ee13-4af8-95dc-d769ac940371)
+### [Invoke-ADCGetAuditsyslogpolicytmglobalbinding](configuration/audit/auditsyslogpolicy_tmglobal_binding/f8786781-9fb3-4777-97a0-6f09d7c4eeee)
 Binding object showing the tmglobal that can be bound to auditsyslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogpolicyvpnglobalbinding](audit/auditsyslogpolicy_vpnglobal_binding/842bbc48-a5e7-4840-acde-03f0e799fb30)
+### [Invoke-ADCGetAuditsyslogpolicyvpnglobalbinding](configuration/audit/auditsyslogpolicy_vpnglobal_binding/66559ab7-0f36-400b-a413-948c5dbd7f37)
 Binding object showing the vpnglobal that can be bound to auditsyslogpolicy.
 
-### [Invoke-ADCGetAuditsyslogpolicyvpnvserverbinding](audit/auditsyslogpolicy_vpnvserver_binding/36455972-51ac-4556-aaae-3912b1ee5197)
+### [Invoke-ADCGetAuditsyslogpolicyvpnvserverbinding](configuration/audit/auditsyslogpolicy_vpnvserver_binding/0fcf71cc-7acc-463f-8496-c5b27b83a40c)
 Binding object showing the vpnvserver that can be bound to auditsyslogpolicy.
 
 

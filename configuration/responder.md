@@ -2,127 +2,121 @@
 ## Description
 Responder configuration.
 
-### [Invoke-ADCUnsetResponderaction](responder/responderaction/0daccf22-13aa-4d1c-973f-ad8e1fe2f1ec)
+### [Invoke-ADCUnsetResponderaction](configuration/responder/responderaction/8180f138-3140-4f1c-a57b-59524db61738)
 Configuration for responder action resource.
 
-### [Invoke-ADCRenameResponderaction](responder/responderaction/f9446ccf-a74a-4234-b775-025e0d679278)
+### [Invoke-ADCRenameResponderaction](configuration/responder/responderaction/7dfcb2dd-53e6-4758-91e2-1740a66f79a2)
 Configuration for responder action resource.
 
-### [Invoke-ADCGetResponderaction](responder/responderaction/51dbc27b-2123-4dba-a7a3-dcb352e99daa)
+### [Invoke-ADCGetResponderaction](configuration/responder/responderaction/24fe70c4-7498-4446-85ae-ad1c3b808c3f)
 Configuration for responder action resource.
 
-### [Invoke-ADCAddResponderaction](responder/responderaction/8fed0e8a-028a-49c7-b26c-ccfbb82ac37a)
+### [Invoke-ADCAddResponderaction](configuration/responder/responderaction/b8426aac-2261-428e-87b9-80b01d00ef1d)
 Configuration for responder action resource.
 
-### [Invoke-ADCDeleteResponderaction](responder/responderaction/01c7c344-38f0-43a1-94a0-c00e388b3ead)
+### [Invoke-ADCDeleteResponderaction](configuration/responder/responderaction/43111ebf-0899-4112-bf30-2e23565c7b22)
 Configuration for responder action resource.
 
-### [Invoke-ADCUpdateResponderaction](responder/responderaction/9611787c-bf38-4301-bf1f-5769841cc634)
+### [Invoke-ADCUpdateResponderaction](configuration/responder/responderaction/89f0687e-14f4-4a83-8bcd-b67e81f253c4)
 Configuration for responder action resource.
 
-### [Invoke-ADCGetResponderglobalbinding](responder/responderglobal_binding/5bd3d571-45ee-422c-acb3-86b149c7f4a1)
+### [Invoke-ADCGetResponderglobalbinding](configuration/responder/responderglobal_binding/7ec81b58-de6c-4694-92fc-28ff85599a1b)
 Binding object which returns the resources bound to responderglobal.
 
-### [Invoke-ADCGetResponderglobalresponderpolicybinding](responder/responderglobal_responderpolicy_binding/1cb8cb1b-6d61-453e-939f-ae83a523127f)
+### [Invoke-ADCGetResponderglobalresponderpolicybinding](configuration/responder/responderglobal_responderpolicy_binding/4abf243f-e604-4935-957a-17103f7602ee)
 Binding object showing the responderpolicy that can be bound to responderglobal.
 
-### [Invoke-ADCDeleteResponderglobalresponderpolicybinding](responder/responderglobal_responderpolicy_binding/66588f24-05ce-447f-9d24-a1380d9c8f14)
+### [Invoke-ADCDeleteResponderglobalresponderpolicybinding](configuration/responder/responderglobal_responderpolicy_binding/18bdda9a-929f-44f7-9bb0-291fedc8f221)
 Binding object showing the responderpolicy that can be bound to responderglobal.
 
-### [Invoke-ADCAddResponderglobalresponderpolicybinding](responder/responderglobal_responderpolicy_binding/e5bb67ae-c2a3-4dc3-95ed-dd1d71d0def1)
+### [Invoke-ADCAddResponderglobalresponderpolicybinding](configuration/responder/responderglobal_responderpolicy_binding/8f400a05-2c23-4c4f-9e24-0901ee90970b)
 Binding object showing the responderpolicy that can be bound to responderglobal.
 
-### [Invoke-ADCChangeResponderhtmlpage](responder/responderhtmlpage/316dc5da-774f-438c-a683-9cf6e396c01b)
+### [Invoke-ADCChangeResponderhtmlpage](configuration/responder/responderhtmlpage/04f45552-820c-43d4-bd17-b1c9cd37ce40)
 Configuration for Responder HTML page resource.
 
-### [Invoke-ADCGetResponderhtmlpage](responder/responderhtmlpage/8e78024e-3e8c-4a99-b6e4-bca814d8a0ab)
+### [Invoke-ADCGetResponderhtmlpage](configuration/responder/responderhtmlpage/fa408d04-2282-4e7d-b8d0-43264c5f50ef)
 Configuration for Responder HTML page resource.
 
-### [Invoke-ADCImportResponderhtmlpage](responder/responderhtmlpage/0836d7d3-bc45-480a-bf1f-e89205286fbf)
+### [Invoke-ADCImportResponderhtmlpage](configuration/responder/responderhtmlpage/55a1f92f-2a5e-4895-9090-5c8f7d693125)
 Configuration for Responder HTML page resource.
 
-### [Invoke-ADCDeleteResponderhtmlpage](responder/responderhtmlpage/6996ddcf-ed7c-4d9c-aeaf-346627669b1e)
+### [Invoke-ADCDeleteResponderhtmlpage](configuration/responder/responderhtmlpage/9550bed3-2323-4b5b-bc1d-75338ad7ab78)
 Configuration for Responder HTML page resource.
 
-### [Invoke-ADCGetResponderparam](responder/responderparam/b737fdb1-e8ee-48b0-940c-4c8a9a317502)
+### [Invoke-ADCGetResponderparam](configuration/responder/responderparam/96b34f81-2d6a-49fa-9e64-b195099ee085)
 Configuration for responser parameter resource.
 
-### [Invoke-ADCUnsetResponderparam](responder/responderparam/d4c79ed8-9d0a-4686-9e88-30ad82c41870)
+### [Invoke-ADCUnsetResponderparam](configuration/responder/responderparam/fb7b49dc-9f3b-4441-87e7-7b0de3360204)
 Configuration for responser parameter resource.
 
-### [Invoke-ADCUpdateResponderparam](responder/responderparam/7814d23e-467f-4134-8e46-6979457823e1)
+### [Invoke-ADCUpdateResponderparam](configuration/responder/responderparam/da89b9b4-ceb3-42e6-88f6-74e06591b096)
 Configuration for responser parameter resource.
 
-### [Invoke-ADCRenameResponderpolicy](responder/responderpolicy/54dba3fa-5eae-44f3-8bdf-1ee30bd419a5)
+### [Invoke-ADCUnsetResponderpolicy](configuration/responder/responderpolicy/c0c4e4b6-bd0f-4488-82f6-c2d98a36d76d)
 Configuration for responder policy resource.
 
-### [Invoke-ADCGetResponderpolicy](responder/responderpolicy/c8d9b18e-fbb4-407a-921a-ac8cd88d8fbd)
+### [Invoke-ADCRenameResponderpolicy](configuration/responder/responderpolicy/60a6ac74-e59c-4f53-b4b4-f89bc77c55a9)
 Configuration for responder policy resource.
 
-### [Invoke-ADCGetResponderpolicyStats](responder/responderpolicy/3469293f-4d6a-413f-bb40-ae94880db379)
-Statistics for responder policy resource.
-
-### [Invoke-ADCUnsetResponderpolicy](responder/responderpolicy/bb21760c-904d-4ef1-adbd-75ac9edf25b6)
+### [Invoke-ADCGetResponderpolicy](configuration/responder/responderpolicy/db6aeecb-8174-4c26-87b7-575dbbb7f3ff)
 Configuration for responder policy resource.
 
-### [Invoke-ADCAddResponderpolicy](responder/responderpolicy/b81948c9-af6d-438e-8988-1977d9f18dc2)
+### [Invoke-ADCAddResponderpolicy](configuration/responder/responderpolicy/262e1bd6-4213-471f-8e31-ad674e75bc45)
 Configuration for responder policy resource.
 
-### [Invoke-ADCDeleteResponderpolicy](responder/responderpolicy/460bad07-ffc2-47f6-a924-1ce8a9152f7c)
+### [Invoke-ADCDeleteResponderpolicy](configuration/responder/responderpolicy/b275aa09-570d-4c15-b132-375a9f86a5b5)
 Configuration for responder policy resource.
 
-### [Invoke-ADCUpdateResponderpolicy](responder/responderpolicy/2aa4a9f2-b388-49cf-9b8c-1533e2b75355)
+### [Invoke-ADCUpdateResponderpolicy](configuration/responder/responderpolicy/cbf4d484-92be-4c87-bfa1-f51e3e071149)
 Configuration for responder policy resource.
 
-### [Invoke-ADCGetResponderpolicybinding](responder/responderpolicy_binding/4281a746-79f8-4677-9165-30f540dd63fe)
+### [Invoke-ADCGetResponderpolicybinding](configuration/responder/responderpolicy_binding/42e29102-97e2-4b49-a7ec-ce535bbc3a6c)
 Binding object which returns the resources bound to responderpolicy.
 
-### [Invoke-ADCGetResponderpolicycrvserverbinding](responder/responderpolicy_crvserver_binding/d2ded2c8-83d8-4d3e-aec1-e79741a67588)
+### [Invoke-ADCGetResponderpolicycrvserverbinding](configuration/responder/responderpolicy_crvserver_binding/a0185ef0-cf1c-41d8-b6c4-b3790e907ad7)
 Binding object showing the crvserver that can be bound to responderpolicy.
 
-### [Invoke-ADCGetResponderpolicycsvserverbinding](responder/responderpolicy_csvserver_binding/dfc6b27d-da47-48a4-97ed-75265971b194)
+### [Invoke-ADCGetResponderpolicycsvserverbinding](configuration/responder/responderpolicy_csvserver_binding/6236cef4-225d-4af3-b845-5f7f7775bf6f)
 Binding object showing the csvserver that can be bound to responderpolicy.
 
-### [Invoke-ADCGetResponderpolicylbvserverbinding](responder/responderpolicy_lbvserver_binding/443ff71d-f023-44e7-8665-2eb6ab21800f)
+### [Invoke-ADCGetResponderpolicylbvserverbinding](configuration/responder/responderpolicy_lbvserver_binding/e50143a2-02be-4a9a-aacd-802c598223e2)
 Binding object showing the lbvserver that can be bound to responderpolicy.
 
-### [Invoke-ADCGetResponderpolicyresponderglobalbinding](responder/responderpolicy_responderglobal_binding/4fc4cd03-f2a3-4e07-b73c-5b0e60eef784)
+### [Invoke-ADCGetResponderpolicyresponderglobalbinding](configuration/responder/responderpolicy_responderglobal_binding/16b69dec-8cee-4989-b9c3-648bb765cb09)
 Binding object showing the responderglobal that can be bound to responderpolicy.
 
-### [Invoke-ADCGetResponderpolicyresponderpolicylabelbinding](responder/responderpolicy_responderpolicylabel_binding/7405ae38-b5dd-4d90-bfe1-eb348886d469)
+### [Invoke-ADCGetResponderpolicyresponderpolicylabelbinding](configuration/responder/responderpolicy_responderpolicylabel_binding/dd1fa5f5-96ec-4625-a5a2-91130898aae6)
 Binding object showing the responderpolicylabel that can be bound to responderpolicy.
 
-### [Invoke-ADCGetResponderpolicyvpnvserverbinding](responder/responderpolicy_vpnvserver_binding/07e76394-e6ab-45bd-b672-a822694aa93e)
+### [Invoke-ADCGetResponderpolicyvpnvserverbinding](configuration/responder/responderpolicy_vpnvserver_binding/a40aa5f6-6adc-4082-8fa6-b860b157c936)
 Binding object showing the vpnvserver that can be bound to responderpolicy.
 
-### [Invoke-ADCGetResponderpolicylabel](responder/responderpolicylabel/57736e45-3c2a-4463-92c6-286ec8d2c2e2)
+### [Invoke-ADCDeleteResponderpolicylabel](configuration/responder/responderpolicylabel/7a6be98b-3666-4d40-a34e-8f418c77c22b)
 Configuration for responder policy label resource.
 
-### [Invoke-ADCAddResponderpolicylabel](responder/responderpolicylabel/c0fe2697-2c48-4664-97c7-68d228b671cd)
+### [Invoke-ADCAddResponderpolicylabel](configuration/responder/responderpolicylabel/f4ef8839-9c04-47df-bf6b-35e8ba34a840)
 Configuration for responder policy label resource.
 
-### [Invoke-ADCRenameResponderpolicylabel](responder/responderpolicylabel/7394f603-58d6-4f33-bf92-9776bdb996bf)
+### [Invoke-ADCRenameResponderpolicylabel](configuration/responder/responderpolicylabel/41f0e044-17af-4b38-855a-67dbc2d7e519)
 Configuration for responder policy label resource.
 
-### [Invoke-ADCDeleteResponderpolicylabel](responder/responderpolicylabel/5519bda3-b1b4-4a29-8081-7dc3cecf0edc)
+### [Invoke-ADCGetResponderpolicylabel](configuration/responder/responderpolicylabel/6477214e-21ad-4924-a01d-f79b804768eb)
 Configuration for responder policy label resource.
 
-### [Invoke-ADCGetResponderpolicylabelStats](responder/responderpolicylabel/fddf2245-0575-4dfe-8735-f39ec751ba42)
-Statistics for responder policy label resource.
-
-### [Invoke-ADCGetResponderpolicylabelbinding](responder/responderpolicylabel_binding/fe1e7520-7b00-4bac-9740-3674c315491a)
+### [Invoke-ADCGetResponderpolicylabelbinding](configuration/responder/responderpolicylabel_binding/3647a436-b3a0-4a00-ac70-a2d70e8e478a)
 Binding object which returns the resources bound to responderpolicylabel.
 
-### [Invoke-ADCGetResponderpolicylabelpolicybindingbinding](responder/responderpolicylabel_policybinding_binding/da69b906-722a-4695-8f90-47575fd14cd1)
+### [Invoke-ADCGetResponderpolicylabelpolicybindingbinding](configuration/responder/responderpolicylabel_policybinding_binding/71d7507a-3395-40e7-8d2b-38ccac0c1218)
 Binding object showing the policybinding that can be bound to responderpolicylabel.
 
-### [Invoke-ADCDeleteResponderpolicylabelresponderpolicybinding](responder/responderpolicylabel_responderpolicy_binding/7c107a10-21ea-4dcc-bae7-23a60b91ab29)
+### [Invoke-ADCAddResponderpolicylabelresponderpolicybinding](configuration/responder/responderpolicylabel_responderpolicy_binding/a1041fc1-5afd-435b-bf34-80f95b1a40a4)
 Binding object showing the responderpolicy that can be bound to responderpolicylabel.
 
-### [Invoke-ADCAddResponderpolicylabelresponderpolicybinding](responder/responderpolicylabel_responderpolicy_binding/e2565e78-2075-4783-8543-f2d66be55640)
+### [Invoke-ADCGetResponderpolicylabelresponderpolicybinding](configuration/responder/responderpolicylabel_responderpolicy_binding/5b78d8f8-bf47-4728-aaf3-8b64207d40b8)
 Binding object showing the responderpolicy that can be bound to responderpolicylabel.
 
-### [Invoke-ADCGetResponderpolicylabelresponderpolicybinding](responder/responderpolicylabel_responderpolicy_binding/82c13288-ba40-4d8d-9a06-86b74c9728b4)
+### [Invoke-ADCDeleteResponderpolicylabelresponderpolicybinding](configuration/responder/responderpolicylabel_responderpolicy_binding/77693469-78da-4bed-958f-cf7bbe2544a6)
 Binding object showing the responderpolicy that can be bound to responderpolicylabel.
 
 

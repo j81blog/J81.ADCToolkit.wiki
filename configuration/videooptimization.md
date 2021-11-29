@@ -2,196 +2,181 @@
 ## Description
 Video optimization feature is used to show (i) the stats of different media types that are being served by the Citrix ADC and (ii) the details of optimization applied on ABR videos
 
-### [Invoke-ADCGetVideooptimizationStats](videooptimization/videooptimization/82499833-14a6-4bcb-9fcd-2f8017930738)
-Statistics for videooptimization.
-
-### [Invoke-ADCRenameVideooptimizationdetectionaction](videooptimization/videooptimizationdetectionaction/a93075c8-5526-43c5-b849-197520edd57a)
+### [Invoke-ADCUnsetVideooptimizationdetectionaction](configuration/videooptimization/videooptimizationdetectionaction/11094033-1512-47a0-9311-30edc65e3b6b)
 Configuration for videooptimization detectionaction resource.
 
-### [Invoke-ADCGetVideooptimizationdetectionaction](videooptimization/videooptimizationdetectionaction/2ab996da-3770-41a9-a6c3-83792900a55a)
+### [Invoke-ADCRenameVideooptimizationdetectionaction](configuration/videooptimization/videooptimizationdetectionaction/bc9b60ff-ee49-4ade-825a-813819a8a3eb)
 Configuration for videooptimization detectionaction resource.
 
-### [Invoke-ADCAddVideooptimizationdetectionaction](videooptimization/videooptimizationdetectionaction/a830833a-347d-4732-9081-4ec79da51a6d)
+### [Invoke-ADCGetVideooptimizationdetectionaction](configuration/videooptimization/videooptimizationdetectionaction/98e2d6ed-5fe5-475b-86bd-9a65012cc70c)
 Configuration for videooptimization detectionaction resource.
 
-### [Invoke-ADCDeleteVideooptimizationdetectionaction](videooptimization/videooptimizationdetectionaction/0eece02b-9f07-487d-b9e8-50878a776535)
+### [Invoke-ADCAddVideooptimizationdetectionaction](configuration/videooptimization/videooptimizationdetectionaction/d02721b4-8e5b-4712-b98f-558ce06219e3)
 Configuration for videooptimization detectionaction resource.
 
-### [Invoke-ADCUpdateVideooptimizationdetectionaction](videooptimization/videooptimizationdetectionaction/9f345319-7e03-40ba-87ad-01e2e8996517)
+### [Invoke-ADCDeleteVideooptimizationdetectionaction](configuration/videooptimization/videooptimizationdetectionaction/2a543582-ef94-4ea6-9acb-d76d6e3eda57)
 Configuration for videooptimization detectionaction resource.
 
-### [Invoke-ADCUnsetVideooptimizationdetectionaction](videooptimization/videooptimizationdetectionaction/e6bbde33-84d2-432e-a428-c95eb1534981)
+### [Invoke-ADCUpdateVideooptimizationdetectionaction](configuration/videooptimization/videooptimizationdetectionaction/fad88e38-b18e-4260-9a60-e755c98dfccd)
 Configuration for videooptimization detectionaction resource.
 
-### [Invoke-ADCRenameVideooptimizationdetectionpolicy](videooptimization/videooptimizationdetectionpolicy/3a9940a5-2d38-4a2e-ae45-d35c1a3400a1)
+### [Invoke-ADCUnsetVideooptimizationdetectionpolicy](configuration/videooptimization/videooptimizationdetectionpolicy/cafc20cf-d24d-4606-9319-7f55eb49821c)
 Configuration for videooptimization detectionpolicy resource.
 
-### [Invoke-ADCGetVideooptimizationdetectionpolicy](videooptimization/videooptimizationdetectionpolicy/073ec3f5-830a-4ffc-89e0-3cb6aea00dd0)
+### [Invoke-ADCRenameVideooptimizationdetectionpolicy](configuration/videooptimization/videooptimizationdetectionpolicy/0c911559-0ebd-43a3-94b0-663288f77653)
 Configuration for videooptimization detectionpolicy resource.
 
-### [Invoke-ADCGetVideooptimizationdetectionpolicyStats](videooptimization/videooptimizationdetectionpolicy/8592e15a-ca71-4d5d-b84f-d3b21f0130e5)
-Statistics for videooptimization detectionpolicy resource.
-
-### [Invoke-ADCDeleteVideooptimizationdetectionpolicy](videooptimization/videooptimizationdetectionpolicy/b97bcb5b-adc9-41e3-b120-96747ec7b82a)
+### [Invoke-ADCGetVideooptimizationdetectionpolicy](configuration/videooptimization/videooptimizationdetectionpolicy/2aa5b75c-e5c2-467f-beb4-939532246046)
 Configuration for videooptimization detectionpolicy resource.
 
-### [Invoke-ADCAddVideooptimizationdetectionpolicy](videooptimization/videooptimizationdetectionpolicy/d80ce492-4a61-4169-96a8-4a596824b1f3)
+### [Invoke-ADCAddVideooptimizationdetectionpolicy](configuration/videooptimization/videooptimizationdetectionpolicy/f6fdde75-aeff-4fcb-a311-27050eb501ae)
 Configuration for videooptimization detectionpolicy resource.
 
-### [Invoke-ADCUnsetVideooptimizationdetectionpolicy](videooptimization/videooptimizationdetectionpolicy/f7d98bec-7ffc-4609-8d29-af1ed1b1ea46)
+### [Invoke-ADCDeleteVideooptimizationdetectionpolicy](configuration/videooptimization/videooptimizationdetectionpolicy/c05ba532-ea74-41f7-a88d-ba840648affb)
 Configuration for videooptimization detectionpolicy resource.
 
-### [Invoke-ADCUpdateVideooptimizationdetectionpolicy](videooptimization/videooptimizationdetectionpolicy/8c29ba18-fb17-419b-bd68-37ec218f3d01)
+### [Invoke-ADCUpdateVideooptimizationdetectionpolicy](configuration/videooptimization/videooptimizationdetectionpolicy/4b742650-0d48-47ef-b40b-b488213cd0ef)
 Configuration for videooptimization detectionpolicy resource.
 
-### [Invoke-ADCGetVideooptimizationdetectionpolicybinding](videooptimization/videooptimizationdetectionpolicy_binding/7ee2de9f-a0c4-4834-b63e-3286c3068ef6)
+### [Invoke-ADCGetVideooptimizationdetectionpolicybinding](configuration/videooptimization/videooptimizationdetectionpolicy_binding/d3dd171b-d36d-4053-b59b-74e9f5a6ffe9)
 Binding object which returns the resources bound to videooptimizationdetectionpolicy.
 
-### [Invoke-ADCGetVideooptimizationdetectionpolicylbvserverbinding](videooptimization/videooptimizationdetectionpolicy_lbvserver_binding/88efa560-6e82-4ddc-89eb-8563cd520781)
+### [Invoke-ADCGetVideooptimizationdetectionpolicylbvserverbinding](configuration/videooptimization/videooptimizationdetectionpolicy_lbvserver_binding/5f53183d-648c-485c-9509-0b2ee4138905)
 Binding object showing the lbvserver that can be bound to videooptimizationdetectionpolicy.
 
-### [Invoke-ADCGetVideooptimizationdetectionpolicyvideooptimizationglobaldetectionbinding](videooptimization/videooptimizationdetectionpolicy_videooptimizationglobaldetection_binding/deceb262-8e96-42b5-93f7-136ea5f0f37e)
+### [Invoke-ADCGetVideooptimizationdetectionpolicyvideooptimizationglobaldetectionbinding](configuration/videooptimization/videooptimizationdetectionpolicy_videooptimizationglobaldetection_binding/27989aaa-0125-48dc-8244-35e2c6b97d6b)
 Binding object showing the videooptimizationglobaldetection that can be bound to videooptimizationdetectionpolicy.
 
-### [Invoke-ADCGetVideooptimizationdetectionpolicylabelStats](videooptimization/videooptimizationdetectionpolicylabel/a1100a69-e79d-481a-8375-4b282bbfe8eb)
-Statistics for videooptimization detection policy label resource.
-
-### [Invoke-ADCRenameVideooptimizationdetectionpolicylabel](videooptimization/videooptimizationdetectionpolicylabel/58e1e5a9-373b-4e3e-822e-b6cb821488bd)
+### [Invoke-ADCGetVideooptimizationdetectionpolicylabel](configuration/videooptimization/videooptimizationdetectionpolicylabel/22e5a99c-617c-4ba4-80f6-a8eb30e6ec3a)
 Configuration for videooptimization detection policy label resource.
 
-### [Invoke-ADCGetVideooptimizationdetectionpolicylabel](videooptimization/videooptimizationdetectionpolicylabel/ae00b363-28df-4f6e-8bc0-3a5ef276d9b1)
+### [Invoke-ADCRenameVideooptimizationdetectionpolicylabel](configuration/videooptimization/videooptimizationdetectionpolicylabel/804d42f7-c634-4399-b5ae-fd8c6ec28bd2)
 Configuration for videooptimization detection policy label resource.
 
-### [Invoke-ADCDeleteVideooptimizationdetectionpolicylabel](videooptimization/videooptimizationdetectionpolicylabel/793f9d83-fa5d-4331-b99b-06c177f65170)
+### [Invoke-ADCAddVideooptimizationdetectionpolicylabel](configuration/videooptimization/videooptimizationdetectionpolicylabel/8b9e6241-660d-4bb8-bf65-2e86fc1c84d5)
 Configuration for videooptimization detection policy label resource.
 
-### [Invoke-ADCAddVideooptimizationdetectionpolicylabel](videooptimization/videooptimizationdetectionpolicylabel/3b421003-3f9d-4af4-8ab0-33a37a648470)
+### [Invoke-ADCDeleteVideooptimizationdetectionpolicylabel](configuration/videooptimization/videooptimizationdetectionpolicylabel/45ee64a9-90c1-4332-9a61-efe473b6642d)
 Configuration for videooptimization detection policy label resource.
 
-### [Invoke-ADCGetVideooptimizationdetectionpolicylabelbinding](videooptimization/videooptimizationdetectionpolicylabel_binding/073b26eb-45e4-46db-9eca-660c315f80d5)
+### [Invoke-ADCGetVideooptimizationdetectionpolicylabelbinding](configuration/videooptimization/videooptimizationdetectionpolicylabel_binding/a4ab035b-1add-4555-918b-e434e6cf5b37)
 Binding object which returns the resources bound to videooptimizationdetectionpolicylabel.
 
-### [Invoke-ADCGetVideooptimizationdetectionpolicylabelpolicybindingbinding](videooptimization/videooptimizationdetectionpolicylabel_policybinding_binding/37dc072e-269c-425e-8e56-8e1809c77002)
+### [Invoke-ADCGetVideooptimizationdetectionpolicylabelpolicybindingbinding](configuration/videooptimization/videooptimizationdetectionpolicylabel_policybinding_binding/08288a64-b445-4203-bc53-01f6a0893777)
 Binding object showing the policybinding that can be bound to videooptimizationdetectionpolicylabel.
 
-### [Invoke-ADCAddVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding](videooptimization/videooptimizationdetectionpolicylabel_videooptimizationdetectionpolicy_binding/09c556dd-6aa4-4554-95ed-a66dd47d90c4)
+### [Invoke-ADCGetVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding](configuration/videooptimization/videooptimizationdetectionpolicylabel_videooptimizationdetectionpolicy_binding/a8f40875-a727-4d15-acad-9841702b0754)
 Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationdetectionpolicylabel.
 
-### [Invoke-ADCGetVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding](videooptimization/videooptimizationdetectionpolicylabel_videooptimizationdetectionpolicy_binding/b1a97440-1f9e-4441-84c0-4779956f0854)
+### [Invoke-ADCAddVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding](configuration/videooptimization/videooptimizationdetectionpolicylabel_videooptimizationdetectionpolicy_binding/889f522f-d383-4e4d-856f-da78749bb3f3)
 Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationdetectionpolicylabel.
 
-### [Invoke-ADCDeleteVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding](videooptimization/videooptimizationdetectionpolicylabel_videooptimizationdetectionpolicy_binding/7ca2110f-49e7-4816-8121-4eebd18c360a)
+### [Invoke-ADCDeleteVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding](configuration/videooptimization/videooptimizationdetectionpolicylabel_videooptimizationdetectionpolicy_binding/222f5bd7-3304-4da1-8938-982fe843a3ae)
 Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationdetectionpolicylabel.
 
-### [Invoke-ADCGetVideooptimizationglobaldetectionbinding](videooptimization/videooptimizationglobaldetection_binding/22109375-5344-41f6-a98b-c711e6daf576)
+### [Invoke-ADCGetVideooptimizationglobaldetectionbinding](configuration/videooptimization/videooptimizationglobaldetection_binding/a934bf95-53f4-46b7-a3a9-4ade6af8de98)
 Binding object which returns the resources bound to videooptimizationglobaldetection.
 
-### [Invoke-ADCAddVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding](videooptimization/videooptimizationglobaldetection_videooptimizationdetectionpolicy_binding/9f1affa2-7833-4b16-91ad-57cad58c416d)
+### [Invoke-ADCGetVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding](configuration/videooptimization/videooptimizationglobaldetection_videooptimizationdetectionpolicy_binding/4d08ca17-f711-42bc-b103-f4cbf999055a)
 Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationglobaldetection.
 
-### [Invoke-ADCDeleteVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding](videooptimization/videooptimizationglobaldetection_videooptimizationdetectionpolicy_binding/186f77b0-afa9-4bd2-84ba-6b940125d6bd)
+### [Invoke-ADCDeleteVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding](configuration/videooptimization/videooptimizationglobaldetection_videooptimizationdetectionpolicy_binding/d091d975-bfea-46be-9e25-4a3258b78366)
 Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationglobaldetection.
 
-### [Invoke-ADCGetVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding](videooptimization/videooptimizationglobaldetection_videooptimizationdetectionpolicy_binding/8de36ed8-f15c-4df9-828b-3f6b58aeeb18)
+### [Invoke-ADCAddVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding](configuration/videooptimization/videooptimizationglobaldetection_videooptimizationdetectionpolicy_binding/17c4d77f-64aa-4a75-b99e-46cc5f8056fb)
 Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationglobaldetection.
 
-### [Invoke-ADCGetVideooptimizationglobalpacingbinding](videooptimization/videooptimizationglobalpacing_binding/d0471e75-0b12-40b7-b672-4b5a4e15b2d1)
+### [Invoke-ADCGetVideooptimizationglobalpacingbinding](configuration/videooptimization/videooptimizationglobalpacing_binding/d37bf275-3776-4ec2-ad93-30bc5f42c46a)
 Binding object which returns the resources bound to videooptimizationglobalpacing.
 
-### [Invoke-ADCGetVideooptimizationglobalpacingvideooptimizationpacingpolicybinding](videooptimization/videooptimizationglobalpacing_videooptimizationpacingpolicy_binding/112397ee-9dfe-4084-82be-4657fa52e7dc)
+### [Invoke-ADCGetVideooptimizationglobalpacingvideooptimizationpacingpolicybinding](configuration/videooptimization/videooptimizationglobalpacing_videooptimizationpacingpolicy_binding/1a80e1ad-2e92-4df1-9396-66f74325ad0f)
 Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationglobalpacing.
 
-### [Invoke-ADCDeleteVideooptimizationglobalpacingvideooptimizationpacingpolicybinding](videooptimization/videooptimizationglobalpacing_videooptimizationpacingpolicy_binding/b4e2b3ec-7781-4aaf-9182-f91af209258f)
+### [Invoke-ADCDeleteVideooptimizationglobalpacingvideooptimizationpacingpolicybinding](configuration/videooptimization/videooptimizationglobalpacing_videooptimizationpacingpolicy_binding/97807688-5ba2-49e0-9335-dcc2cbf7abac)
 Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationglobalpacing.
 
-### [Invoke-ADCAddVideooptimizationglobalpacingvideooptimizationpacingpolicybinding](videooptimization/videooptimizationglobalpacing_videooptimizationpacingpolicy_binding/920d4d44-0f00-41af-96b0-c1f4142509d4)
+### [Invoke-ADCAddVideooptimizationglobalpacingvideooptimizationpacingpolicybinding](configuration/videooptimization/videooptimizationglobalpacing_videooptimizationpacingpolicy_binding/94980a7b-e73b-4f8f-bc1d-1460fe9a9521)
 Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationglobalpacing.
 
-### [Invoke-ADCGetVideooptimizationpacingaction](videooptimization/videooptimizationpacingaction/10f31bf8-99f4-4d92-bc79-19b4d9431322)
+### [Invoke-ADCUnsetVideooptimizationpacingaction](configuration/videooptimization/videooptimizationpacingaction/a08a6f8f-5990-4a02-8a27-a8954060d1d5)
 Configuration for videooptimization pacingaction resource.
 
-### [Invoke-ADCRenameVideooptimizationpacingaction](videooptimization/videooptimizationpacingaction/37886c98-b127-4fad-b016-1c955d914f6c)
+### [Invoke-ADCRenameVideooptimizationpacingaction](configuration/videooptimization/videooptimizationpacingaction/d3798b3e-9c5c-4553-b1c0-d5437ab593a8)
 Configuration for videooptimization pacingaction resource.
 
-### [Invoke-ADCDeleteVideooptimizationpacingaction](videooptimization/videooptimizationpacingaction/5008d7fa-a8cf-4ebf-a1b7-79412efe5fc8)
+### [Invoke-ADCGetVideooptimizationpacingaction](configuration/videooptimization/videooptimizationpacingaction/3f02580c-dc4c-45a3-a24a-f155023fb43a)
 Configuration for videooptimization pacingaction resource.
 
-### [Invoke-ADCAddVideooptimizationpacingaction](videooptimization/videooptimizationpacingaction/b27481bf-69fe-400c-8a92-d28be62c058b)
+### [Invoke-ADCAddVideooptimizationpacingaction](configuration/videooptimization/videooptimizationpacingaction/0fbf5fe2-b70f-4239-98a2-31bb31f31ee1)
 Configuration for videooptimization pacingaction resource.
 
-### [Invoke-ADCUnsetVideooptimizationpacingaction](videooptimization/videooptimizationpacingaction/b43c25c3-f4de-4495-bf7d-032203dac24f)
+### [Invoke-ADCDeleteVideooptimizationpacingaction](configuration/videooptimization/videooptimizationpacingaction/f9b9f3e8-6e68-4b40-97e8-02c94eec7b2d)
 Configuration for videooptimization pacingaction resource.
 
-### [Invoke-ADCUpdateVideooptimizationpacingaction](videooptimization/videooptimizationpacingaction/ea57e013-2738-4003-823e-1797c8782d5a)
+### [Invoke-ADCUpdateVideooptimizationpacingaction](configuration/videooptimization/videooptimizationpacingaction/6a286b54-c567-4208-a9f5-a394b4da6e3f)
 Configuration for videooptimization pacingaction resource.
 
-### [Invoke-ADCGetVideooptimizationpacingpolicy](videooptimization/videooptimizationpacingpolicy/b535091f-cf32-4d25-961c-14b47173be97)
+### [Invoke-ADCUnsetVideooptimizationpacingpolicy](configuration/videooptimization/videooptimizationpacingpolicy/c586374d-aad4-4a4f-b9bb-84be64dd2dbb)
 Configuration for videooptimization pacingpolicy resource.
 
-### [Invoke-ADCGetVideooptimizationpacingpolicyStats](videooptimization/videooptimizationpacingpolicy/010d8af0-6f1e-47f2-8593-c139ffdc8b3f)
-Statistics for videooptimization pacingpolicy resource.
-
-### [Invoke-ADCUpdateVideooptimizationpacingpolicy](videooptimization/videooptimizationpacingpolicy/20ea1009-42d8-4a68-b925-bb739a697738)
+### [Invoke-ADCRenameVideooptimizationpacingpolicy](configuration/videooptimization/videooptimizationpacingpolicy/3d139353-9811-409a-9284-5cb6653b1872)
 Configuration for videooptimization pacingpolicy resource.
 
-### [Invoke-ADCDeleteVideooptimizationpacingpolicy](videooptimization/videooptimizationpacingpolicy/eea57c0d-48a8-4966-830a-ea737dd0d4bf)
+### [Invoke-ADCGetVideooptimizationpacingpolicy](configuration/videooptimization/videooptimizationpacingpolicy/ad220592-48b5-47e2-92fb-c13748ffac13)
 Configuration for videooptimization pacingpolicy resource.
 
-### [Invoke-ADCAddVideooptimizationpacingpolicy](videooptimization/videooptimizationpacingpolicy/4e11d8ba-e578-4727-b6c0-12f267af0add)
+### [Invoke-ADCAddVideooptimizationpacingpolicy](configuration/videooptimization/videooptimizationpacingpolicy/9429c73d-9154-4e65-8ecd-3fec174122ab)
 Configuration for videooptimization pacingpolicy resource.
 
-### [Invoke-ADCRenameVideooptimizationpacingpolicy](videooptimization/videooptimizationpacingpolicy/aba89921-fbd6-4f4b-9546-c98c25f940ea)
+### [Invoke-ADCDeleteVideooptimizationpacingpolicy](configuration/videooptimization/videooptimizationpacingpolicy/73039581-71d0-4467-ba99-9771e7c1c0e3)
 Configuration for videooptimization pacingpolicy resource.
 
-### [Invoke-ADCUnsetVideooptimizationpacingpolicy](videooptimization/videooptimizationpacingpolicy/138efb85-10ed-4e68-a6eb-1138e03ee307)
+### [Invoke-ADCUpdateVideooptimizationpacingpolicy](configuration/videooptimization/videooptimizationpacingpolicy/ff19ab21-a6f0-40e0-89c8-70fad316b97b)
 Configuration for videooptimization pacingpolicy resource.
 
-### [Invoke-ADCGetVideooptimizationpacingpolicybinding](videooptimization/videooptimizationpacingpolicy_binding/a962cc12-276e-4223-b762-3a345939c7a6)
+### [Invoke-ADCGetVideooptimizationpacingpolicybinding](configuration/videooptimization/videooptimizationpacingpolicy_binding/960132c3-ebba-484e-90f9-d7f69d82c3cb)
 Binding object which returns the resources bound to videooptimizationpacingpolicy.
 
-### [Invoke-ADCGetVideooptimizationpacingpolicylbvserverbinding](videooptimization/videooptimizationpacingpolicy_lbvserver_binding/dd8b28e3-4c22-4b9d-a6b1-cfda6487c5e5)
+### [Invoke-ADCGetVideooptimizationpacingpolicylbvserverbinding](configuration/videooptimization/videooptimizationpacingpolicy_lbvserver_binding/696156bc-812e-4329-aabc-e6d4e9ca70d5)
 Binding object showing the lbvserver that can be bound to videooptimizationpacingpolicy.
 
-### [Invoke-ADCGetVideooptimizationpacingpolicyvideooptimizationglobalpacingbinding](videooptimization/videooptimizationpacingpolicy_videooptimizationglobalpacing_binding/8f5fd774-1e51-40f3-b469-c28effd4066b)
+### [Invoke-ADCGetVideooptimizationpacingpolicyvideooptimizationglobalpacingbinding](configuration/videooptimization/videooptimizationpacingpolicy_videooptimizationglobalpacing_binding/84e43dae-1e23-4cbd-b848-63e3f00dbd55)
 Binding object showing the videooptimizationglobalpacing that can be bound to videooptimizationpacingpolicy.
 
-### [Invoke-ADCGetVideooptimizationpacingpolicylabelStats](videooptimization/videooptimizationpacingpolicylabel/95b6a348-fe57-4b61-b19d-cb710d142588)
-Statistics for videooptimization pacing policy label resource.
-
-### [Invoke-ADCRenameVideooptimizationpacingpolicylabel](videooptimization/videooptimizationpacingpolicylabel/49537c31-1191-4f67-9524-122605ea2828)
+### [Invoke-ADCGetVideooptimizationpacingpolicylabel](configuration/videooptimization/videooptimizationpacingpolicylabel/9e0f465b-cbaa-4457-a8b4-e79ec476bb70)
 Configuration for videooptimization pacing policy label resource.
 
-### [Invoke-ADCGetVideooptimizationpacingpolicylabel](videooptimization/videooptimizationpacingpolicylabel/6675c83e-6fb0-4b47-86a2-123618e8a470)
+### [Invoke-ADCDeleteVideooptimizationpacingpolicylabel](configuration/videooptimization/videooptimizationpacingpolicylabel/fd9c3138-1d86-4c0a-894f-a7d0b5e5cb9b)
 Configuration for videooptimization pacing policy label resource.
 
-### [Invoke-ADCAddVideooptimizationpacingpolicylabel](videooptimization/videooptimizationpacingpolicylabel/f43633c4-0f3b-4b87-9643-4990668a31cb)
+### [Invoke-ADCAddVideooptimizationpacingpolicylabel](configuration/videooptimization/videooptimizationpacingpolicylabel/3ccfd32a-1789-4454-be99-b872e52ca7e2)
 Configuration for videooptimization pacing policy label resource.
 
-### [Invoke-ADCDeleteVideooptimizationpacingpolicylabel](videooptimization/videooptimizationpacingpolicylabel/7a5947bd-a9d5-467d-8d61-d68bdff423ff)
+### [Invoke-ADCRenameVideooptimizationpacingpolicylabel](configuration/videooptimization/videooptimizationpacingpolicylabel/6bdcb143-788b-443a-a3db-61c4997ce9a7)
 Configuration for videooptimization pacing policy label resource.
 
-### [Invoke-ADCGetVideooptimizationpacingpolicylabelbinding](videooptimization/videooptimizationpacingpolicylabel_binding/cd6e1b9f-9f95-497c-8f9d-92d35783753e)
+### [Invoke-ADCGetVideooptimizationpacingpolicylabelbinding](configuration/videooptimization/videooptimizationpacingpolicylabel_binding/dad41394-9e3b-4235-8e74-d6c89f120594)
 Binding object which returns the resources bound to videooptimizationpacingpolicylabel.
 
-### [Invoke-ADCGetVideooptimizationpacingpolicylabelpolicybindingbinding](videooptimization/videooptimizationpacingpolicylabel_policybinding_binding/fa532b29-6b80-40f5-a64b-12cec611081c)
+### [Invoke-ADCGetVideooptimizationpacingpolicylabelpolicybindingbinding](configuration/videooptimization/videooptimizationpacingpolicylabel_policybinding_binding/adc1920e-f286-40ec-9634-1f209ca4a82f)
 Binding object showing the policybinding that can be bound to videooptimizationpacingpolicylabel.
 
-### [Invoke-ADCDeleteVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding](videooptimization/videooptimizationpacingpolicylabel_videooptimizationpacingpolicy_binding/4e91efee-8609-4166-aa89-ba4465aa73e6)
+### [Invoke-ADCGetVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding](configuration/videooptimization/videooptimizationpacingpolicylabel_videooptimizationpacingpolicy_binding/5fa3ae6b-629a-49d9-ae26-db0258943c0a)
 Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationpacingpolicylabel.
 
-### [Invoke-ADCAddVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding](videooptimization/videooptimizationpacingpolicylabel_videooptimizationpacingpolicy_binding/e418d361-1819-4f0c-a844-a675e5304bfa)
+### [Invoke-ADCAddVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding](configuration/videooptimization/videooptimizationpacingpolicylabel_videooptimizationpacingpolicy_binding/9222c78c-efc9-45dd-a98f-b9eecb95a00c)
 Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationpacingpolicylabel.
 
-### [Invoke-ADCGetVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding](videooptimization/videooptimizationpacingpolicylabel_videooptimizationpacingpolicy_binding/17f1fdf7-78cf-4ce2-81bb-39dbf9c09606)
+### [Invoke-ADCDeleteVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding](configuration/videooptimization/videooptimizationpacingpolicylabel_videooptimizationpacingpolicy_binding/aea73893-2978-42ae-bd3c-eaebf9e09c8d)
 Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationpacingpolicylabel.
 
-### [Invoke-ADCUnsetVideooptimizationparameter](videooptimization/videooptimizationparameter/559a2b50-e6dc-4137-a289-34c092fe5c84)
+### [Invoke-ADCGetVideooptimizationparameter](configuration/videooptimization/videooptimizationparameter/9638b53d-a30d-4dcc-a33c-943cbca91b38)
 Configuration for VideoOptimization parameter resource.
 
-### [Invoke-ADCGetVideooptimizationparameter](videooptimization/videooptimizationparameter/176f3e1e-e250-4bd9-8c05-4fd557f8e240)
+### [Invoke-ADCUnsetVideooptimizationparameter](configuration/videooptimization/videooptimizationparameter/5e43df04-014c-43ba-9b27-1013093dcaeb)
 Configuration for VideoOptimization parameter resource.
 
-### [Invoke-ADCUpdateVideooptimizationparameter](videooptimization/videooptimizationparameter/a9d7dcf5-bdd7-452f-b84e-a7e54be8c3d6)
+### [Invoke-ADCUpdateVideooptimizationparameter](configuration/videooptimization/videooptimizationparameter/2d8086da-92e6-4597-a4f1-9097911a8856)
 Configuration for VideoOptimization parameter resource.
 
 

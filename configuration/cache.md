@@ -2,154 +2,142 @@
 ## Description
 Integrated Caching Configuration. The Integrated Caching feature is used to cache static and dynamic web application data.
 
-### [Invoke-ADCGetCacheStats](integrated-caching/cache/02c2e56b-a2d0-4ed3-9a6f-f252d6c698a2)
-Statistics for cache.
-
-### [Invoke-ADCSaveCachecontentgroup](integrated-caching/cachecontentgroup/1623a687-4226-43a0-8ef8-79852d085e37)
+### [Invoke-ADCFlushCachecontentgroup](configuration/integrated-caching/cachecontentgroup/7db5c4bb-d3fe-4536-9ce4-26a5e587d8d7)
 Configuration for Integrated Cache content group resource.
 
-### [Invoke-ADCFlushCachecontentgroup](integrated-caching/cachecontentgroup/46ac84c3-d88d-4ca4-8739-2d5521db53b6)
+### [Invoke-ADCExpireCachecontentgroup](configuration/integrated-caching/cachecontentgroup/f4a61b28-5ac4-4504-ab85-a5505e5dcd06)
 Configuration for Integrated Cache content group resource.
 
-### [Invoke-ADCGetCachecontentgroupStats](integrated-caching/cachecontentgroup/15a9eb49-d235-4d0e-9293-b92a66640573)
-Statistics for Integrated Cache content group resource.
-
-### [Invoke-ADCGetCachecontentgroup](integrated-caching/cachecontentgroup/5fc3e10a-4b78-4057-a44d-804627e97f9f)
+### [Invoke-ADCGetCachecontentgroup](configuration/integrated-caching/cachecontentgroup/c61858aa-b14f-4f45-b676-683ba0316f60)
 Configuration for Integrated Cache content group resource.
 
-### [Invoke-ADCAddCachecontentgroup](integrated-caching/cachecontentgroup/ec9a671e-dd25-499b-a8dd-192c69de005e)
+### [Invoke-ADCSaveCachecontentgroup](configuration/integrated-caching/cachecontentgroup/78820e19-f89f-45dd-945f-b105094a2dc0)
 Configuration for Integrated Cache content group resource.
 
-### [Invoke-ADCDeleteCachecontentgroup](integrated-caching/cachecontentgroup/bda58c8e-a587-4e09-ad7b-8e4b1436d1ec)
+### [Invoke-ADCDeleteCachecontentgroup](configuration/integrated-caching/cachecontentgroup/f9f6048f-3548-4583-84ad-664e2d393b13)
 Configuration for Integrated Cache content group resource.
 
-### [Invoke-ADCUpdateCachecontentgroup](integrated-caching/cachecontentgroup/3861e801-fe3c-4afd-95ef-e1eb7a5a0018)
+### [Invoke-ADCAddCachecontentgroup](configuration/integrated-caching/cachecontentgroup/45d8bbdd-29ef-4cf6-9ff6-0de1d175c648)
 Configuration for Integrated Cache content group resource.
 
-### [Invoke-ADCExpireCachecontentgroup](integrated-caching/cachecontentgroup/76e29c4f-da25-4e59-92e8-98d868b11afd)
+### [Invoke-ADCUnsetCachecontentgroup](configuration/integrated-caching/cachecontentgroup/e5450279-4391-4e5f-b547-2f1811aef11b)
 Configuration for Integrated Cache content group resource.
 
-### [Invoke-ADCUnsetCachecontentgroup](integrated-caching/cachecontentgroup/b25ba8b3-cde4-4af8-94f8-9a7cf3be0bbf)
+### [Invoke-ADCUpdateCachecontentgroup](configuration/integrated-caching/cachecontentgroup/efd6d1c3-b020-41d5-9ffc-68845dedef9a)
 Configuration for Integrated Cache content group resource.
 
-### [Invoke-ADCDeleteCacheforwardproxy](integrated-caching/cacheforwardproxy/efea90c0-fc53-44b1-bdb1-3d18c114e2c8)
+### [Invoke-ADCGetCacheforwardproxy](configuration/integrated-caching/cacheforwardproxy/a13c8bcc-48cf-4243-bf0b-c60f02a3e442)
 Configuration for forward proxy resource.
 
-### [Invoke-ADCAddCacheforwardproxy](integrated-caching/cacheforwardproxy/3a5a1ccd-37cc-4acf-a760-112f16e5d1f0)
+### [Invoke-ADCDeleteCacheforwardproxy](configuration/integrated-caching/cacheforwardproxy/de6e1eeb-a6cb-4ee3-8264-223055905dc9)
 Configuration for forward proxy resource.
 
-### [Invoke-ADCGetCacheforwardproxy](integrated-caching/cacheforwardproxy/d8c28289-a781-429d-9024-e38a03dcb7da)
+### [Invoke-ADCAddCacheforwardproxy](configuration/integrated-caching/cacheforwardproxy/57f13d21-e4ce-4fd3-93b1-67f6d169a37f)
 Configuration for forward proxy resource.
 
-### [Invoke-ADCGetCacheglobalbinding](integrated-caching/cacheglobal_binding/f25bad25-298e-4533-a26d-96085227d061)
+### [Invoke-ADCGetCacheglobalbinding](configuration/integrated-caching/cacheglobal_binding/32c5b6d2-4374-40b9-b7d9-6729e725b703)
 Binding object which returns the resources bound to cacheglobal.
 
-### [Invoke-ADCGetCacheglobalcachepolicybinding](integrated-caching/cacheglobal_cachepolicy_binding/1c64bfdd-6164-4efe-b2b3-96d53493accf)
+### [Invoke-ADCGetCacheglobalcachepolicybinding](configuration/integrated-caching/cacheglobal_cachepolicy_binding/ffadf863-3eca-461b-8b2a-4e6ec5e4451f)
 Binding object showing the cachepolicy that can be bound to cacheglobal.
 
-### [Invoke-ADCAddCacheglobalcachepolicybinding](integrated-caching/cacheglobal_cachepolicy_binding/e57c930b-7390-43fa-af6f-0052653b1b66)
+### [Invoke-ADCDeleteCacheglobalcachepolicybinding](configuration/integrated-caching/cacheglobal_cachepolicy_binding/266c2357-f422-4e38-b805-dc2760c56dab)
 Binding object showing the cachepolicy that can be bound to cacheglobal.
 
-### [Invoke-ADCDeleteCacheglobalcachepolicybinding](integrated-caching/cacheglobal_cachepolicy_binding/ebd7b5ac-503d-4a56-9b34-95a207586690)
+### [Invoke-ADCAddCacheglobalcachepolicybinding](configuration/integrated-caching/cacheglobal_cachepolicy_binding/ddb35a8d-34cc-43e9-95c9-58aa48b695b4)
 Binding object showing the cachepolicy that can be bound to cacheglobal.
 
-### [Invoke-ADCExpireCacheobject](integrated-caching/cacheobject/efeaf2a8-f73f-4fdc-9312-e47ed1f0911b)
+### [Invoke-ADCSaveCacheobject](configuration/integrated-caching/cacheobject/8a625b32-b8c9-4349-898c-cefc1a6e1322)
 Configuration for cache object resource.
 
-### [Invoke-ADCGetCacheobject](integrated-caching/cacheobject/4b3ae304-cbb5-4bec-96ee-83f44f6135d9)
+### [Invoke-ADCGetCacheobject](configuration/integrated-caching/cacheobject/3f984fe8-fe52-41ce-ba91-b97dfe7fdd62)
 Configuration for cache object resource.
 
-### [Invoke-ADCFlushCacheobject](integrated-caching/cacheobject/d920abc9-3755-464f-8c97-f874b02e668d)
+### [Invoke-ADCExpireCacheobject](configuration/integrated-caching/cacheobject/5b35b7e8-f431-4eee-ad80-5995110f8be0)
 Configuration for cache object resource.
 
-### [Invoke-ADCSaveCacheobject](integrated-caching/cacheobject/6449a7a8-20f8-422e-89ee-a004c21620a6)
+### [Invoke-ADCFlushCacheobject](configuration/integrated-caching/cacheobject/f144c810-ccf2-44a5-9627-6ac2b7596563)
 Configuration for cache object resource.
 
-### [Invoke-ADCGetCacheparameter](integrated-caching/cacheparameter/9aa8b6b7-f230-4639-9aa8-0741895f4e62)
+### [Invoke-ADCGetCacheparameter](configuration/integrated-caching/cacheparameter/1441701c-36cf-4b80-bd5a-efea946e400c)
 Configuration for cache parameter resource.
 
-### [Invoke-ADCUpdateCacheparameter](integrated-caching/cacheparameter/263e828f-0183-49b0-acc5-eba877180023)
+### [Invoke-ADCUnsetCacheparameter](configuration/integrated-caching/cacheparameter/591fc237-159a-48af-84c6-9a41e4dae6ec)
 Configuration for cache parameter resource.
 
-### [Invoke-ADCUnsetCacheparameter](integrated-caching/cacheparameter/a1ccc0a8-3523-4653-bddb-f6679d5de015)
+### [Invoke-ADCUpdateCacheparameter](configuration/integrated-caching/cacheparameter/51ff218b-a031-47d5-adc5-0b707e88c016)
 Configuration for cache parameter resource.
 
-### [Invoke-ADCGetCachepolicy](integrated-caching/cachepolicy/77b0e485-0b88-4fa9-80c9-cfedcdd1adfd)
+### [Invoke-ADCUnsetCachepolicy](configuration/integrated-caching/cachepolicy/7717a713-c283-49c3-9886-dc9e07bd0e57)
 Configuration for Integrated Cache policy resource.
 
-### [Invoke-ADCGetCachepolicyStats](integrated-caching/cachepolicy/ffed1289-edee-45b7-8401-15a697924ccf)
-Statistics for Integrated Cache policy resource.
-
-### [Invoke-ADCRenameCachepolicy](integrated-caching/cachepolicy/5a393d2f-afcd-4051-96ac-e324468ffebc)
+### [Invoke-ADCRenameCachepolicy](configuration/integrated-caching/cachepolicy/090cfbeb-4d4d-4e96-bdb5-ebe6edfb9a64)
 Configuration for Integrated Cache policy resource.
 
-### [Invoke-ADCDeleteCachepolicy](integrated-caching/cachepolicy/4cc15b76-93b4-46b8-984a-c3a8ba37cd8c)
+### [Invoke-ADCGetCachepolicy](configuration/integrated-caching/cachepolicy/441757ed-11fd-42b8-8294-3bf1b16b9d50)
 Configuration for Integrated Cache policy resource.
 
-### [Invoke-ADCUpdateCachepolicy](integrated-caching/cachepolicy/71008698-82d9-41ed-b06d-fbc92d00a248)
+### [Invoke-ADCAddCachepolicy](configuration/integrated-caching/cachepolicy/e273b820-7114-497a-a426-abe75764689f)
 Configuration for Integrated Cache policy resource.
 
-### [Invoke-ADCUnsetCachepolicy](integrated-caching/cachepolicy/78b7e904-1cdc-4c09-b155-fb0800e0094a)
+### [Invoke-ADCDeleteCachepolicy](configuration/integrated-caching/cachepolicy/9e5a3965-db95-4098-b608-e9e0e18ce206)
 Configuration for Integrated Cache policy resource.
 
-### [Invoke-ADCAddCachepolicy](integrated-caching/cachepolicy/1b9f4cef-7473-46ab-8b95-5d3d7736a7ee)
+### [Invoke-ADCUpdateCachepolicy](configuration/integrated-caching/cachepolicy/daaa13ed-7b21-4c11-b393-339b38866123)
 Configuration for Integrated Cache policy resource.
 
-### [Invoke-ADCGetCachepolicybinding](integrated-caching/cachepolicy_binding/3d117e2d-cb86-4e8a-8255-e7da42380da7)
+### [Invoke-ADCGetCachepolicybinding](configuration/integrated-caching/cachepolicy_binding/c3bd8b91-8bd5-42e5-9e46-b3a7d8ecbe3a)
 Binding object which returns the resources bound to cachepolicy.
 
-### [Invoke-ADCGetCachepolicycacheglobalbinding](integrated-caching/cachepolicy_cacheglobal_binding/0767302a-95fd-48d7-855f-1dd52dfa1244)
+### [Invoke-ADCGetCachepolicycacheglobalbinding](configuration/integrated-caching/cachepolicy_cacheglobal_binding/9cd50247-6e03-4e8c-8587-e6c406c3c4cd)
 Binding object showing the cacheglobal that can be bound to cachepolicy.
 
-### [Invoke-ADCGetCachepolicycachepolicylabelbinding](integrated-caching/cachepolicy_cachepolicylabel_binding/2a9a0d5b-1036-492e-b032-64ad6ac4656f)
+### [Invoke-ADCGetCachepolicycachepolicylabelbinding](configuration/integrated-caching/cachepolicy_cachepolicylabel_binding/100cc345-412a-48c9-b94a-3c6975921c5a)
 Binding object showing the cachepolicylabel that can be bound to cachepolicy.
 
-### [Invoke-ADCGetCachepolicycsvserverbinding](integrated-caching/cachepolicy_csvserver_binding/078b7357-9d1f-4cdf-a885-880cc66cc3c3)
+### [Invoke-ADCGetCachepolicycsvserverbinding](configuration/integrated-caching/cachepolicy_csvserver_binding/8a7611f3-279c-4a20-9132-e8b0c9f1751e)
 Binding object showing the csvserver that can be bound to cachepolicy.
 
-### [Invoke-ADCGetCachepolicylbvserverbinding](integrated-caching/cachepolicy_lbvserver_binding/e7a8bb9a-7d05-47b8-80a0-85946a4b21f6)
+### [Invoke-ADCGetCachepolicylbvserverbinding](configuration/integrated-caching/cachepolicy_lbvserver_binding/bba52e4a-4416-4901-b4e6-4a8894e28198)
 Binding object showing the lbvserver that can be bound to cachepolicy.
 
-### [Invoke-ADCAddCachepolicylabel](integrated-caching/cachepolicylabel/890a3c5c-db13-4fe8-b6b6-7e891d0929cc)
+### [Invoke-ADCGetCachepolicylabel](configuration/integrated-caching/cachepolicylabel/80f5e3bf-af1a-4da5-be68-ea62876e4655)
 Configuration for cache policy label resource.
 
-### [Invoke-ADCRenameCachepolicylabel](integrated-caching/cachepolicylabel/314445ad-9cbc-4a2b-b793-fef3fadca024)
+### [Invoke-ADCAddCachepolicylabel](configuration/integrated-caching/cachepolicylabel/9034d79d-8154-451d-9aac-d3170fb80cdd)
 Configuration for cache policy label resource.
 
-### [Invoke-ADCDeleteCachepolicylabel](integrated-caching/cachepolicylabel/9241a3aa-d597-4718-98e5-f798f0c03c45)
+### [Invoke-ADCRenameCachepolicylabel](configuration/integrated-caching/cachepolicylabel/6891b376-4828-42c6-a844-dc54239bbf7b)
 Configuration for cache policy label resource.
 
-### [Invoke-ADCGetCachepolicylabelStats](integrated-caching/cachepolicylabel/0f843793-5f40-4af6-9873-1e15772fcd2f)
-Statistics for cache policy label resource.
-
-### [Invoke-ADCGetCachepolicylabel](integrated-caching/cachepolicylabel/a72f2d09-07df-4642-b735-2e0c0829c952)
+### [Invoke-ADCDeleteCachepolicylabel](configuration/integrated-caching/cachepolicylabel/da78b46f-f510-4dd6-817d-369e90c9e559)
 Configuration for cache policy label resource.
 
-### [Invoke-ADCGetCachepolicylabelbinding](integrated-caching/cachepolicylabel_binding/a8846dbb-d135-4577-a465-39bdaffe1a6a)
+### [Invoke-ADCGetCachepolicylabelbinding](configuration/integrated-caching/cachepolicylabel_binding/6a20e14c-01ff-4bcb-a754-6d4d26f98d43)
 Binding object which returns the resources bound to cachepolicylabel.
 
-### [Invoke-ADCGetCachepolicylabelcachepolicybinding](integrated-caching/cachepolicylabel_cachepolicy_binding/8333cc3a-81a6-4b9b-baed-efb331952728)
+### [Invoke-ADCDeleteCachepolicylabelcachepolicybinding](configuration/integrated-caching/cachepolicylabel_cachepolicy_binding/1a7f7be5-c410-44d6-b7ab-8148eefda14c)
 Binding object showing the cachepolicy that can be bound to cachepolicylabel.
 
-### [Invoke-ADCDeleteCachepolicylabelcachepolicybinding](integrated-caching/cachepolicylabel_cachepolicy_binding/dffbbe36-cb75-4268-a781-b17910d93223)
+### [Invoke-ADCGetCachepolicylabelcachepolicybinding](configuration/integrated-caching/cachepolicylabel_cachepolicy_binding/a2e8d1b2-4bf0-445f-856c-abc4563811cc)
 Binding object showing the cachepolicy that can be bound to cachepolicylabel.
 
-### [Invoke-ADCAddCachepolicylabelcachepolicybinding](integrated-caching/cachepolicylabel_cachepolicy_binding/90b05ccf-ffa7-4b3e-9bee-9f4f646f000f)
+### [Invoke-ADCAddCachepolicylabelcachepolicybinding](configuration/integrated-caching/cachepolicylabel_cachepolicy_binding/8c283f1b-55e9-42c7-92b8-b04c83882137)
 Binding object showing the cachepolicy that can be bound to cachepolicylabel.
 
-### [Invoke-ADCGetCachepolicylabelpolicybindingbinding](integrated-caching/cachepolicylabel_policybinding_binding/da6b3e0e-a86d-499e-833f-b0cafe8a9ac5)
+### [Invoke-ADCGetCachepolicylabelpolicybindingbinding](configuration/integrated-caching/cachepolicylabel_policybinding_binding/e289329e-189a-4057-9979-56f47ea3bfd5)
 Binding object showing the policybinding that can be bound to cachepolicylabel.
 
-### [Invoke-ADCAddCacheselector](integrated-caching/cacheselector/60718041-5e70-4b98-ada9-b27d87edf739)
+### [Invoke-ADCUpdateCacheselector](configuration/integrated-caching/cacheselector/a76507da-0a07-407f-80fc-7c7c04c7462a)
 Configuration for cache selector resource.
 
-### [Invoke-ADCUpdateCacheselector](integrated-caching/cacheselector/96035509-0fa6-4383-8c1c-61cdea41b5ba)
+### [Invoke-ADCGetCacheselector](configuration/integrated-caching/cacheselector/fdecf989-020e-4416-a115-a89570cbdd1d)
 Configuration for cache selector resource.
 
-### [Invoke-ADCGetCacheselector](integrated-caching/cacheselector/1e09748b-1fac-40a5-8f24-66502481774a)
+### [Invoke-ADCAddCacheselector](configuration/integrated-caching/cacheselector/35a8b1b2-1554-4234-819b-9a5e87184d17)
 Configuration for cache selector resource.
 
-### [Invoke-ADCDeleteCacheselector](integrated-caching/cacheselector/1dd79d6b-fd58-486c-8788-df387c150e80)
+### [Invoke-ADCDeleteCacheselector](configuration/integrated-caching/cacheselector/21afdfbc-113d-431f-92e6-679984a41ef5)
 Configuration for cache selector resource.
 
 

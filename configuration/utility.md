@@ -2,19 +2,19 @@
 ## Description
 Utilities.
 
-### [Invoke-ADCGetCallhome](utility/callhome/4f0d804c-2a83-4c00-8b61-9e9df86d8fbd)
+### [Invoke-ADCGetCallhome](configuration/utility/callhome/6a7da0a4-a9bf-4d31-8f6c-1223f4abd27d)
 Configuration for callhome resource.
 
-### [Invoke-ADCUnsetCallhome](utility/callhome/62e86e39-bfa5-408d-9734-2d8b4032503b)
+### [Invoke-ADCUnsetCallhome](configuration/utility/callhome/f504755d-129f-4465-b0ed-4d51aab80193)
 Configuration for callhome resource.
 
-### [Invoke-ADCUpdateCallhome](utility/callhome/340e967f-e905-441d-bd9a-6c5d506fff6f)
+### [Invoke-ADCUpdateCallhome](configuration/utility/callhome/2960440a-c6be-453d-bb35-ec5328464282)
 Configuration for callhome resource.
 
-### [Invoke-ADCInstall](utility/install/907bbd5a-a8e7-465c-a75c-b1dc4a5d070e)
+### [Invoke-ADCInstall](configuration/utility/install/5c77a8ce-fd8b-4078-805d-f3d576637d95)
 Configuration for 0 resource.
 
-### [Invoke-ADCGetTechsupport](utility/techsupport/62aeb311-d5f1-4d11-acce-2eb651f26b76)
+### [Invoke-ADCGetTechsupport](configuration/utility/techsupport/25fa532d-61bd-4b74-97a8-341e67eb98c9)
 Configuration for tech support resource.
 
 

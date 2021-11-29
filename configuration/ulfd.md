@@ -2,13 +2,13 @@
 ## Description
 ULFD server configuration.
 
-### [Invoke-ADCGetUlfdserver](ulfd/ulfdserver/43187694-2793-47b2-835e-16344868e270)
+### [Invoke-ADCGetUlfdserver](configuration/ulfd/ulfdserver/18d45bc1-5a63-4786-9a4e-8f4f26b49091)
 Configuration for ulfd server resource.
 
-### [Invoke-ADCDeleteUlfdserver](ulfd/ulfdserver/df401ef1-58da-48e8-b8c0-e38a440e7e7c)
+### [Invoke-ADCDeleteUlfdserver](configuration/ulfd/ulfdserver/af6dcf03-8c73-4cff-8d01-a50bc5839795)
 Configuration for ulfd server resource.
 
-### [Invoke-ADCAddUlfdserver](ulfd/ulfdserver/ebdca77c-c75e-4a71-a7d4-cc30dbea1f98)
+### [Invoke-ADCAddUlfdserver](configuration/ulfd/ulfdserver/551dbf8e-c831-405e-80c5-1003e117cc10)
 Configuration for ulfd server resource.
 
 

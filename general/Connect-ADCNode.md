@@ -20,6 +20,8 @@ Establish a session with Citrix ADC.
 Connect-ADCNode -ManagementURL https://citrixacd.domain.local -Credential (Get-Credential)
 ```
 
+Connect to the ADC node with the specified management url and credential
+
 ## PARAMETERS
 
 ### -ManagementURL
@@ -122,7 +124,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## NOTES
 File Name : Connect-ADCNode
-Version   : v2111.1716
+Version   : v2111.2522
 Author    : John Billekens
 Requires  : PowerShell v5.1 and up
             ADC 11.x and up

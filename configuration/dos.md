@@ -2,25 +2,19 @@
 ## Description
 HTTP DOS protection configuration.
 
-### [Invoke-ADCGetDosStats](dos_page/dos/c45b74f8-9894-4be7-98b7-be1e0bd4a657)
-Statistics for dos.
-
-### [Invoke-ADCGetDospolicy](dos/dospolicy/598d70a0-f749-42dc-b83f-54071e4e480b)
+### [Invoke-ADCUnsetDospolicy](configuration/dos/dospolicy/09ddd36f-c3b9-4098-8df3-351d34e7b2fd)
 Configuration for DoS policy resource.
 
-### [Invoke-ADCGetDospolicyStats](dos_page/dospolicy/5996b4cc-f969-4fe2-b015-6dacdc9580e2)
-Statistics for DoS policy resource.
-
-### [Invoke-ADCUnsetDospolicy](dos/dospolicy/9ec37052-9ab5-4c0b-b4c8-3668b8c8d7a1)
+### [Invoke-ADCGetDospolicy](configuration/dos/dospolicy/3d94632e-0f92-4cb6-a3c3-3a9b2ebc993d)
 Configuration for DoS policy resource.
 
-### [Invoke-ADCAddDospolicy](dos/dospolicy/6cdb0494-6f4d-41a2-a7b3-339f5a71acee)
+### [Invoke-ADCUpdateDospolicy](configuration/dos/dospolicy/23ee61c5-1523-4b28-b22c-cf6a867dcffc)
 Configuration for DoS policy resource.
 
-### [Invoke-ADCDeleteDospolicy](dos/dospolicy/5cdf2dd0-eb69-449e-8760-a9f6aef89618)
+### [Invoke-ADCAddDospolicy](configuration/dos/dospolicy/7d85806d-6a27-4a0e-9efa-b4b4c39d948d)
 Configuration for DoS policy resource.
 
-### [Invoke-ADCUpdateDospolicy](dos/dospolicy/de97bee2-5b84-46cf-b634-d59c3ad3d54a)
+### [Invoke-ADCDeleteDospolicy](configuration/dos/dospolicy/b14c2853-6f39-4a09-897b-faa783df70f2)
 Configuration for DoS policy resource.
 
 

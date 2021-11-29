@@ -2,34 +2,28 @@
 ## Description
 SureConnect configuration. SureConnect allows the system to deliver alternate content to clients when the system is under heavy load for the original URL. The original content will be served to the client, automatically, after an estimated delay period.
 
-### [Invoke-ADCGetScStats](sc_page/sc/f9fe426c-e19d-408a-b34a-3c4059494b36)
-Statistics for sc.
-
-### [Invoke-ADCGetScparameter](sc/scparameter/5284412b-9084-458d-a497-051e408f0aeb)
+### [Invoke-ADCGetScparameter](configuration/sc/scparameter/c60e0bb0-3a2e-4d64-b8c7-b53a68129f28)
 Configuration for SC parameter resource.
 
-### [Invoke-ADCUpdateScparameter](sc/scparameter/54fa95ae-a26c-4967-9626-bb8ce13c738e)
+### [Invoke-ADCUnsetScparameter](configuration/sc/scparameter/442e51f2-01b0-4df3-b900-6f5ee9eea2fc)
 Configuration for SC parameter resource.
 
-### [Invoke-ADCUnsetScparameter](sc/scparameter/294c9b94-1b2a-4843-bbd8-8d8fe0bc4b34)
+### [Invoke-ADCUpdateScparameter](configuration/sc/scparameter/3f17da13-7335-4322-a410-aaa1b498e9b6)
 Configuration for SC parameter resource.
 
-### [Invoke-ADCGetScpolicy](sc/scpolicy/46020c55-e688-4e78-8f67-658ad95d6371)
+### [Invoke-ADCUnsetScpolicy](configuration/sc/scpolicy/1ec3d65c-4ed9-4bfb-8532-43bb4432be10)
 Configuration for SureConnect policy resource.
 
-### [Invoke-ADCGetScpolicyStats](sc_page/scpolicy/c3c20628-dd9c-40a1-9f3b-4606bf51d211)
-Statistics for SureConnect policy resource.
-
-### [Invoke-ADCUnsetScpolicy](sc/scpolicy/6afbc911-57ba-4bdf-98d5-f670b823e049)
+### [Invoke-ADCGetScpolicy](configuration/sc/scpolicy/f7e7ee5b-c9ef-475c-b32c-d2461fa637a4)
 Configuration for SureConnect policy resource.
 
-### [Invoke-ADCAddScpolicy](sc/scpolicy/58d4d6f7-85d7-4c6a-8dad-3674d3f546fc)
+### [Invoke-ADCUpdateScpolicy](configuration/sc/scpolicy/d6f0afa6-0ba1-4753-ab1f-fd395c030773)
 Configuration for SureConnect policy resource.
 
-### [Invoke-ADCDeleteScpolicy](sc/scpolicy/a952dd1d-c269-4d64-98f9-8c35280a1156)
+### [Invoke-ADCAddScpolicy](configuration/sc/scpolicy/6642776a-0ec8-46fd-91ed-9fe0a6318aab)
 Configuration for SureConnect policy resource.
 
-### [Invoke-ADCUpdateScpolicy](sc/scpolicy/e74c5c7f-bf7f-4456-8692-42380ad09fbe)
+### [Invoke-ADCDeleteScpolicy](configuration/sc/scpolicy/8bc68b5c-3f9f-4e0c-9d66-70d8bc494a35)
 Configuration for SureConnect policy resource.
 
 

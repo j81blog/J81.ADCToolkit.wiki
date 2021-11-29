@@ -2,70 +2,67 @@
 ## Description
 Front end optimization configuration. The system's feature to optimize Web content for performance.
 
-### [Invoke-ADCGetFeoStats](front-end-optimization/feo/72e25d39-e6c6-4e34-8ec8-407e12a86ea1)
-Statistics for feo.
-
-### [Invoke-ADCGetFeoaction](front-end-optimization/feoaction/1081ac31-a6b7-4d6b-82ab-2f6b87d9900c)
+### [Invoke-ADCDeleteFeoaction](configuration/front-end-optimization/feoaction/fed94cac-5aa9-4378-8af0-21ef12c4b460)
 Configuration for Front end optimization action resource.
 
-### [Invoke-ADCAddFeoaction](front-end-optimization/feoaction/4ec7dade-d713-43e3-8200-bc1b32991429)
+### [Invoke-ADCGetFeoaction](configuration/front-end-optimization/feoaction/7d4b51a8-d142-4a03-b93b-6296e2eb3a97)
 Configuration for Front end optimization action resource.
 
-### [Invoke-ADCDeleteFeoaction](front-end-optimization/feoaction/787f8ff6-2060-4c86-8350-846d3765ac6d)
+### [Invoke-ADCUnsetFeoaction](configuration/front-end-optimization/feoaction/ba829c25-7627-4d05-ba7e-17100cdda16e)
 Configuration for Front end optimization action resource.
 
-### [Invoke-ADCUpdateFeoaction](front-end-optimization/feoaction/8b984552-725c-4ae8-8d84-fd0548f96d62)
+### [Invoke-ADCAddFeoaction](configuration/front-end-optimization/feoaction/7e041fb1-c7e0-4168-b87d-f27a802c1afb)
 Configuration for Front end optimization action resource.
 
-### [Invoke-ADCUnsetFeoaction](front-end-optimization/feoaction/cf84c609-24a5-4a4c-a015-7d71f9bbc09d)
+### [Invoke-ADCUpdateFeoaction](configuration/front-end-optimization/feoaction/4046a7df-66bc-411f-8b2a-d5833c5bfbc7)
 Configuration for Front end optimization action resource.
 
-### [Invoke-ADCGetFeoglobalbinding](front-end-optimization/feoglobal_binding/28185eb6-c824-4abe-aa30-04dcf8d65df8)
+### [Invoke-ADCGetFeoglobalbinding](configuration/front-end-optimization/feoglobal_binding/2e006cf6-d84d-4dcc-ac31-d3e919ed7d4c)
 Binding object which returns the resources bound to feoglobal.
 
-### [Invoke-ADCDeleteFeoglobalfeopolicybinding](front-end-optimization/feoglobal_feopolicy_binding/763bce6b-83ee-47bf-bbbd-08b14e60dd66)
+### [Invoke-ADCGetFeoglobalfeopolicybinding](configuration/front-end-optimization/feoglobal_feopolicy_binding/29ca3f31-6c41-4889-9b10-716981e7a1cb)
 Binding object showing the feopolicy that can be bound to feoglobal.
 
-### [Invoke-ADCGetFeoglobalfeopolicybinding](front-end-optimization/feoglobal_feopolicy_binding/267d5272-6464-44c8-b06d-d186b8d8e6bf)
+### [Invoke-ADCDeleteFeoglobalfeopolicybinding](configuration/front-end-optimization/feoglobal_feopolicy_binding/818d6653-bbbe-4b0e-87f5-860b34d9c350)
 Binding object showing the feopolicy that can be bound to feoglobal.
 
-### [Invoke-ADCAddFeoglobalfeopolicybinding](front-end-optimization/feoglobal_feopolicy_binding/032c7e37-a17a-4187-b710-e46f3e75b25e)
+### [Invoke-ADCAddFeoglobalfeopolicybinding](configuration/front-end-optimization/feoglobal_feopolicy_binding/7f4629cc-14c2-42d4-8af3-f606af4df767)
 Binding object showing the feopolicy that can be bound to feoglobal.
 
-### [Invoke-ADCUnsetFeoparameter](front-end-optimization/feoparameter/320c837e-bcd7-468a-b582-e8d37c11452a)
+### [Invoke-ADCGetFeoparameter](configuration/front-end-optimization/feoparameter/6bcf6958-28f3-4436-88df-57f7c6b4ca53)
 Configuration for FEO parameter resource.
 
-### [Invoke-ADCGetFeoparameter](front-end-optimization/feoparameter/2a7e20f4-4e33-444f-ab80-e321b73f364e)
+### [Invoke-ADCUnsetFeoparameter](configuration/front-end-optimization/feoparameter/39d898b2-ff1b-43a8-afa2-0552b63af9b3)
 Configuration for FEO parameter resource.
 
-### [Invoke-ADCUpdateFeoparameter](front-end-optimization/feoparameter/270271ad-bc1c-452e-a9a3-8a23f79c512f)
+### [Invoke-ADCUpdateFeoparameter](configuration/front-end-optimization/feoparameter/81449a10-3476-4890-b9bc-67f318299e37)
 Configuration for FEO parameter resource.
 
-### [Invoke-ADCGetFeopolicy](front-end-optimization/feopolicy/85ea72f2-845e-435e-a58f-29e520dd2f42)
+### [Invoke-ADCUnsetFeopolicy](configuration/front-end-optimization/feopolicy/59a3caf9-8633-42f1-9932-4d303b21ce20)
 Configuration for Front end optimization policy resource.
 
-### [Invoke-ADCAddFeopolicy](front-end-optimization/feopolicy/f9abbbdc-3d01-4e39-a644-4e456bd26b41)
+### [Invoke-ADCGetFeopolicy](configuration/front-end-optimization/feopolicy/f51fb2c5-c710-4c39-889f-297886515935)
 Configuration for Front end optimization policy resource.
 
-### [Invoke-ADCUnsetFeopolicy](front-end-optimization/feopolicy/e1c2ece3-9f1b-4768-8417-8fb808e6744b)
+### [Invoke-ADCUpdateFeopolicy](configuration/front-end-optimization/feopolicy/15c80e6a-526d-4d18-a31b-96256a349c20)
 Configuration for Front end optimization policy resource.
 
-### [Invoke-ADCDeleteFeopolicy](front-end-optimization/feopolicy/601864da-0c11-4de8-96ac-841677b7dcfa)
+### [Invoke-ADCAddFeopolicy](configuration/front-end-optimization/feopolicy/afaaca31-25f4-4ad6-9176-4f8fcbad5961)
 Configuration for Front end optimization policy resource.
 
-### [Invoke-ADCUpdateFeopolicy](front-end-optimization/feopolicy/476fbde5-bdb0-42cc-8ec2-1366410ff457)
+### [Invoke-ADCDeleteFeopolicy](configuration/front-end-optimization/feopolicy/639c4a22-b8a9-425f-9aa4-eaab64f3e77d)
 Configuration for Front end optimization policy resource.
 
-### [Invoke-ADCGetFeopolicybinding](front-end-optimization/feopolicy_binding/a6c6b867-f06c-465f-bc5a-2fcc99f4a63f)
+### [Invoke-ADCGetFeopolicybinding](configuration/front-end-optimization/feopolicy_binding/e1f64516-531b-4ce1-9f0f-7b9279c50111)
 Binding object which returns the resources bound to feopolicy.
 
-### [Invoke-ADCGetFeopolicycsvserverbinding](front-end-optimization/feopolicy_csvserver_binding/a2d03a11-2ee7-4848-90d8-241766d3758d)
+### [Invoke-ADCGetFeopolicycsvserverbinding](configuration/front-end-optimization/feopolicy_csvserver_binding/8f6981f4-3654-4b32-8b02-f93fc07015d6)
 Binding object showing the csvserver that can be bound to feopolicy.
 
-### [Invoke-ADCGetFeopolicyfeoglobalbinding](front-end-optimization/feopolicy_feoglobal_binding/e52c3595-1ff6-48ff-9793-88baae3244ed)
+### [Invoke-ADCGetFeopolicyfeoglobalbinding](configuration/front-end-optimization/feopolicy_feoglobal_binding/29ec43af-d041-417a-b20e-fe0fa2869a78)
 Binding object showing the feoglobal that can be bound to feopolicy.
 
-### [Invoke-ADCGetFeopolicylbvserverbinding](front-end-optimization/feopolicy_lbvserver_binding/ee677e05-116c-439c-9d5c-d8ddd9521d3c)
+### [Invoke-ADCGetFeopolicylbvserverbinding](configuration/front-end-optimization/feopolicy_lbvserver_binding/d3fa4920-2e9c-483b-a93b-c9e7e2616dc4)
 Binding object showing the lbvserver that can be bound to feopolicy.
 
 

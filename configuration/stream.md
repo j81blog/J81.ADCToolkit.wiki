@@ -2,43 +2,40 @@
 ## Description
 Stream configuration.
 
-### [Invoke-ADCDeleteStreamidentifier](stream/streamidentifier/ba9670cc-05c0-401d-8c1a-a951a0079e46)
+### [Invoke-ADCDeleteStreamidentifier](configuration/stream/streamidentifier/a5a00628-74dd-417c-88da-a1de5c60d7bb)
 Configuration for identifier resource.
 
-### [Invoke-ADCGetStreamidentifier](stream/streamidentifier/3d4e4976-8ef8-4568-aa4e-2f9050030f1d)
+### [Invoke-ADCGetStreamidentifier](configuration/stream/streamidentifier/84c4495c-9eb7-49b8-a419-6d0d5d1bdfc5)
 Configuration for identifier resource.
 
-### [Invoke-ADCGetStreamidentifierStats](stream/streamidentifier/4bd3a279-aead-4873-a197-8b4a0f09d2c7)
-Statistics for identifier resource.
-
-### [Invoke-ADCAddStreamidentifier](stream/streamidentifier/e0d7dec5-fb35-473b-8da3-97a14bbacccd)
+### [Invoke-ADCUnsetStreamidentifier](configuration/stream/streamidentifier/a1f279c9-8cc7-4bca-98f2-06e2fd1e7a38)
 Configuration for identifier resource.
 
-### [Invoke-ADCUpdateStreamidentifier](stream/streamidentifier/e959e4d8-78d2-486f-b659-0bce934a3cfb)
+### [Invoke-ADCAddStreamidentifier](configuration/stream/streamidentifier/54a9e500-13b3-43c0-9c18-68c56c93d6f2)
 Configuration for identifier resource.
 
-### [Invoke-ADCUnsetStreamidentifier](stream/streamidentifier/598b4bdc-457b-45b6-a148-e9b74ba0b23c)
+### [Invoke-ADCUpdateStreamidentifier](configuration/stream/streamidentifier/9aebc583-e7ac-45c5-a4ee-9afef1b2daed)
 Configuration for identifier resource.
 
-### [Invoke-ADCGetStreamidentifierbinding](stream/streamidentifier_binding/1eabd4e6-03c3-43c0-8dd2-5a3589b23faa)
+### [Invoke-ADCGetStreamidentifierbinding](configuration/stream/streamidentifier_binding/c89d8ed7-69d3-48d3-b953-e829de2b2ec6)
 Binding object which returns the resources bound to streamidentifier.
 
-### [Invoke-ADCGetStreamidentifierstreamsessionbinding](stream/streamidentifier_streamsession_binding/c8d41911-50b2-40a8-bbf2-b1526e223281)
+### [Invoke-ADCGetStreamidentifierstreamsessionbinding](configuration/stream/streamidentifier_streamsession_binding/cc8562a9-fd4e-4def-9741-82ff82b7e34f)
 Binding object showing the streamsession that can be bound to streamidentifier.
 
-### [Invoke-ADCGetStreamselector](stream/streamselector/edbd58b6-19d5-42be-87c6-09e145a74727)
+### [Invoke-ADCDeleteStreamselector](configuration/stream/streamselector/0bed19ce-561f-4c89-9b9b-8bb66b4a5b30)
 Configuration for selector resource.
 
-### [Invoke-ADCAddStreamselector](stream/streamselector/44dbd380-2541-4abf-8b35-30c5c60750a4)
+### [Invoke-ADCGetStreamselector](configuration/stream/streamselector/440328e6-d560-474c-baaa-828a0d0b8a1e)
 Configuration for selector resource.
 
-### [Invoke-ADCUpdateStreamselector](stream/streamselector/66710ba0-7007-4132-874f-ee4d3af5369f)
+### [Invoke-ADCAddStreamselector](configuration/stream/streamselector/54075bb8-801a-4f9a-916c-88defb365b1e)
 Configuration for selector resource.
 
-### [Invoke-ADCDeleteStreamselector](stream/streamselector/db7aaa3e-782c-40da-81a7-825ba27ec1b3)
+### [Invoke-ADCUpdateStreamselector](configuration/stream/streamselector/8b6b62cf-35dd-4757-9750-a38aeca8f092)
 Configuration for selector resource.
 
-### [Invoke-ADCClearStreamsession](stream/streamsession/14581d0e-9fbe-4a6b-bbd5-750762adb93d)
+### [Invoke-ADCClearStreamsession](configuration/stream/streamsession/844da0e3-fcfa-4060-8848-07940bc46018)
 Configuration for active connection resource.
 
 

@@ -2,25 +2,25 @@
 ## Description
 All the commands associated with SMPP.
 
-### [Invoke-ADCGetSmppparam](smpp/smppparam/a9f9e0bf-7b6c-4142-9e1d-1d839a733667)
+### [Invoke-ADCGetSmppparam](configuration/smpp/smppparam/d6d96e76-c7b3-471d-bd89-482bcab02984)
 Configuration for SMPP configuration parameters resource.
 
-### [Invoke-ADCUnsetSmppparam](smpp/smppparam/8f030267-d4e7-4840-ab7a-31481f0cdb84)
+### [Invoke-ADCUnsetSmppparam](configuration/smpp/smppparam/3cdc7b68-57fa-4bc6-af63-4357a6686202)
 Configuration for SMPP configuration parameters resource.
 
-### [Invoke-ADCUpdateSmppparam](smpp/smppparam/22d0e72e-6a74-4324-8819-354fc12f73c2)
+### [Invoke-ADCUpdateSmppparam](configuration/smpp/smppparam/9097c984-6b36-4eff-bbd2-cf3e9fde72d6)
 Configuration for SMPP configuration parameters resource.
 
-### [Invoke-ADCUpdateSmppuser](smpp/smppuser/db3f451f-08ea-4722-b59f-16ae0db8d980)
+### [Invoke-ADCUpdateSmppuser](configuration/smpp/smppuser/2e924dea-c4ba-4f99-935c-b7d58c6ce605)
 Configuration for SMPP user resource.
 
-### [Invoke-ADCGetSmppuser](smpp/smppuser/4093bb03-ca58-45ea-9dd1-4731588bf3a4)
+### [Invoke-ADCGetSmppuser](configuration/smpp/smppuser/5ce65ff7-4cc5-41c2-b757-06da47af6d7b)
 Configuration for SMPP user resource.
 
-### [Invoke-ADCAddSmppuser](smpp/smppuser/5e800dd7-b984-40e4-b6bf-69170100c207)
+### [Invoke-ADCAddSmppuser](configuration/smpp/smppuser/deaa0ca4-708a-473d-8c9c-39d1411127e1)
 Configuration for SMPP user resource.
 
-### [Invoke-ADCDeleteSmppuser](smpp/smppuser/bfd39f68-13fc-4367-8c1b-d900b45f1d25)
+### [Invoke-ADCDeleteSmppuser](configuration/smpp/smppuser/d96848a8-1513-427b-ba42-98daeef1f7b3)
 Configuration for SMPP user resource.
 
 

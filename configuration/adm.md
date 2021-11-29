@@ -2,13 +2,13 @@
 ## Description
 ADM related configuration.
 
-### [Invoke-ADCGetAdmparameter](adm/admparameter/58242e3e-3bbf-43fe-aeb0-95bdd7b18691)
+### [Invoke-ADCGetAdmparameter](configuration/adm/admparameter/608e5a2c-2a6c-48fb-ac64-9c58eb07e972)
 Configuration for ADM parameter resource.
 
-### [Invoke-ADCUnsetAdmparameter](adm/admparameter/d2c58f74-63c1-41ad-911a-2feee9ee7f09)
+### [Invoke-ADCUnsetAdmparameter](configuration/adm/admparameter/355706f1-9ff6-4f92-ab7d-5ad72a49de28)
 Configuration for ADM parameter resource.
 
-### [Invoke-ADCUpdateAdmparameter](adm/admparameter/ac4e947a-e846-4f8c-ad8f-21d4d3ec5b19)
+### [Invoke-ADCUpdateAdmparameter](configuration/adm/admparameter/41e5c12e-0a2b-48af-a509-0779e9b9978c)
 Configuration for ADM parameter resource.
 
 

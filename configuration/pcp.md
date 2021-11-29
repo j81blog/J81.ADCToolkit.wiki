@@ -2,40 +2,37 @@
 ## Description
 Port Control Protocol Configuration.
 
-### [Invoke-ADCGetPcpmap](pcp/pcpmap/68b22875-ace1-43b3-a4d5-99cb065a07ea)
+### [Invoke-ADCGetPcpmap](configuration/pcp/pcpmap/4d0e7230-049b-436d-a01b-3501746881a4)
 Configuration for server resource.
 
-### [Invoke-ADCUnsetPcpprofile](pcp/pcpprofile/1cf87ada-7939-4690-9ff6-2928719395a6)
+### [Invoke-ADCUnsetPcpprofile](configuration/pcp/pcpprofile/270c2d59-8ee6-4c75-99c9-fb5dd00d8801)
 Configuration for PCP Profile resource.
 
-### [Invoke-ADCGetPcpprofile](pcp/pcpprofile/ee10a6bd-bcbc-469e-b01b-96de0ecc1907)
+### [Invoke-ADCGetPcpprofile](configuration/pcp/pcpprofile/097de459-a7df-4865-a2d7-9f0b7afc39ab)
 Configuration for PCP Profile resource.
 
-### [Invoke-ADCUpdatePcpprofile](pcp/pcpprofile/d28cf47f-3dab-47a7-86d2-22734c2b6655)
+### [Invoke-ADCUpdatePcpprofile](configuration/pcp/pcpprofile/a4dc68eb-5973-4667-bfe6-43a840a4e009)
 Configuration for PCP Profile resource.
 
-### [Invoke-ADCAddPcpprofile](pcp/pcpprofile/f3c191bd-0928-4de9-bcb8-a0da622b4534)
+### [Invoke-ADCAddPcpprofile](configuration/pcp/pcpprofile/e9da1d4b-4c89-44ab-a323-1acbb2de52e8)
 Configuration for PCP Profile resource.
 
-### [Invoke-ADCDeletePcpprofile](pcp/pcpprofile/539cfe68-b113-455c-9dea-6beb5085149c)
+### [Invoke-ADCDeletePcpprofile](configuration/pcp/pcpprofile/93d5dcd0-5749-442b-ad05-a9098184b087)
 Configuration for PCP Profile resource.
 
-### [Invoke-ADCUnsetPcpserver](pcp/pcpserver/f9966923-0ac5-4b88-b27c-4fc1ce1db8db)
+### [Invoke-ADCUnsetPcpserver](configuration/pcp/pcpserver/30b6ab48-5c8a-4b22-a00b-7a438cec8526)
 Configuration for server resource.
 
-### [Invoke-ADCGetPcpserver](pcp/pcpserver/48ceaa10-eb4b-4247-8755-64ec494f0fe5)
+### [Invoke-ADCGetPcpserver](configuration/pcp/pcpserver/8fd43ae4-6e68-4a4a-ac86-c4471908e51a)
 Configuration for server resource.
 
-### [Invoke-ADCGetPcpserverStats](pcp/pcpserver/fd4435c0-4618-49bf-9687-71db53a5648c)
-Statistics for server resource.
-
-### [Invoke-ADCAddPcpserver](pcp/pcpserver/59ea9393-3618-4f7d-8018-a07caac2f3ef)
+### [Invoke-ADCUpdatePcpserver](configuration/pcp/pcpserver/f226910f-6c30-4e4e-8869-30b3ce4b3f29)
 Configuration for server resource.
 
-### [Invoke-ADCDeletePcpserver](pcp/pcpserver/544362f6-60db-40e1-bcdc-db87ff24ac8b)
+### [Invoke-ADCAddPcpserver](configuration/pcp/pcpserver/33774144-9129-4585-8a0c-c8d247591287)
 Configuration for server resource.
 
-### [Invoke-ADCUpdatePcpserver](pcp/pcpserver/825215b1-5377-453b-bc39-18c5d8784cc8)
+### [Invoke-ADCDeletePcpserver](configuration/pcp/pcpserver/4ac64cc8-d496-40d6-a832-83e0d3a62210)
 Configuration for server resource.
 
 

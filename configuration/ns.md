@@ -2,862 +2,829 @@
 ## Description
 System/Global level configuration.
 
-### [Invoke-ADCGetNsStats](ns/ns/db8510dd-af33-43f0-8772-bc036473a166)
-Statistics for ns.
-
-### [Invoke-ADCGetNsacl](ns/nsacl/87e1d06c-df57-480e-aa5c-dbb15e30ffda)
+### [Invoke-ADCDisableNsacl](configuration/ns/nsacl/4a85d76a-6678-42e8-a32c-8d1089b3acaa)
 Configuration for ACL entry resource.
 
-### [Invoke-ADCRenameNsacl](ns/nsacl/58e0dd65-96f2-4435-bd84-b6cc5b55ff54)
+### [Invoke-ADCEnableNsacl](configuration/ns/nsacl/db189cd3-f7f4-4c01-a539-7b982aaac8d6)
 Configuration for ACL entry resource.
 
-### [Invoke-ADCGetNsaclStats](ns/nsacl/7e75bfaf-ea75-4715-88ea-e42d3e125713)
-Statistics for ACL entry resource.
-
-### [Invoke-ADCAddNsacl](ns/nsacl/52164696-e183-47f7-ac97-9314f1e72fae)
+### [Invoke-ADCGetNsacl](configuration/ns/nsacl/79566c02-4458-4bcf-856b-9cf7b6f935ba)
 Configuration for ACL entry resource.
 
-### [Invoke-ADCDisableNsacl](ns/nsacl/b8b0a0e0-9420-4323-a420-ccf2136c02d6)
+### [Invoke-ADCRenameNsacl](configuration/ns/nsacl/c0843bed-ad14-4b76-93bf-e9b35f21f509)
 Configuration for ACL entry resource.
 
-### [Invoke-ADCUpdateNsacl](ns/nsacl/adafeb64-c81b-4427-8e52-e838b42cb657)
+### [Invoke-ADCDeleteNsacl](configuration/ns/nsacl/5628db18-dc17-4596-a37b-8ec8ed7de5a8)
 Configuration for ACL entry resource.
 
-### [Invoke-ADCDeleteNsacl](ns/nsacl/7278e07e-7fad-4bd8-bb73-267564e38c61)
+### [Invoke-ADCAddNsacl](configuration/ns/nsacl/8a7014ab-4468-4391-983c-e07d9b49e8fe)
 Configuration for ACL entry resource.
 
-### [Invoke-ADCUnsetNsacl](ns/nsacl/744eb1d9-ada0-485e-92eb-40cffafde36a)
+### [Invoke-ADCUnsetNsacl](configuration/ns/nsacl/40054cf1-64ac-4bfa-b398-d6f3798beffe)
 Configuration for ACL entry resource.
 
-### [Invoke-ADCEnableNsacl](ns/nsacl/57dab587-1f27-4ffb-b26a-dc3199e45b99)
+### [Invoke-ADCUpdateNsacl](configuration/ns/nsacl/8bc72856-3e84-4e70-806f-40c2e1ad607c)
 Configuration for ACL entry resource.
 
-### [Invoke-ADCGetNsacl6](ns/nsacl6/778a2901-d2d1-4e78-a4a8-e9707a06e1bb)
+### [Invoke-ADCDisableNsacl6](configuration/ns/nsacl6/9c833122-4484-4fab-a603-0236525c9553)
 Configuration for ACL6 entry resource.
 
-### [Invoke-ADCRenameNsacl6](ns/nsacl6/8b372590-adf5-46d1-860b-36bebc2539a1)
+### [Invoke-ADCEnableNsacl6](configuration/ns/nsacl6/3bfd8adf-5bea-4292-a05e-64886bebe21a)
 Configuration for ACL6 entry resource.
 
-### [Invoke-ADCGetNsacl6Stats](ns/nsacl6/345cf890-1bb2-43e9-a39b-bc10613fdc83)
-Statistics for ACL6 entry resource.
-
-### [Invoke-ADCAddNsacl6](ns/nsacl6/ac7121ab-77ac-4c39-a346-2a8661d7cd43)
+### [Invoke-ADCGetNsacl6](configuration/ns/nsacl6/c0dbc5e5-fe67-4ebd-869e-f81e31b801d9)
 Configuration for ACL6 entry resource.
 
-### [Invoke-ADCUpdateNsacl6](ns/nsacl6/5ceb35e6-be8c-4472-a622-55f3f343656a)
+### [Invoke-ADCRenameNsacl6](configuration/ns/nsacl6/87c7dc37-a9e6-4f34-a731-2de03f48f55f)
 Configuration for ACL6 entry resource.
 
-### [Invoke-ADCUnsetNsacl6](ns/nsacl6/b94dc1a7-6efd-4f65-b994-ffdbc18b0192)
+### [Invoke-ADCDeleteNsacl6](configuration/ns/nsacl6/a3508b4d-8c6a-45c0-9194-547ff75e45ba)
 Configuration for ACL6 entry resource.
 
-### [Invoke-ADCDeleteNsacl6](ns/nsacl6/4fd75b2b-2f3c-439b-b4f8-a78af14bedf5)
+### [Invoke-ADCAddNsacl6](configuration/ns/nsacl6/c02388c2-bbcf-4d9e-afd5-b0a90530f930)
 Configuration for ACL6 entry resource.
 
-### [Invoke-ADCEnableNsacl6](ns/nsacl6/8d7401cf-202b-4e1c-8e83-b04b379d3f2e)
+### [Invoke-ADCUnsetNsacl6](configuration/ns/nsacl6/b42d2c0a-bf85-4f3f-ae97-b35ff9fd266e)
 Configuration for ACL6 entry resource.
 
-### [Invoke-ADCDisableNsacl6](ns/nsacl6/62a75b83-1542-4703-8cf9-188415256e06)
+### [Invoke-ADCUpdateNsacl6](configuration/ns/nsacl6/d8c3bcde-6fa6-4252-8ab9-0d810ed27011)
 Configuration for ACL6 entry resource.
 
-### [Invoke-ADCClearNsacls](ns/nsacls/9eab3302-338a-4308-abc8-0ee5b4f99cba)
+### [Invoke-ADCApplyNsacls](configuration/ns/nsacls/0d7a0398-73af-48fd-87b4-3091742e3c49)
 Configuration for ACL entry resource.
 
-### [Invoke-ADCRenumberNsacls](ns/nsacls/0931ad14-eb15-4253-9539-89078e633599)
+### [Invoke-ADCClearNsacls](configuration/ns/nsacls/c91d3ba4-fc7c-4d0e-b2ae-94869720ec4a)
 Configuration for ACL entry resource.
 
-### [Invoke-ADCApplyNsacls](ns/nsacls/3797ab38-26e3-4ac1-9df7-c873ee04a44a)
+### [Invoke-ADCRenumberNsacls](configuration/ns/nsacls/af0b8f14-2114-4d88-81d5-2632608390ea)
 Configuration for ACL entry resource.
 
-### [Invoke-ADCApplyNsacls6](ns/nsacls6/ab2f2ce5-e750-411e-aaff-e180ac15b6e5)
+### [Invoke-ADCRenumberNsacls6](configuration/ns/nsacls6/6e3cd236-ef61-41ae-8ee6-881df1a42088)
 Configuration for ACL6 entry resource.
 
-### [Invoke-ADCClearNsacls6](ns/nsacls6/0525a491-7265-4880-a027-b33d0029f11c)
+### [Invoke-ADCApplyNsacls6](configuration/ns/nsacls6/dea63dc7-d250-42ec-bae2-5d7cb332a701)
 Configuration for ACL6 entry resource.
 
-### [Invoke-ADCRenumberNsacls6](ns/nsacls6/b767ae65-b80b-40a3-aaa7-4a0fa1891ee7)
+### [Invoke-ADCClearNsacls6](configuration/ns/nsacls6/7c5908e3-442d-43b4-aa4a-b829e8dd89ac)
 Configuration for ACL6 entry resource.
 
-### [Invoke-ADCAddNsappflowcollector](ns/nsappflowcollector/fb154217-c6da-476b-a1e0-25a3fa9a3e32)
+### [Invoke-ADCGetNsappflowcollector](configuration/ns/nsappflowcollector/bf06269c-72e9-4e47-9bd6-4bd23ab529c9)
 Configuration for appflowCollector resource.
 
-### [Invoke-ADCGetNsappflowcollector](ns/nsappflowcollector/ba01da20-6d99-4fd9-ac1b-7742e7047022)
+### [Invoke-ADCDeleteNsappflowcollector](configuration/ns/nsappflowcollector/cf6bac92-c43b-4f7b-ad36-10228a19b692)
 Configuration for appflowCollector resource.
 
-### [Invoke-ADCDeleteNsappflowcollector](ns/nsappflowcollector/b309ad24-64dc-4357-a2e7-702336bddbe1)
+### [Invoke-ADCAddNsappflowcollector](configuration/ns/nsappflowcollector/90e85ebf-d1c9-4a9d-8e71-191ed26808bb)
 Configuration for appflowCollector resource.
 
-### [Invoke-ADCUpdateNsappflowparam](ns/nsappflowparam/72c4405f-4291-4976-9587-8fe37f48c3ce)
+### [Invoke-ADCGetNsappflowparam](configuration/ns/nsappflowparam/e77253f6-d647-4cc7-8db6-5b14b2269df3)
 Configuration for appflowParam resource.
 
-### [Invoke-ADCGetNsappflowparam](ns/nsappflowparam/191414b4-f54d-4049-95ad-d929dda4aef0)
+### [Invoke-ADCUnsetNsappflowparam](configuration/ns/nsappflowparam/c014bf2a-d635-4d72-a0ef-447c4a5ca12e)
 Configuration for appflowParam resource.
 
-### [Invoke-ADCUnsetNsappflowparam](ns/nsappflowparam/4b1b97ac-6a43-430a-b9be-282dd0bda9b8)
+### [Invoke-ADCUpdateNsappflowparam](configuration/ns/nsappflowparam/5474915c-b928-4d33-898b-7348f641690e)
 Configuration for appflowParam resource.
 
-### [Invoke-ADCChangeNsaptlicense](ns/nsaptlicense/bc7310fc-e222-43c8-82be-31eebc35766f)
+### [Invoke-ADCGetNsaptlicense](configuration/ns/nsaptlicense/f0e310fe-d7d9-485b-9259-92ae8203c5ae)
 Configuration for aptlicense resource.
 
-### [Invoke-ADCGetNsaptlicense](ns/nsaptlicense/66832d26-d105-4d24-b444-922ad68c8e80)
+### [Invoke-ADCChangeNsaptlicense](configuration/ns/nsaptlicense/5c771176-79bf-4a90-9ec7-8f2c62601886)
 Configuration for aptlicense resource.
 
-### [Invoke-ADCGetNsassignment](ns/nsassignment/c5906505-ac4f-49e0-b41e-20e69b6627ed)
+### [Invoke-ADCDeleteNsassignment](configuration/ns/nsassignment/91eb1016-4be0-4f3f-bbde-539c336787fd)
 Configuration for assignment resource.
 
-### [Invoke-ADCAddNsassignment](ns/nsassignment/475fbbbf-5672-40eb-a39a-c45f26341d13)
+### [Invoke-ADCRenameNsassignment](configuration/ns/nsassignment/a7c5f9a7-3cb5-49a6-93f8-b9650d5ea614)
 Configuration for assignment resource.
 
-### [Invoke-ADCUpdateNsassignment](ns/nsassignment/9442fc30-5fa7-4d53-a926-3543ade56b59)
+### [Invoke-ADCGetNsassignment](configuration/ns/nsassignment/0a51d030-4a9c-4b91-b483-4b66c63d5a8c)
 Configuration for assignment resource.
 
-### [Invoke-ADCUnsetNsassignment](ns/nsassignment/f568b8be-f455-4fb5-bd0a-2322b49edbe7)
+### [Invoke-ADCAddNsassignment](configuration/ns/nsassignment/4e9ca328-c9b1-48c3-8e80-43a61da28263)
 Configuration for assignment resource.
 
-### [Invoke-ADCRenameNsassignment](ns/nsassignment/ed792b9e-02d6-463d-a342-5cbb5112ce7b)
+### [Invoke-ADCUpdateNsassignment](configuration/ns/nsassignment/c781ec35-0a13-481e-9f44-743e6a3a4fe4)
 Configuration for assignment resource.
 
-### [Invoke-ADCDeleteNsassignment](ns/nsassignment/882b26df-2711-40f3-a2a0-41ac191ae8bf)
+### [Invoke-ADCUnsetNsassignment](configuration/ns/nsassignment/9c5f1a2a-15db-4bba-8e4e-588e7d1bebce)
 Configuration for assignment resource.
 
-### [Invoke-ADCUnsetNscapacity](ns/nscapacity/3e3d7261-db6a-4ad0-91a9-619288ac56f3)
+### [Invoke-ADCGetNscapacity](configuration/ns/nscapacity/b0235b69-3172-4e60-84dd-efdf40b4fff3)
 Configuration for capacity resource.
 
-### [Invoke-ADCGetNscapacity](ns/nscapacity/5ee3b70b-9c1d-4a44-a31d-4e65e75b4bc4)
+### [Invoke-ADCUnsetNscapacity](configuration/ns/nscapacity/0e7bd2ec-fb07-4a14-b5a1-abfdc3f8466d)
 Configuration for capacity resource.
 
-### [Invoke-ADCUpdateNscapacity](ns/nscapacity/f49f5af4-07ad-43fe-ac7f-98bdd017222a)
+### [Invoke-ADCUpdateNscapacity](configuration/ns/nscapacity/d5986989-34b7-4b07-952c-caa01f72528e)
 Configuration for capacity resource.
 
-### [Invoke-ADCAddNscentralmanagementserver](ns/nscentralmanagementserver/63e7de5b-c151-4f30-891a-4423a272109f)
+### [Invoke-ADCGetNscentralmanagementserver](configuration/ns/nscentralmanagementserver/893444d6-eac1-46c8-aa7a-142b37786c95)
 Configuration for centralmanagementserver resource.
 
-### [Invoke-ADCGetNscentralmanagementserver](ns/nscentralmanagementserver/4aca3c58-a4f1-4f49-ad21-e33dd34b1d1c)
+### [Invoke-ADCDeleteNscentralmanagementserver](configuration/ns/nscentralmanagementserver/b1a1569e-364d-4f0d-95a7-04c8b2befe63)
 Configuration for centralmanagementserver resource.
 
-### [Invoke-ADCDeleteNscentralmanagementserver](ns/nscentralmanagementserver/f77104e7-ffdb-4c34-a72d-7e678fb50a43)
+### [Invoke-ADCAddNscentralmanagementserver](configuration/ns/nscentralmanagementserver/6ea006f3-72fc-4c3f-b61a-e5c4e0ea4626)
 Configuration for centralmanagementserver resource.
 
-### [Invoke-ADCUpdateNsconfig](ns/nsconfig/d49c197b-850c-47ba-8c58-8752bc8bcbb4)
+### [Invoke-ADCSaveNsconfig](configuration/ns/nsconfig/9f51cf5b-cde4-4ece-8ba6-ebc1b0dfb7f9)
 Configuration for system config resource.
 
-### [Invoke-ADCClearNsconfig](ns/nsconfig/937fa36a-c022-42aa-8f0f-c1f5417f57f6)
+### [Invoke-ADCDiffNsconfig](configuration/ns/nsconfig/1c7af39a-f7d8-41fb-82af-fa87953635b6)
 Configuration for system config resource.
 
-### [Invoke-ADCGetNsconfig](ns/nsconfig/f5b21554-db2e-4791-94ae-40ec754ddf87)
+### [Invoke-ADCGetNsconfig](configuration/ns/nsconfig/51c748ae-d29c-44cb-bb3a-76f42973d340)
 Configuration for system config resource.
 
-### [Invoke-ADCDiffNsconfig](ns/nsconfig/1676e774-f18c-4a53-a4a6-8fe2f3ff0e98)
+### [Invoke-ADCClearNsconfig](configuration/ns/nsconfig/314fe31d-9316-4ae0-963a-6c2803409220)
 Configuration for system config resource.
 
-### [Invoke-ADCUnsetNsconfig](ns/nsconfig/0784aefb-711f-4e29-a8d2-35cdf40bac9e)
+### [Invoke-ADCUpdateNsconfig](configuration/ns/nsconfig/7301e669-86f3-4cd6-b50f-bc3f58ea2aba)
 Configuration for system config resource.
 
-### [Invoke-ADCSaveNsconfig](ns/nsconfig/686e101f-f5a1-47c1-b334-d19cef82dd1f)
+### [Invoke-ADCUnsetNsconfig](configuration/ns/nsconfig/cd98eb87-2bc8-4251-8ee1-d8100eb95d10)
 Configuration for system config resource.
 
-### [Invoke-ADCGetNsconnectiontable](ns/nsconnectiontable/3581382d-47e3-46ba-91bc-c0081b8947af)
+### [Invoke-ADCGetNsconnectiontable](configuration/ns/nsconnectiontable/ff6f45be-d121-43d8-b366-b52e58fc2aad)
 Configuration for TCP/IP connection table resource.
 
-### [Invoke-ADCGetNsconsoleloginprompt](ns/nsconsoleloginprompt/c2fe2815-dda4-40ba-8223-9c93458ee997)
+### [Invoke-ADCGetNsconsoleloginprompt](configuration/ns/nsconsoleloginprompt/4b05d54b-a6f8-4d19-83db-46454ac22a3a)
 Configuration for console prompt resource.
 
-### [Invoke-ADCUnsetNsconsoleloginprompt](ns/nsconsoleloginprompt/564f4da4-16b1-4041-a70b-cfc2e16ec8c1)
+### [Invoke-ADCUnsetNsconsoleloginprompt](configuration/ns/nsconsoleloginprompt/cb3182fa-6eec-4d5f-a1d0-3847d734f69b)
 Configuration for console prompt resource.
 
-### [Invoke-ADCUpdateNsconsoleloginprompt](ns/nsconsoleloginprompt/9d793234-caff-4dd4-b0f9-4b26c119262b)
+### [Invoke-ADCUpdateNsconsoleloginprompt](configuration/ns/nsconsoleloginprompt/24498459-fe0c-4ff7-8614-8d6e1618e498)
 Configuration for console prompt resource.
 
-### [Invoke-ADCGetNscqaparam](ns/nscqaparam/4f62d963-71f8-4d96-984b-8439cbe53c97)
+### [Invoke-ADCGetNscqaparam](configuration/ns/nscqaparam/d2cd7ac8-7ad2-430f-a50f-12664ff6a52a)
 Configuration for cqaparam resource.
 
-### [Invoke-ADCUpdateNscqaparam](ns/nscqaparam/ede675b7-b983-4b79-a42b-266b5797d605)
+### [Invoke-ADCUnsetNscqaparam](configuration/ns/nscqaparam/d81c8ebd-4419-4fef-931e-66b09bb9da09)
 Configuration for cqaparam resource.
 
-### [Invoke-ADCUnsetNscqaparam](ns/nscqaparam/02c45eb0-028a-4261-8edc-466f479f2f30)
+### [Invoke-ADCUpdateNscqaparam](configuration/ns/nscqaparam/131973ef-bea1-4713-a855-476cb76690eb)
 Configuration for cqaparam resource.
 
-### [Invoke-ADCUnsetNsdhcpparams](ns/nsdhcpparams/7b3fdbef-143c-4f1d-b414-da2e0396aa77)
+### [Invoke-ADCGetNsdhcpparams](configuration/ns/nsdhcpparams/3f87bc28-f363-458e-8423-c7ec3ef30732)
 Configuration for DHCP parameters resource.
 
-### [Invoke-ADCGetNsdhcpparams](ns/nsdhcpparams/ea8526cd-b842-4128-b881-1571155045ae)
+### [Invoke-ADCUnsetNsdhcpparams](configuration/ns/nsdhcpparams/39194c3c-f7db-4949-b357-8c9100a48bce)
 Configuration for DHCP parameters resource.
 
-### [Invoke-ADCUpdateNsdhcpparams](ns/nsdhcpparams/bd2b311f-b328-41fb-837f-7c31ff250a16)
+### [Invoke-ADCUpdateNsdhcpparams](configuration/ns/nsdhcpparams/1cb0da8f-fd17-4103-97b3-84730463aa19)
 Configuration for DHCP parameters resource.
 
-### [Invoke-ADCUpdateNsdiameter](ns/nsdiameter/0270a856-5cbb-4fd6-966a-4eb31b9b1b56)
+### [Invoke-ADCGetNsdiameter](configuration/ns/nsdiameter/4368f190-291c-40ce-96e3-0a63ed8d3ffc)
 Configuration for Diameter Parameters resource.
 
-### [Invoke-ADCGetNsdiameter](ns/nsdiameter/8316e591-3f0a-4f2d-84eb-16652e143baf)
+### [Invoke-ADCUnsetNsdiameter](configuration/ns/nsdiameter/2beb3c18-5541-4848-824d-063991a011ff)
 Configuration for Diameter Parameters resource.
 
-### [Invoke-ADCUnsetNsdiameter](ns/nsdiameter/35fe9d77-2f0d-4ce1-bd55-59a76531097e)
+### [Invoke-ADCUpdateNsdiameter](configuration/ns/nsdiameter/ccda7b8e-99f5-4aeb-806e-c5311e4dff53)
 Configuration for Diameter Parameters resource.
 
-### [Invoke-ADCUpdateNsencryptionkey](ns/nsencryptionkey/2a48d2c5-4885-486f-84df-28226da1ea73)
+### [Invoke-ADCDeleteNsencryptionkey](configuration/ns/nsencryptionkey/4a9d6aa8-85ca-47fa-9d01-aff9a76241cd)
 Configuration for encryption key resource.
 
-### [Invoke-ADCAddNsencryptionkey](ns/nsencryptionkey/57b6c72a-11ed-4379-8c17-fa8785d9b8aa)
+### [Invoke-ADCGetNsencryptionkey](configuration/ns/nsencryptionkey/a4db5af2-1c67-463c-85ac-d2c43cbef774)
 Configuration for encryption key resource.
 
-### [Invoke-ADCUnsetNsencryptionkey](ns/nsencryptionkey/7b4f75d2-809c-4463-b9ea-38ad73e8fd58)
+### [Invoke-ADCUnsetNsencryptionkey](configuration/ns/nsencryptionkey/8363b564-9453-40f9-a042-e9a7e1df163f)
 Configuration for encryption key resource.
 
-### [Invoke-ADCGetNsencryptionkey](ns/nsencryptionkey/7e26b21e-1e46-4b2f-a3bc-d8f09bacb62e)
+### [Invoke-ADCAddNsencryptionkey](configuration/ns/nsencryptionkey/65e4a351-3942-42ea-8393-0f0292ead760)
 Configuration for encryption key resource.
 
-### [Invoke-ADCDeleteNsencryptionkey](ns/nsencryptionkey/2e8341b8-2d83-463c-a79f-d2535cf8d609)
+### [Invoke-ADCUpdateNsencryptionkey](configuration/ns/nsencryptionkey/e00b01b3-c637-4579-b469-4d25593bd7a5)
 Configuration for encryption key resource.
 
-### [Invoke-ADCGetNsencryptionparams](ns/nsencryptionparams/de728568-4e5a-43c3-b62e-5932e011049b)
+### [Invoke-ADCGetNsencryptionparams](configuration/ns/nsencryptionparams/53fc1745-2b85-42c0-b6c1-82f635379e8c)
 Configuration for default encryption parameters resource.
 
-### [Invoke-ADCUpdateNsencryptionparams](ns/nsencryptionparams/bdd7518e-190e-4306-8757-23dfb5809c83)
+### [Invoke-ADCUpdateNsencryptionparams](configuration/ns/nsencryptionparams/46f7109c-92d4-4a0f-bf0e-6b3d06fadd3c)
 Configuration for default encryption parameters resource.
 
-### [Invoke-ADCGetNsevents](ns/nsevents/f44a7a2c-a0d2-473f-86ce-447ce4413c3c)
+### [Invoke-ADCGetNsevents](configuration/ns/nsevents/fd25df2e-73e4-4141-83f4-75b0f929e9be)
 Configuration for events resource.
 
-### [Invoke-ADCUpdateNsextension](ns/nsextension/158063f7-3591-4fa9-bf8f-ecd1038c229e)
+### [Invoke-ADCUpdateNsextension](configuration/ns/nsextension/6a52b54f-d35c-4a3b-a571-c65bca24a2e5)
 Configuration for Extension resource.
 
-### [Invoke-ADCGetNsextension](ns/nsextension/d54f2014-df5e-4672-bd93-0b6b087f0f31)
+### [Invoke-ADCUnsetNsextension](configuration/ns/nsextension/8234d48e-9811-4c95-a6a5-43493b58b291)
 Configuration for Extension resource.
 
-### [Invoke-ADCUnsetNsextension](ns/nsextension/92cd62f0-99c7-4500-9b82-7c2986ece4cc)
+### [Invoke-ADCGetNsextension](configuration/ns/nsextension/e0dd5858-2447-46f0-b51b-34afe14ed540)
 Configuration for Extension resource.
 
-### [Invoke-ADCImportNsextension](ns/nsextension/64a9b63c-6e09-44a0-949e-da87c99e65e5)
+### [Invoke-ADCChangeNsextension](configuration/ns/nsextension/a333a98f-2251-47f3-8d71-1eb11597e321)
 Configuration for Extension resource.
 
-### [Invoke-ADCDeleteNsextension](ns/nsextension/8d2e8029-d8e5-481a-ba1c-ae12b7cf6012)
+### [Invoke-ADCImportNsextension](configuration/ns/nsextension/24332678-e246-4e09-9f05-d048569ab944)
 Configuration for Extension resource.
 
-### [Invoke-ADCChangeNsextension](ns/nsextension/921981ec-b4a6-425e-83e1-45eebe6d5367)
+### [Invoke-ADCDeleteNsextension](configuration/ns/nsextension/475fd5e3-ea20-41e0-a00f-44c2a3478f58)
 Configuration for Extension resource.
 
-### [Invoke-ADCAddNsextension](ns/nsextension/41c2f6fa-ea3e-49c6-831d-3b7ced02f01b)
+### [Invoke-ADCAddNsextension](configuration/ns/nsextension/19e4da04-95c8-4c18-b574-1f2ab42e77d4)
 Configuration for Extension resource.
 
-### [Invoke-ADCGetNsextensionbinding](ns/nsextension_binding/fe84dc93-8d1f-4209-9b90-047b8697f191)
+### [Invoke-ADCGetNsextensionbinding](configuration/ns/nsextension_binding/6f83f510-4eef-4297-9459-d2046856ddb5)
 Binding object which returns the resources bound to nsextension.
 
-### [Invoke-ADCGetNsextensionextensionfunctionbinding](ns/nsextension_extensionfunction_binding/ae562e25-f581-4144-bfda-f032d55e4193)
+### [Invoke-ADCGetNsextensionextensionfunctionbinding](configuration/ns/nsextension_extensionfunction_binding/3784422d-10d3-4fb7-aab0-812021e644d5)
 Binding object showing the extensionfunction that can be bound to nsextension.
 
-### [Invoke-ADCEnableNsfeature](ns/nsfeature/ed196e22-c5e8-44a4-9078-e46630880ef7)
+### [Invoke-ADCGetNsfeature](configuration/ns/nsfeature/a7c55083-3b9c-4b10-836d-5f110a099323)
 Configuration for feature resource.
 
-### [Invoke-ADCDisableNsfeature](ns/nsfeature/df1af4dd-7b75-4984-8623-5b76219c9f53)
+### [Invoke-ADCDisableNsfeature](configuration/ns/nsfeature/c2a3cfec-bb53-4473-a8bf-8e0c5b284314)
 Configuration for feature resource.
 
-### [Invoke-ADCGetNsfeature](ns/nsfeature/a1e49720-1ad7-4705-9d07-714d94734563)
+### [Invoke-ADCEnableNsfeature](configuration/ns/nsfeature/9cdcb63b-37bb-4456-8aa6-f7986fbf9871)
 Configuration for feature resource.
 
-### [Invoke-ADCGetNshardware](ns/nshardware/75bb7767-3959-45e8-b55a-12ff1cac3d6b)
+### [Invoke-ADCGetNshardware](configuration/ns/nshardware/9932fff9-0de5-4e18-a618-0c44802cbb86)
 Configuration for hardware resource.
 
-### [Invoke-ADCAddNshmackey](ns/nshmackey/cdf6eac9-8cd0-4840-9a12-b08d58ca9a24)
+### [Invoke-ADCDeleteNshmackey](configuration/ns/nshmackey/f00c62d5-6f16-43da-bcc2-82ea6527dd06)
 Configuration for HMAC key resource.
 
-### [Invoke-ADCGetNshmackey](ns/nshmackey/6a8ba7f7-a943-41b6-925f-8428ff6bf41e)
+### [Invoke-ADCGetNshmackey](configuration/ns/nshmackey/d4046985-9781-446d-bb64-9d5a58b80d8f)
 Configuration for HMAC key resource.
 
-### [Invoke-ADCUnsetNshmackey](ns/nshmackey/20a0cd9d-8ee4-452e-9557-07df0de8f18f)
+### [Invoke-ADCUnsetNshmackey](configuration/ns/nshmackey/a2a603ee-1fc1-40b5-ba64-6803adb32c08)
 Configuration for HMAC key resource.
 
-### [Invoke-ADCUpdateNshmackey](ns/nshmackey/d4635a87-1bae-467e-a022-fd5e9782a34a)
+### [Invoke-ADCAddNshmackey](configuration/ns/nshmackey/4bd6fc57-a6a4-4c2a-b098-80792a28782b)
 Configuration for HMAC key resource.
 
-### [Invoke-ADCDeleteNshmackey](ns/nshmackey/d88657ed-ed4f-49d6-b487-bd69cc92194a)
+### [Invoke-ADCUpdateNshmackey](configuration/ns/nshmackey/3decc381-972a-4d16-9488-86d4915068e4)
 Configuration for HMAC key resource.
 
-### [Invoke-ADCUpdateNshostname](ns/nshostname/15191267-fd46-4709-aed4-417d8b4f3db6)
+### [Invoke-ADCGetNshostname](configuration/ns/nshostname/e10e790b-1523-447e-8ec1-077b6abf25ac)
 Configuration for host name resource.
 
-### [Invoke-ADCGetNshostname](ns/nshostname/5ade26d0-a56d-47bb-9e75-8a0ed572a4a3)
+### [Invoke-ADCUpdateNshostname](configuration/ns/nshostname/1971ab68-5abe-4690-96ac-aa35ee018d55)
 Configuration for host name resource.
 
-### [Invoke-ADCUpdateNshttpparam](ns/nshttpparam/d88e8c40-b5a5-4aaa-8186-cb290edb1e78)
+### [Invoke-ADCGetNshttpparam](configuration/ns/nshttpparam/b4c8d1d1-506e-4521-888c-54643647603f)
 Configuration for HTTP parameter resource.
 
-### [Invoke-ADCUnsetNshttpparam](ns/nshttpparam/e933e18a-1585-44df-84d1-b9252296f0c7)
+### [Invoke-ADCUnsetNshttpparam](configuration/ns/nshttpparam/e8b8a45a-d39b-4ec7-bd10-03240b4f78cd)
 Configuration for HTTP parameter resource.
 
-### [Invoke-ADCGetNshttpparam](ns/nshttpparam/8e586281-363f-4334-9bc4-5da8867551ba)
+### [Invoke-ADCUpdateNshttpparam](configuration/ns/nshttpparam/5987bb86-a0b6-46f1-ad99-50bedf6cb733)
 Configuration for HTTP parameter resource.
 
-### [Invoke-ADCGetNshttpprofile](ns/nshttpprofile/870d646c-745c-4a50-b26c-88680e9607ae)
+### [Invoke-ADCUnsetNshttpprofile](configuration/ns/nshttpprofile/90f1f8c5-3b85-4d11-b601-9f4f03f7ccf5)
 Configuration for HTTP profile resource.
 
-### [Invoke-ADCAddNshttpprofile](ns/nshttpprofile/77d90ea6-ba31-4ce7-8462-7fd1dbd611c2)
+### [Invoke-ADCGetNshttpprofile](configuration/ns/nshttpprofile/30cc11fb-2fc9-49cb-8189-f4b6d6c04691)
 Configuration for HTTP profile resource.
 
-### [Invoke-ADCDeleteNshttpprofile](ns/nshttpprofile/f18b6f8e-75de-4ab5-8d11-2989003c1928)
+### [Invoke-ADCUpdateNshttpprofile](configuration/ns/nshttpprofile/33bcde7f-7908-4813-84a7-ab609313bc4e)
 Configuration for HTTP profile resource.
 
-### [Invoke-ADCUnsetNshttpprofile](ns/nshttpprofile/b7cb5a95-91aa-4905-a381-72cadcd80c40)
+### [Invoke-ADCAddNshttpprofile](configuration/ns/nshttpprofile/6316a6f0-9292-4efa-a01d-dbd4ea7a184e)
 Configuration for HTTP profile resource.
 
-### [Invoke-ADCUpdateNshttpprofile](ns/nshttpprofile/00dcdb80-a8e7-4000-874a-c1039c6fbfda)
+### [Invoke-ADCDeleteNshttpprofile](configuration/ns/nshttpprofile/6f716f9e-dd63-4b7a-b51c-a8c55663bfe0)
 Configuration for HTTP profile resource.
 
-### [Invoke-ADCAddNsicapprofile](ns/nsicapprofile/79453258-344f-4d85-bfda-feb20f0b6552)
+### [Invoke-ADCUnsetNsicapprofile](configuration/ns/nsicapprofile/900f153f-489b-426a-90b1-eab954b2314e)
 Configuration for ICAP profile resource.
 
-### [Invoke-ADCGetNsicapprofile](ns/nsicapprofile/90a65ebc-155c-4e93-ba46-0a2e0754e1dc)
+### [Invoke-ADCGetNsicapprofile](configuration/ns/nsicapprofile/97062b8b-5697-48f3-bc06-b37cf184abf3)
 Configuration for ICAP profile resource.
 
-### [Invoke-ADCUpdateNsicapprofile](ns/nsicapprofile/faa7c9b0-fd10-4e53-938e-80582f0cedeb)
+### [Invoke-ADCUpdateNsicapprofile](configuration/ns/nsicapprofile/2520606d-67fb-4540-893d-bd5fd84b3f5c)
 Configuration for ICAP profile resource.
 
-### [Invoke-ADCDeleteNsicapprofile](ns/nsicapprofile/79aedea3-1424-476c-a3de-b2df7875f1bd)
+### [Invoke-ADCAddNsicapprofile](configuration/ns/nsicapprofile/eaf30376-6fb3-49a1-b932-0637ede6ad85)
 Configuration for ICAP profile resource.
 
-### [Invoke-ADCUnsetNsicapprofile](ns/nsicapprofile/ca7a3a7c-f1f9-4b1e-a20d-8d6230ba2d6a)
+### [Invoke-ADCDeleteNsicapprofile](configuration/ns/nsicapprofile/8ad7016a-c7d1-4385-a1f6-3fb3be7e737e)
 Configuration for ICAP profile resource.
 
-### [Invoke-ADCGetNsip](ns/nsip/25473c83-c840-4689-8da5-fc6cd840e0f8)
+### [Invoke-ADCEnableNsip](configuration/ns/nsip/6216e882-e998-4b19-8f43-89752a1f3da8)
 Configuration for ip resource.
 
-### [Invoke-ADCUpdateNsip](ns/nsip/5ef07b40-6a4d-45c3-8467-c2aa2042b41b)
+### [Invoke-ADCDisableNsip](configuration/ns/nsip/8bdfd1d0-6018-4faf-a7e1-bbacaf874bfa)
 Configuration for ip resource.
 
-### [Invoke-ADCDisableNsip](ns/nsip/2fb6d6b1-7041-4d06-a93d-a000de2e7f02)
+### [Invoke-ADCGetNsip](configuration/ns/nsip/6cdcad7e-cfed-4069-a491-fd71d6106a4e)
 Configuration for ip resource.
 
-### [Invoke-ADCDeleteNsip](ns/nsip/ece3f7df-b9b5-4ea2-bb9f-9fd35f2f1e2f)
+### [Invoke-ADCUnsetNsip](configuration/ns/nsip/8f664a3a-1f4a-4097-962b-d025094cf7ba)
 Configuration for ip resource.
 
-### [Invoke-ADCAddNsip](ns/nsip/9e1d6554-dd94-40eb-8d82-74f0aa8789c5)
+### [Invoke-ADCAddNsip](configuration/ns/nsip/7d05fd06-ff0f-4ec3-84e5-adfac3846ae8)
 Configuration for ip resource.
 
-### [Invoke-ADCUnsetNsip](ns/nsip/e4c72877-4d89-469f-bee9-b472099653b4)
+### [Invoke-ADCDeleteNsip](configuration/ns/nsip/782ec4ee-77c9-4d73-9fec-06f65b504e9e)
 Configuration for ip resource.
 
-### [Invoke-ADCEnableNsip](ns/nsip/5e4008ff-b3db-4cc0-9729-8359d308e083)
+### [Invoke-ADCUpdateNsip](configuration/ns/nsip/b91b1ece-d1b8-4817-b819-d9a8647fe47d)
 Configuration for ip resource.
 
-### [Invoke-ADCDeleteNsip6](ns/nsip6/92758dad-7294-45ee-8ab2-f91f0dc9d163)
+### [Invoke-ADCUnsetNsip6](configuration/ns/nsip6/79e22627-213c-40f1-b26f-b287216f2f51)
 Configuration for ip6 resource.
 
-### [Invoke-ADCGetNsip6](ns/nsip6/85bb1569-601d-4e6f-b100-ae8d7f77c840)
+### [Invoke-ADCGetNsip6](configuration/ns/nsip6/409855bb-c7fd-4eaf-accc-1daba0420951)
 Configuration for ip6 resource.
 
-### [Invoke-ADCUnsetNsip6](ns/nsip6/b1a5f18f-119c-4b01-9797-0c293dff4e70)
+### [Invoke-ADCUpdateNsip6](configuration/ns/nsip6/84a16a6b-dc1e-44f0-9b89-8823c7bf1b61)
 Configuration for ip6 resource.
 
-### [Invoke-ADCUpdateNsip6](ns/nsip6/a7ecfde6-534b-4c1b-a49a-96e70165ee0a)
+### [Invoke-ADCAddNsip6](configuration/ns/nsip6/f086c1d8-6a79-45ee-b69a-a493b016ce68)
 Configuration for ip6 resource.
 
-### [Invoke-ADCAddNsip6](ns/nsip6/88c788be-a380-4512-a794-ccf1b4b74fb6)
+### [Invoke-ADCDeleteNsip6](configuration/ns/nsip6/4c6e8646-6ffc-452f-ba48-2e474014914a)
 Configuration for ip6 resource.
 
-### [Invoke-ADCGetNslicense](ns/nslicense/2772cd56-9e9c-49cc-beab-da93a4876ef3)
+### [Invoke-ADCGetNslicense](configuration/ns/nslicense/4d8715a4-bd82-436f-9f8a-1c98c7b10dd4)
 Configuration for license resource.
 
-### [Invoke-ADCUpdateNslicenseproxyserver](ns/nslicenseproxyserver/1a2ef3ae-607e-4e88-a075-71a4f265089c)
+### [Invoke-ADCUpdateNslicenseproxyserver](configuration/ns/nslicenseproxyserver/bec6f1bc-8953-49f0-aea4-e80cb98ff515)
 Configuration for licenseproxyserver resource.
 
-### [Invoke-ADCDeleteNslicenseproxyserver](ns/nslicenseproxyserver/1d0697bd-13cb-4afd-84ac-cb0d9c550e4d)
+### [Invoke-ADCGetNslicenseproxyserver](configuration/ns/nslicenseproxyserver/17d5f27f-53ae-4d6c-a4f7-0d8993b3fcac)
 Configuration for licenseproxyserver resource.
 
-### [Invoke-ADCAddNslicenseproxyserver](ns/nslicenseproxyserver/ca4390c7-bfb5-432a-8f0d-6de96b8ed654)
+### [Invoke-ADCAddNslicenseproxyserver](configuration/ns/nslicenseproxyserver/934b8beb-88f9-41ed-8635-6cb9156129f6)
 Configuration for licenseproxyserver resource.
 
-### [Invoke-ADCGetNslicenseproxyserver](ns/nslicenseproxyserver/4ab0e9d3-23dd-4708-845b-a55c95c36942)
+### [Invoke-ADCDeleteNslicenseproxyserver](configuration/ns/nslicenseproxyserver/dccdf931-ee66-4858-9aa2-fefa7d1840ac)
 Configuration for licenseproxyserver resource.
 
-### [Invoke-ADCGetNslicenseserver](ns/nslicenseserver/6167489c-9290-4e83-a727-480469ca0551)
+### [Invoke-ADCUpdateNslicenseserver](configuration/ns/nslicenseserver/3254ff0d-faf7-475d-bb66-b6d8e4dcad0a)
 Configuration for licenseserver resource.
 
-### [Invoke-ADCAddNslicenseserver](ns/nslicenseserver/ee9bf8ae-9b58-49ce-a925-e73647b260ec)
+### [Invoke-ADCGetNslicenseserver](configuration/ns/nslicenseserver/d285ff6a-a9a2-4a67-891f-837d81af2278)
 Configuration for licenseserver resource.
 
-### [Invoke-ADCUpdateNslicenseserver](ns/nslicenseserver/a6430954-33ee-4ace-81f7-a8fb60a11a14)
+### [Invoke-ADCAddNslicenseserver](configuration/ns/nslicenseserver/fe87b963-4d24-44ae-9222-61d0b5da6d17)
 Configuration for licenseserver resource.
 
-### [Invoke-ADCDeleteNslicenseserver](ns/nslicenseserver/f472d231-56f3-43d9-830a-4d9b332f1630)
+### [Invoke-ADCDeleteNslicenseserver](configuration/ns/nslicenseserver/a4882807-bf6d-4e1e-9f2a-ee6d91e580a7)
 Configuration for licenseserver resource.
 
-### [Invoke-ADCGetNslicenseserverpool](ns/nslicenseserverpool/6b6aadba-fc38-446c-abe5-06c17ba86644)
+### [Invoke-ADCGetNslicenseserverpool](configuration/ns/nslicenseserverpool/4c9f65b7-8606-43fc-a08f-a86db2c446fe)
 Configuration for licenseserver resource.
 
-### [Invoke-ADCGetNslimitidentifierStats](ns/nslimitidentifier/6bb431c3-d767-41bf-ae53-560e7754ab4e)
-Statistics for limit Indetifier resource.
-
-### [Invoke-ADCGetNslimitidentifier](ns/nslimitidentifier/3863c9de-7ab6-4b74-a756-8bf5dfe2d5bd)
+### [Invoke-ADCUnsetNslimitidentifier](configuration/ns/nslimitidentifier/ef90eaaa-7e8a-4104-9484-8345b8fe8b1a)
 Configuration for limit Indetifier resource.
 
-### [Invoke-ADCAddNslimitidentifier](ns/nslimitidentifier/7e1d2c05-d02f-46f9-a8e1-0d648b7778b8)
+### [Invoke-ADCGetNslimitidentifier](configuration/ns/nslimitidentifier/add604ac-f5b5-4d26-9d64-b6e70e24c79c)
 Configuration for limit Indetifier resource.
 
-### [Invoke-ADCDeleteNslimitidentifier](ns/nslimitidentifier/67cf1daa-74e8-4b99-9bb9-4a780f22d1c7)
+### [Invoke-ADCUpdateNslimitidentifier](configuration/ns/nslimitidentifier/d2170821-48f7-42c5-ab9d-90f9d03fb4bf)
 Configuration for limit Indetifier resource.
 
-### [Invoke-ADCUpdateNslimitidentifier](ns/nslimitidentifier/eea8abc3-17e9-454b-95b4-caccba86c440)
+### [Invoke-ADCAddNslimitidentifier](configuration/ns/nslimitidentifier/fc028a08-7c62-49cc-a0fe-fc2bec415970)
 Configuration for limit Indetifier resource.
 
-### [Invoke-ADCUnsetNslimitidentifier](ns/nslimitidentifier/6bcd12b0-c65e-4030-b8dd-aa249599e7a4)
+### [Invoke-ADCDeleteNslimitidentifier](configuration/ns/nslimitidentifier/b7648433-d09c-49ee-963d-4cf0142e3d05)
 Configuration for limit Indetifier resource.
 
-### [Invoke-ADCGetNslimitidentifierbinding](ns/nslimitidentifier_binding/0ee78ffc-4743-45fc-8563-ecdfe1c8503f)
+### [Invoke-ADCGetNslimitidentifierbinding](configuration/ns/nslimitidentifier_binding/7bded9d8-e9f5-4c97-9e6b-a3a17b79893b)
 Binding object which returns the resources bound to nslimitidentifier.
 
-### [Invoke-ADCGetNslimitidentifiernslimitsessionsbinding](ns/nslimitidentifier_nslimitsessions_binding/efe0a2b2-64c9-4314-8a12-12391d738558)
+### [Invoke-ADCGetNslimitidentifiernslimitsessionsbinding](configuration/ns/nslimitidentifier_nslimitsessions_binding/5c85dbae-6205-4b4a-a951-5c983d945235)
 Binding object showing the nslimitsessions that can be bound to nslimitidentifier.
 
-### [Invoke-ADCDeleteNslimitselector](ns/nslimitselector/d163b544-b08c-4562-8a8c-b1c72882544f)
+### [Invoke-ADCUnsetNslimitselector](configuration/ns/nslimitselector/f6b5129f-e877-4789-b076-7717a70dc8ab)
 Configuration for limit selector resource.
 
-### [Invoke-ADCUpdateNslimitselector](ns/nslimitselector/89acb5b5-70d2-40aa-acc6-ccb07b789ec8)
+### [Invoke-ADCGetNslimitselector](configuration/ns/nslimitselector/7a6a74a6-bee0-4467-9864-3cff80980409)
 Configuration for limit selector resource.
 
-### [Invoke-ADCAddNslimitselector](ns/nslimitselector/1f4425b7-fd41-4f65-a6c5-e37a7bce2720)
+### [Invoke-ADCUpdateNslimitselector](configuration/ns/nslimitselector/b31ae1c1-757d-42f2-8bc3-a518379ebe5b)
 Configuration for limit selector resource.
 
-### [Invoke-ADCUnsetNslimitselector](ns/nslimitselector/499e62f9-3168-4731-b46e-dbc11a0e8a7b)
+### [Invoke-ADCAddNslimitselector](configuration/ns/nslimitselector/b6412139-696f-4f01-a870-ef7059771a1c)
 Configuration for limit selector resource.
 
-### [Invoke-ADCGetNslimitselector](ns/nslimitselector/65851497-b03d-4ad1-aee4-76c411c354a3)
+### [Invoke-ADCDeleteNslimitselector](configuration/ns/nslimitselector/291a083c-ce8e-4d56-bdb0-545484f92d27)
 Configuration for limit selector resource.
 
-### [Invoke-ADCClearNslimitsessions](ns/nslimitsessions/b4ad1d97-8567-4733-8d5f-18f1349274b4)
+### [Invoke-ADCGetNslimitsessions](configuration/ns/nslimitsessions/a68cfc7d-d3eb-46a3-8b31-5fc348ae3511)
 Configuration for limit sessions resource.
 
-### [Invoke-ADCGetNslimitsessions](ns/nslimitsessions/84361443-f1e6-47bb-b913-8f5bf260a799)
+### [Invoke-ADCClearNslimitsessions](configuration/ns/nslimitsessions/cacfc2dc-e4f1-4eee-8de7-287f4f98da63)
 Configuration for limit sessions resource.
 
-### [Invoke-ADCGetNsmemoryStats](ns/nsmemory/7a01b088-10da-49fe-b408-22376cb2552d)
-Statistics for resource.
-
-### [Invoke-ADCGetNsmigration](ns/nsmigration/334571d5-75fa-4a09-a5ab-9de24ac57928)
+### [Invoke-ADCGetNsmigration](configuration/ns/nsmigration/0101ba87-a7d5-4d8a-bf1a-b257e82afac1)
 Configuration for Migration operation resource.
 
-### [Invoke-ADCDisableNsmode](ns/nsmode/5383f14a-35fd-43fe-88d7-def496f41ee8)
+### [Invoke-ADCGetNsmode](configuration/ns/nsmode/572db577-0545-4924-a1e4-7360696efef4)
 Configuration for ns mode resource.
 
-### [Invoke-ADCEnableNsmode](ns/nsmode/a9ec6ea1-7788-410d-9f3c-d9fa7ca689ef)
+### [Invoke-ADCDisableNsmode](configuration/ns/nsmode/328cb52d-d977-4aa8-8238-b18a83f2d81f)
 Configuration for ns mode resource.
 
-### [Invoke-ADCGetNsmode](ns/nsmode/581f278e-724e-400f-8003-791a9e7c87ab)
+### [Invoke-ADCEnableNsmode](configuration/ns/nsmode/5490bf2b-a26a-4ef4-a752-e5f557322c3c)
 Configuration for ns mode resource.
 
-### [Invoke-ADCUpdateNsparam](ns/nsparam/a57cf4bc-9d7e-47ec-bbd1-4142262962df)
+### [Invoke-ADCGetNsparam](configuration/ns/nsparam/f979c6ac-63b2-4626-a240-d812a90e5156)
 Configuration for Citrix ADC parameters resource.
 
-### [Invoke-ADCGetNsparam](ns/nsparam/d06d3940-75b2-484a-8bcb-aec0ee5ea935)
+### [Invoke-ADCUnsetNsparam](configuration/ns/nsparam/c16edd98-d194-48de-a6fe-c1993b2269d8)
 Configuration for Citrix ADC parameters resource.
 
-### [Invoke-ADCUnsetNsparam](ns/nsparam/b42e00f3-74c3-4666-b5b1-8295b379953b)
+### [Invoke-ADCUpdateNsparam](configuration/ns/nsparam/3211db0b-308a-483d-ab5f-922e644ac4a5)
 Configuration for Citrix ADC parameters resource.
 
-### [Invoke-ADCDeleteNspartition](ns/nspartition/ec8b30f2-53ac-4655-af86-a844b62d33d0)
+### [Invoke-ADCUnsetNspartition](configuration/ns/nspartition/323dba5e-ce8c-469f-9955-ccf81599bf86)
 Configuration for admin partition resource.
 
-### [Invoke-ADCGetNspartitionStats](ns/nspartition/d574ee5a-3d61-40ea-ad83-501849fb8f41)
-Statistics for admin partition resource.
-
-### [Invoke-ADCAddNspartition](ns/nspartition/e1be50cb-0b43-4f79-9e24-19a6d1c2ec03)
+### [Invoke-ADCSwitchNspartition](configuration/ns/nspartition/540b8db6-1786-4afd-aca1-3b4fe3fbd2a5)
 Configuration for admin partition resource.
 
-### [Invoke-ADCSwitchNspartition](ns/nspartition/f06e6690-f405-42f2-a854-a5b7a1d6fd8a)
+### [Invoke-ADCGetNspartition](configuration/ns/nspartition/09a8cc48-b442-40e5-8132-e4bac817c15b)
 Configuration for admin partition resource.
 
-### [Invoke-ADCGetNspartition](ns/nspartition/2af1b2d2-384a-4b43-8f51-a4c0bb0375b8)
+### [Invoke-ADCAddNspartition](configuration/ns/nspartition/2dc87844-4195-449a-993b-438026780cc9)
 Configuration for admin partition resource.
 
-### [Invoke-ADCUnsetNspartition](ns/nspartition/0a3680b0-ed32-452e-ac83-d6c5dfd234ba)
+### [Invoke-ADCDeleteNspartition](configuration/ns/nspartition/5ea39502-0ba1-4ab5-abb9-fa535c758bda)
 Configuration for admin partition resource.
 
-### [Invoke-ADCUpdateNspartition](ns/nspartition/765739a8-f51a-46c4-b094-95d82708af8d)
+### [Invoke-ADCUpdateNspartition](configuration/ns/nspartition/c0e418c8-c99c-4fd4-bb81-1430928f5584)
 Configuration for admin partition resource.
 
-### [Invoke-ADCGetNspartitionbinding](ns/nspartition_binding/d4c9bb9a-2527-4a45-a719-a84e7bfd776d)
+### [Invoke-ADCGetNspartitionbinding](configuration/ns/nspartition_binding/c84fd2b4-66b1-4f2e-b1b0-11c1bb604083)
 Binding object which returns the resources bound to nspartition.
 
-### [Invoke-ADCAddNspartitionbridgegroupbinding](ns/nspartition_bridgegroup_binding/6ab11dbc-2f2f-430d-9dee-bb1a59969254)
+### [Invoke-ADCDeleteNspartitionbridgegroupbinding](configuration/ns/nspartition_bridgegroup_binding/f2fba882-46d7-41f6-bca8-3ca01172d0f9)
 Binding object showing the bridgegroup that can be bound to nspartition.
 
-### [Invoke-ADCDeleteNspartitionbridgegroupbinding](ns/nspartition_bridgegroup_binding/0e0eba2f-0c90-4616-9006-86f284d7f81f)
+### [Invoke-ADCGetNspartitionbridgegroupbinding](configuration/ns/nspartition_bridgegroup_binding/203ecd87-2adb-49db-a725-d8aebd96de0d)
 Binding object showing the bridgegroup that can be bound to nspartition.
 
-### [Invoke-ADCGetNspartitionbridgegroupbinding](ns/nspartition_bridgegroup_binding/70b367f0-002a-424e-845a-7c9584a08dfe)
+### [Invoke-ADCAddNspartitionbridgegroupbinding](configuration/ns/nspartition_bridgegroup_binding/6b26b178-443e-4f73-a36b-9e9135d328a0)
 Binding object showing the bridgegroup that can be bound to nspartition.
 
-### [Invoke-ADCGetNspartitionvlanbinding](ns/nspartition_vlan_binding/3222039d-54d4-4082-b03f-6883c7e89b87)
+### [Invoke-ADCDeleteNspartitionvlanbinding](configuration/ns/nspartition_vlan_binding/86ad5af5-7e39-4e2a-9ee6-a51dd3ebbc92)
 Binding object showing the vlan that can be bound to nspartition.
 
-### [Invoke-ADCAddNspartitionvlanbinding](ns/nspartition_vlan_binding/464afe75-0f20-4966-8c1b-3b1798838404)
+### [Invoke-ADCGetNspartitionvlanbinding](configuration/ns/nspartition_vlan_binding/0eb242a2-5a9d-4f8d-bb54-67169cb99b86)
 Binding object showing the vlan that can be bound to nspartition.
 
-### [Invoke-ADCDeleteNspartitionvlanbinding](ns/nspartition_vlan_binding/fcefe58e-5a93-4c75-ba2a-6be67dc6a9ad)
+### [Invoke-ADCAddNspartitionvlanbinding](configuration/ns/nspartition_vlan_binding/be875c5c-4438-4648-adb9-0ba5cc2dfed6)
 Binding object showing the vlan that can be bound to nspartition.
 
-### [Invoke-ADCAddNspartitionvxlanbinding](ns/nspartition_vxlan_binding/71b84cff-4b51-44f4-a396-da2e1b687b6d)
+### [Invoke-ADCDeleteNspartitionvxlanbinding](configuration/ns/nspartition_vxlan_binding/44f2d7b2-1780-481d-a536-0bfb2e087aa0)
 Binding object showing the vxlan that can be bound to nspartition.
 
-### [Invoke-ADCDeleteNspartitionvxlanbinding](ns/nspartition_vxlan_binding/8ba8d03e-d13c-45a3-8977-fd27e2d7e45a)
+### [Invoke-ADCGetNspartitionvxlanbinding](configuration/ns/nspartition_vxlan_binding/d91eb6ec-d130-449d-b58f-349b6dae180d)
 Binding object showing the vxlan that can be bound to nspartition.
 
-### [Invoke-ADCGetNspartitionvxlanbinding](ns/nspartition_vxlan_binding/6ed71985-2de5-4ffb-aeda-be161d6d5985)
+### [Invoke-ADCAddNspartitionvxlanbinding](configuration/ns/nspartition_vxlan_binding/1b47adbb-2bdd-4c46-aa41-6fa7b77ab003)
 Binding object showing the vxlan that can be bound to nspartition.
 
-### [Invoke-ADCGetNspartitionmac](ns/nspartitionmac/63dc1b52-3419-42f9-bbf9-46b324303927)
+### [Invoke-ADCGetNspartitionmac](configuration/ns/nspartitionmac/339ef5d1-9f5a-4221-86f9-5e1ee9a33884)
 Configuration for partition MACs resource.
 
-### [Invoke-ADCGetNspbrStats](ns/nspbr/f3df9df5-5eff-467f-953d-62cce8a1ea88)
-Statistics for Policy Based Routing(PBR) entry resource.
-
-### [Invoke-ADCUpdateNspbr](ns/nspbr/ee46868c-b24a-499d-9b2e-ac1de22ff2ed)
+### [Invoke-ADCEnableNspbr](configuration/ns/nspbr/7c76c9a7-6045-40c3-a0ff-7cf9291650dd)
 Configuration for Policy Based Routing(PBR) entry resource.
 
-### [Invoke-ADCDeleteNspbr](ns/nspbr/32874d95-d436-4996-aeb8-286716c59140)
+### [Invoke-ADCDisableNspbr](configuration/ns/nspbr/20476cd2-d1a9-4575-86e0-23e708e7d706)
 Configuration for Policy Based Routing(PBR) entry resource.
 
-### [Invoke-ADCAddNspbr](ns/nspbr/75777e92-60d8-4689-802c-cd0eb8258d43)
+### [Invoke-ADCGetNspbr](configuration/ns/nspbr/3a0a27ec-ba1a-4461-8dfa-04a71020aec1)
 Configuration for Policy Based Routing(PBR) entry resource.
 
-### [Invoke-ADCEnableNspbr](ns/nspbr/6aca97e0-66a5-4c01-bc5c-b7b20e4206d9)
+### [Invoke-ADCUnsetNspbr](configuration/ns/nspbr/7caba8cf-243b-4cf0-b5c7-3f3ab2c1be4c)
 Configuration for Policy Based Routing(PBR) entry resource.
 
-### [Invoke-ADCGetNspbr](ns/nspbr/36118bd7-3628-4dd4-9ab1-efb8dc77cff8)
+### [Invoke-ADCAddNspbr](configuration/ns/nspbr/05bffceb-e3b9-411e-8e6a-c323b8ab7730)
 Configuration for Policy Based Routing(PBR) entry resource.
 
-### [Invoke-ADCUnsetNspbr](ns/nspbr/1d60e995-5eb7-4753-b22e-b78b552b7f20)
+### [Invoke-ADCDeleteNspbr](configuration/ns/nspbr/36f12c3e-9495-4ba8-a549-5bd05ab3aac8)
 Configuration for Policy Based Routing(PBR) entry resource.
 
-### [Invoke-ADCDisableNspbr](ns/nspbr/a70c7e50-a1ce-4cc5-8271-4b537ffdd731)
+### [Invoke-ADCUpdateNspbr](configuration/ns/nspbr/2648be14-f1f2-4739-a7f6-618166ae7c97)
 Configuration for Policy Based Routing(PBR) entry resource.
 
-### [Invoke-ADCGetNspbr6](ns/nspbr6/509ae205-e0f3-4dc4-a6e8-8c0dcdfcf522)
+### [Invoke-ADCDisableNspbr6](configuration/ns/nspbr6/65cc27cb-b41b-40fa-8db7-2ab6fbf66dbe)
 Configuration for PBR6 entry resource.
 
-### [Invoke-ADCGetNspbr6Stats](ns/nspbr6/02f04e01-92ab-44c1-b8f6-4c866f435600)
-Statistics for PBR6 entry resource.
-
-### [Invoke-ADCEnableNspbr6](ns/nspbr6/a9d9aea0-96dc-4604-ba09-0bddeb437ea4)
+### [Invoke-ADCEnableNspbr6](configuration/ns/nspbr6/3d6190cb-6280-4c2c-9c08-07509f4fadcf)
 Configuration for PBR6 entry resource.
 
-### [Invoke-ADCDisableNspbr6](ns/nspbr6/8bca1512-adee-433f-a10e-8ee79e224bf8)
+### [Invoke-ADCClearNspbr6](configuration/ns/nspbr6/b31041e8-b013-4cbf-ae98-adf30b58f1f0)
 Configuration for PBR6 entry resource.
 
-### [Invoke-ADCClearNspbr6](ns/nspbr6/51698d48-ef36-4ae4-a81a-50ed85f86766)
+### [Invoke-ADCGetNspbr6](configuration/ns/nspbr6/be944d61-5460-4c05-8e3b-f359d2e90a7d)
 Configuration for PBR6 entry resource.
 
-### [Invoke-ADCUnsetNspbr6](ns/nspbr6/1e41c087-d7cd-4c05-880f-c5671ccc089f)
+### [Invoke-ADCApplyNspbr6](configuration/ns/nspbr6/de4e9bbb-a21a-40af-a654-4cf934ab459d)
 Configuration for PBR6 entry resource.
 
-### [Invoke-ADCRenumberNspbr6](ns/nspbr6/a4914391-af87-4b44-bed8-784f2f13f55f)
+### [Invoke-ADCRenumberNspbr6](configuration/ns/nspbr6/954a57e8-d33f-47a7-9037-648627521c04)
 Configuration for PBR6 entry resource.
 
-### [Invoke-ADCDeleteNspbr6](ns/nspbr6/fad1b38a-976e-431b-abd1-59bcabb19cf3)
+### [Invoke-ADCAddNspbr6](configuration/ns/nspbr6/92ad374b-3ed2-41c4-b968-c155feb8af92)
 Configuration for PBR6 entry resource.
 
-### [Invoke-ADCUpdateNspbr6](ns/nspbr6/a5f12bce-cee2-4280-b87a-b801247ad1fa)
+### [Invoke-ADCDeleteNspbr6](configuration/ns/nspbr6/28c1e612-e1a1-418c-9042-ef5ccf4a465e)
 Configuration for PBR6 entry resource.
 
-### [Invoke-ADCAddNspbr6](ns/nspbr6/ce1c6fb6-5fde-4010-adec-684f71318007)
+### [Invoke-ADCUnsetNspbr6](configuration/ns/nspbr6/569b0953-2e42-4dd4-aefe-aeef9f8a5608)
 Configuration for PBR6 entry resource.
 
-### [Invoke-ADCApplyNspbr6](ns/nspbr6/c80043e1-f0c3-4d56-804b-e0c82849f48f)
+### [Invoke-ADCUpdateNspbr6](configuration/ns/nspbr6/80ffa0dd-4118-40d5-a166-d3364be3b4a1)
 Configuration for PBR6 entry resource.
 
-### [Invoke-ADCUnsetNsratecontrol](ns/nsratecontrol/1d2331b2-3472-4129-9d5f-cc9c6c24ca9d)
+### [Invoke-ADCGetNsratecontrol](configuration/ns/nsratecontrol/0d0919af-f8cd-43db-89f7-615918e4ff74)
 Configuration for rate control resource.
 
-### [Invoke-ADCUpdateNsratecontrol](ns/nsratecontrol/9222e20b-c803-4d4e-9779-cc896fa49fca)
+### [Invoke-ADCUnsetNsratecontrol](configuration/ns/nsratecontrol/755696ad-572f-4058-9230-6348baffd4f5)
 Configuration for rate control resource.
 
-### [Invoke-ADCGetNsratecontrol](ns/nsratecontrol/6403b123-e52d-416a-a49c-225e442cec69)
+### [Invoke-ADCUpdateNsratecontrol](configuration/ns/nsratecontrol/d64ed6c4-9c8a-4623-80bf-a789a19ebe6f)
 Configuration for rate control resource.
 
-### [Invoke-ADCGetNsrollbackcmd](ns/nsrollbackcmd/1cf8dcdb-91db-4e25-8b51-a575fe05a52d)
+### [Invoke-ADCGetNsrollbackcmd](configuration/ns/nsrollbackcmd/70d06844-55fd-4bfd-bed1-3bf40a547479)
 Configuration for Generate rollback commands resource.
 
-### [Invoke-ADCGetNsrpcnode](ns/nsrpcnode/8d4d4776-f777-4159-bf52-7c70ccb8268e)
+### [Invoke-ADCGetNsrpcnode](configuration/ns/nsrpcnode/541dee1a-17de-49d8-b516-103700a73ea1)
 Configuration for rpc node resource.
 
-### [Invoke-ADCUpdateNsrpcnode](ns/nsrpcnode/db56340c-38a6-467d-aae0-8d410c3da2c3)
+### [Invoke-ADCUnsetNsrpcnode](configuration/ns/nsrpcnode/c2060309-f493-4161-b0d6-21cafee0a9c3)
 Configuration for rpc node resource.
 
-### [Invoke-ADCUnsetNsrpcnode](ns/nsrpcnode/96b68477-39ff-4473-9dff-5132bc425366)
+### [Invoke-ADCUpdateNsrpcnode](configuration/ns/nsrpcnode/287af06a-0477-4894-81ef-71dc7687f168)
 Configuration for rpc node resource.
 
-### [Invoke-ADCGetNsrunningconfig](ns/nsrunningconfig/45208a76-c666-4b0a-81d9-5392374a3d96)
+### [Invoke-ADCGetNsrunningconfig](configuration/ns/nsrunningconfig/3b2fe9a1-9fac-48a7-9d5c-003d6f0c417c)
 Configuration for running configuration resource.
 
-### [Invoke-ADCGetNssavedconfig](ns/nssavedconfig/72521ecc-22f4-4fdf-91cc-9e37366458a3)
+### [Invoke-ADCGetNssavedconfig](configuration/ns/nssavedconfig/9ca400a6-e835-47b7-b4b6-231bc6789edd)
 Configuration for last saved configuration resource.
 
-### [Invoke-ADCGetNsservicefunction](ns/nsservicefunction/5dcfa956-7c5b-4289-977b-c95e8d7bf30d)
+### [Invoke-ADCDeleteNsservicefunction](configuration/ns/nsservicefunction/6843df73-abe5-42c7-9a58-86fb2278e52d)
 Configuration for service Function resource.
 
-### [Invoke-ADCDeleteNsservicefunction](ns/nsservicefunction/feb8d355-7ab6-48b2-a9be-be9e809a983d)
+### [Invoke-ADCGetNsservicefunction](configuration/ns/nsservicefunction/ec48de38-170c-4801-8bb2-5c6b51434ec7)
 Configuration for service Function resource.
 
-### [Invoke-ADCUpdateNsservicefunction](ns/nsservicefunction/242ce411-3e60-4bce-b9f3-fdf15dea43d3)
+### [Invoke-ADCAddNsservicefunction](configuration/ns/nsservicefunction/790f0008-6243-4023-92ff-95cdbb74662d)
 Configuration for service Function resource.
 
-### [Invoke-ADCAddNsservicefunction](ns/nsservicefunction/40a93324-2418-4d8a-b796-7757b41a1ea3)
+### [Invoke-ADCUpdateNsservicefunction](configuration/ns/nsservicefunction/e990601a-4bd1-4194-ad15-05c1c78131eb)
 Configuration for service Function resource.
 
-### [Invoke-ADCGetNsservicepath](ns/nsservicepath/b139f557-2551-4da3-809b-ced99e46fb36)
+### [Invoke-ADCGetNsservicepath](configuration/ns/nsservicepath/a0f5b83f-b91c-4aab-82f4-281898a52502)
 Configuration for service Chain resource.
 
-### [Invoke-ADCDeleteNsservicepath](ns/nsservicepath/34b78e45-cccb-45bc-ba91-34902f821b05)
+### [Invoke-ADCDeleteNsservicepath](configuration/ns/nsservicepath/686aae0e-b54c-4678-a007-13a540d4ce10)
 Configuration for service Chain resource.
 
-### [Invoke-ADCAddNsservicepath](ns/nsservicepath/8c9019fd-bbf9-472f-bd0a-1b2c7b41b84c)
+### [Invoke-ADCAddNsservicepath](configuration/ns/nsservicepath/5b949c3b-2e10-4396-ab4c-db4a01496faf)
 Configuration for service Chain resource.
 
-### [Invoke-ADCGetNsservicepathbinding](ns/nsservicepath_binding/0ed5657e-f3b0-45df-b38f-a40d3417452d)
+### [Invoke-ADCGetNsservicepathbinding](configuration/ns/nsservicepath_binding/8995e93b-c209-4d92-b20d-4f3c7bf0bd0d)
 Binding object which returns the resources bound to nsservicepath.
 
-### [Invoke-ADCGetNsservicepathnsservicefunctionbinding](ns/nsservicepath_nsservicefunction_binding/649506a6-c7d8-431e-9027-894d0c0f7835)
+### [Invoke-ADCGetNsservicepathnsservicefunctionbinding](configuration/ns/nsservicepath_nsservicefunction_binding/5269bb1d-7732-436e-a824-feea4cf047b3)
 Binding object showing the nsservicefunction that can be bound to nsservicepath.
 
-### [Invoke-ADCDeleteNsservicepathnsservicefunctionbinding](ns/nsservicepath_nsservicefunction_binding/9811c95d-ff90-466b-bcb4-1127e5880501)
+### [Invoke-ADCDeleteNsservicepathnsservicefunctionbinding](configuration/ns/nsservicepath_nsservicefunction_binding/902c5968-a32f-4be4-b0cc-b0fbec5590b9)
 Binding object showing the nsservicefunction that can be bound to nsservicepath.
 
-### [Invoke-ADCAddNsservicepathnsservicefunctionbinding](ns/nsservicepath_nsservicefunction_binding/58d4b1bc-f09b-4b89-ba2d-dab7baa97713)
+### [Invoke-ADCAddNsservicepathnsservicefunctionbinding](configuration/ns/nsservicepath_nsservicefunction_binding/a700288f-5313-4ced-a819-7e462f82d658)
 Binding object showing the nsservicefunction that can be bound to nsservicepath.
 
-### [Invoke-ADCDeleteNssimpleacl](ns/nssimpleacl/d9b6deee-b425-4ec7-9dbb-dffad96958b8)
+### [Invoke-ADCFlushNssimpleacl](configuration/ns/nssimpleacl/17e3ef8b-436c-4331-885e-bb352f34fc5b)
 Configuration for simple ACL resource.
 
-### [Invoke-ADCClearNssimpleacl](ns/nssimpleacl/4de1fac0-240a-4b16-a30e-3c2ba93f56b8)
+### [Invoke-ADCGetNssimpleacl](configuration/ns/nssimpleacl/846bffd1-bb8a-42a3-959a-83af2aeb57e4)
 Configuration for simple ACL resource.
 
-### [Invoke-ADCAddNssimpleacl](ns/nssimpleacl/a8fd2977-9bb7-42b2-8fc2-d6d310cad09b)
+### [Invoke-ADCDeleteNssimpleacl](configuration/ns/nssimpleacl/e5f61181-b31e-4b36-a407-1fc292881e41)
 Configuration for simple ACL resource.
 
-### [Invoke-ADCGetNssimpleaclStats](ns/nssimpleacl/2600958b-93c9-4e6b-82ca-cfdc8e959b6b)
-Statistics for simple ACL resource.
-
-### [Invoke-ADCFlushNssimpleacl](ns/nssimpleacl/20487b76-0268-41a1-86e8-21943158ce9a)
+### [Invoke-ADCAddNssimpleacl](configuration/ns/nssimpleacl/07a85db1-a53d-4b94-9efd-524a5ef08d58)
 Configuration for simple ACL resource.
 
-### [Invoke-ADCGetNssimpleacl](ns/nssimpleacl/a95a07d3-1bef-4176-a940-f84cd7c93953)
+### [Invoke-ADCClearNssimpleacl](configuration/ns/nssimpleacl/c04f0d0d-1628-4caf-b958-dcf9c6decc0d)
 Configuration for simple ACL resource.
 
-### [Invoke-ADCGetNssimpleacl6Stats](ns/nssimpleacl6/d855f0cb-a33f-48bd-ba2f-c09637e6cefd)
-Statistics for simple ACL6 resource.
-
-### [Invoke-ADCClearNssimpleacl6](ns/nssimpleacl6/810d34cc-f269-4e84-b450-a75cad76f830)
+### [Invoke-ADCDeleteNssimpleacl6](configuration/ns/nssimpleacl6/13b3c228-bdee-4847-96d7-fc828883f187)
 Configuration for simple ACL6 resource.
 
-### [Invoke-ADCAddNssimpleacl6](ns/nssimpleacl6/5ae7f2c2-9292-4c71-9c6c-851c1c4ff883)
+### [Invoke-ADCGetNssimpleacl6](configuration/ns/nssimpleacl6/f9823ae5-d3a4-4822-940a-c3ac0e6d54c9)
 Configuration for simple ACL6 resource.
 
-### [Invoke-ADCGetNssimpleacl6](ns/nssimpleacl6/a0cde616-9616-43d1-be34-4ce61ab69f9f)
+### [Invoke-ADCFlushNssimpleacl6](configuration/ns/nssimpleacl6/8d460495-a32d-4398-a433-b84510e0d364)
 Configuration for simple ACL6 resource.
 
-### [Invoke-ADCDeleteNssimpleacl6](ns/nssimpleacl6/b0b55bc6-d07d-467e-96ee-00d34d0df83c)
+### [Invoke-ADCAddNssimpleacl6](configuration/ns/nssimpleacl6/b39fbd3a-5409-4284-8a00-b6521fca47dc)
 Configuration for simple ACL6 resource.
 
-### [Invoke-ADCFlushNssimpleacl6](ns/nssimpleacl6/1d7626e2-924b-4342-b34f-82c62ea8cf0c)
+### [Invoke-ADCClearNssimpleacl6](configuration/ns/nssimpleacl6/6e109195-e27b-42b8-9406-347f37d548be)
 Configuration for simple ACL6 resource.
 
-### [Invoke-ADCGetNssourceroutecachetable](ns/nssourceroutecachetable/aef6c029-692c-4470-a974-64e7a1a20ebc)
+### [Invoke-ADCGetNssourceroutecachetable](configuration/ns/nssourceroutecachetable/043c17cf-8823-4b76-9d4b-870e5d5ee645)
 Configuration for Source IP Mac Cache Table. resource.
 
-### [Invoke-ADCFlushNssourceroutecachetable](ns/nssourceroutecachetable/b6285aa4-e239-441f-bf56-e70d14e1dfee)
+### [Invoke-ADCFlushNssourceroutecachetable](configuration/ns/nssourceroutecachetable/93ec7056-799e-481e-abef-e48c2ffa6e9a)
 Configuration for Source IP Mac Cache Table. resource.
 
-### [Invoke-ADCUpdateNsspparams](ns/nsspparams/ff4d39fa-398e-49d4-9410-f2b86353a678)
+### [Invoke-ADCGetNsspparams](configuration/ns/nsspparams/8bc3d7ce-3941-4f6b-8712-4309c3db29c6)
 Configuration for Surge Protection parameter resource.
 
-### [Invoke-ADCUnsetNsspparams](ns/nsspparams/a6e6cfce-b935-4d35-87c6-393d0d5c46dc)
+### [Invoke-ADCUnsetNsspparams](configuration/ns/nsspparams/1f1313b2-fcfa-4041-a18e-93ae40e585cd)
 Configuration for Surge Protection parameter resource.
 
-### [Invoke-ADCGetNsspparams](ns/nsspparams/a31d4a63-0192-4e3e-99c2-3788e0e36e12)
+### [Invoke-ADCUpdateNsspparams](configuration/ns/nsspparams/0e5747e0-5815-4733-b766-25830c672598)
 Configuration for Surge Protection parameter resource.
 
-### [Invoke-ADCClearNsstats](ns/nsstats/dd60cc34-e75b-4af4-82ae-cd7b53b50137)
+### [Invoke-ADCClearNsstats](configuration/ns/nsstats/f9efdd8a-0ad7-4255-9234-e1408d88a0ee)
 Configuration for stats resource.
 
-### [Invoke-ADCFlushNssurgeq](ns/nssurgeq/c0094241-efef-4bef-9d74-e4425aa9749c)
+### [Invoke-ADCFlushNssurgeq](configuration/ns/nssurgeq/fae65b6f-c483-48dc-9134-9ab55b83f712)
 Configuration for surge queue resource.
 
-### [Invoke-ADCGetNstcpbufparam](ns/nstcpbufparam/53176101-c8e1-4ed3-8548-aa8bd1d147fd)
+### [Invoke-ADCGetNstcpbufparam](configuration/ns/nstcpbufparam/f2080ad0-2730-4244-a05d-40cad71b35dc)
 Configuration for tcp buffer parameter resource.
 
-### [Invoke-ADCUnsetNstcpbufparam](ns/nstcpbufparam/b4435919-a7ed-4436-9d78-c7911cc6ea97)
+### [Invoke-ADCUnsetNstcpbufparam](configuration/ns/nstcpbufparam/f2e8d1dd-f85c-4ed4-bb51-29159113fb3a)
 Configuration for tcp buffer parameter resource.
 
-### [Invoke-ADCUpdateNstcpbufparam](ns/nstcpbufparam/4d39592a-9b91-4600-8758-27b98d904f8f)
+### [Invoke-ADCUpdateNstcpbufparam](configuration/ns/nstcpbufparam/6983adc8-de19-4007-a952-3c85f14f1bb3)
 Configuration for tcp buffer parameter resource.
 
-### [Invoke-ADCGetNstcpparam](ns/nstcpparam/f7b1eca5-e21c-4cbd-b0fd-f7b2d56c2e62)
+### [Invoke-ADCGetNstcpparam](configuration/ns/nstcpparam/a56e6973-81db-4325-9726-cedf0c9a2319)
 Configuration for tcp parameters resource.
 
-### [Invoke-ADCUnsetNstcpparam](ns/nstcpparam/177efc9d-9116-47a8-a350-7c11c0d7d3a3)
+### [Invoke-ADCUnsetNstcpparam](configuration/ns/nstcpparam/c7cace61-260c-4520-bb01-5002215560aa)
 Configuration for tcp parameters resource.
 
-### [Invoke-ADCUpdateNstcpparam](ns/nstcpparam/50b7ae37-c840-40dd-bcdb-020e13dae882)
+### [Invoke-ADCUpdateNstcpparam](configuration/ns/nstcpparam/3825e120-81b0-41a2-8f5e-643d49d4817a)
 Configuration for tcp parameters resource.
 
-### [Invoke-ADCUpdateNstcpprofile](ns/nstcpprofile/60c3e413-f113-4611-9dcd-97116997ae26)
+### [Invoke-ADCUnsetNstcpprofile](configuration/ns/nstcpprofile/0f6ab441-a467-44e8-b132-c5fc47b24fc4)
 Configuration for TCP profile resource.
 
-### [Invoke-ADCUnsetNstcpprofile](ns/nstcpprofile/0fe5fc84-1e9c-4d3d-b152-fbe8973e9938)
+### [Invoke-ADCGetNstcpprofile](configuration/ns/nstcpprofile/eb61658f-2b75-40bd-85fe-5188e6f51b7a)
 Configuration for TCP profile resource.
 
-### [Invoke-ADCAddNstcpprofile](ns/nstcpprofile/2c48dfa5-d056-4996-a7dd-a6da33eec04f)
+### [Invoke-ADCUpdateNstcpprofile](configuration/ns/nstcpprofile/3fb05934-66b7-477a-a32c-3fc1182dd8a0)
 Configuration for TCP profile resource.
 
-### [Invoke-ADCDeleteNstcpprofile](ns/nstcpprofile/f7439abd-df74-473a-ae4e-d96e220dce64)
+### [Invoke-ADCAddNstcpprofile](configuration/ns/nstcpprofile/8152a75a-5df7-4431-8835-bdf4756dd3e5)
 Configuration for TCP profile resource.
 
-### [Invoke-ADCGetNstcpprofile](ns/nstcpprofile/90691243-5a3e-417b-a31d-e6b9c422d381)
+### [Invoke-ADCDeleteNstcpprofile](configuration/ns/nstcpprofile/61215369-8df6-40e8-909e-3d410284fb74)
 Configuration for TCP profile resource.
 
-### [Invoke-ADCUnsetNstimeout](ns/nstimeout/60a318a5-ed61-4dd7-876f-d7d8659a312b)
+### [Invoke-ADCGetNstimeout](configuration/ns/nstimeout/6dfaf246-30bf-421d-a731-22a13767c8e3)
 Configuration for timeout resource.
 
-### [Invoke-ADCGetNstimeout](ns/nstimeout/3e0021d2-40f2-4cfb-b3e5-d22f774b0e5c)
+### [Invoke-ADCUnsetNstimeout](configuration/ns/nstimeout/8a8b1263-5eb9-46ac-85da-2f96ba80e1cd)
 Configuration for timeout resource.
 
-### [Invoke-ADCUpdateNstimeout](ns/nstimeout/34b7dfce-3d0d-48d5-9d60-003eb24cb88a)
+### [Invoke-ADCUpdateNstimeout](configuration/ns/nstimeout/fbe3e8df-e932-45ef-8ee0-9321afb67012)
 Configuration for timeout resource.
 
-### [Invoke-ADCGetNstimer](ns/nstimer/e7598715-5dea-4774-9abf-4a2d6b020ff0)
+### [Invoke-ADCUnsetNstimer](configuration/ns/nstimer/07fc9f35-29b2-41e6-b99c-8948c1d42bd9)
 Configuration for Timer resource.
 
-### [Invoke-ADCAddNstimer](ns/nstimer/6dab4bdf-1ef1-4c34-b837-c78f606a501c)
+### [Invoke-ADCRenameNstimer](configuration/ns/nstimer/2ae35f37-cdcd-4cd3-8c0c-3feca545e119)
 Configuration for Timer resource.
 
-### [Invoke-ADCUnsetNstimer](ns/nstimer/a85c5266-c13b-42db-82e0-0fe453dfb867)
+### [Invoke-ADCGetNstimer](configuration/ns/nstimer/5896f6c5-cc88-4edf-bc25-649135b94488)
 Configuration for Timer resource.
 
-### [Invoke-ADCRenameNstimer](ns/nstimer/46b9b381-9202-4d90-a122-10d946006725)
+### [Invoke-ADCAddNstimer](configuration/ns/nstimer/9556e8db-1137-440c-9469-7a425bed4b5d)
 Configuration for Timer resource.
 
-### [Invoke-ADCDeleteNstimer](ns/nstimer/c49549c3-c030-4489-bd4d-babab0ca4ed5)
+### [Invoke-ADCDeleteNstimer](configuration/ns/nstimer/5d95ad75-d71a-4449-9504-3fb890dea0a3)
 Configuration for Timer resource.
 
-### [Invoke-ADCUpdateNstimer](ns/nstimer/949760f3-3ec4-4f5a-9a73-2c28e79d6f8f)
+### [Invoke-ADCUpdateNstimer](configuration/ns/nstimer/fb718c6d-37fa-4f24-9b78-d1ed969929cf)
 Configuration for Timer resource.
 
-### [Invoke-ADCAddNstimerautoscalepolicybinding](ns/nstimer_autoscalepolicy_binding/b4037026-89d7-4e5d-a72e-3d07d6c860d1)
+### [Invoke-ADCGetNstimerautoscalepolicybinding](configuration/ns/nstimer_autoscalepolicy_binding/d1a5300b-90a7-4006-91ce-1726cb241094)
 Binding object showing the autoscalepolicy that can be bound to nstimer.
 
-### [Invoke-ADCDeleteNstimerautoscalepolicybinding](ns/nstimer_autoscalepolicy_binding/1e60332b-6f77-4952-a658-fdf0445cfe1b)
+### [Invoke-ADCDeleteNstimerautoscalepolicybinding](configuration/ns/nstimer_autoscalepolicy_binding/02e7afd7-9852-4872-a18e-e96257d1784a)
 Binding object showing the autoscalepolicy that can be bound to nstimer.
 
-### [Invoke-ADCGetNstimerautoscalepolicybinding](ns/nstimer_autoscalepolicy_binding/52e052a4-1c0c-4368-901f-af647bd724de)
+### [Invoke-ADCAddNstimerautoscalepolicybinding](configuration/ns/nstimer_autoscalepolicy_binding/fb8700e3-beef-4832-b199-7cd4de3cfc30)
 Binding object showing the autoscalepolicy that can be bound to nstimer.
 
-### [Invoke-ADCGetNstimerbinding](ns/nstimer_binding/d600a8a2-e9b3-483c-9387-5399f7b6a772)
+### [Invoke-ADCGetNstimerbinding](configuration/ns/nstimer_binding/57bf59d5-aaa2-473d-83c3-654013f1124b)
 Binding object which returns the resources bound to nstimer.
 
-### [Invoke-ADCGetNstimezone](ns/nstimezone/1995149b-a8fc-423e-bbd6-637d3e518297)
+### [Invoke-ADCGetNstimezone](configuration/ns/nstimezone/c8e876ca-10a0-4625-b888-023ea7d5c191)
 Configuration for 0 resource.
 
-### [Invoke-ADCGetNstrafficdomainStats](ns/nstrafficdomain/c62d8e35-d6da-41c3-b6b5-f571c5cb9b10)
-Statistics for Traffic Domain resource.
-
-### [Invoke-ADCClearNstrafficdomain](ns/nstrafficdomain/cdfe3de0-ad49-48a3-bee1-7a01322fd0b9)
+### [Invoke-ADCEnableNstrafficdomain](configuration/ns/nstrafficdomain/37c49525-2b0a-4d31-89c4-0f4a70b0c42b)
 Configuration for Traffic Domain resource.
 
-### [Invoke-ADCDeleteNstrafficdomain](ns/nstrafficdomain/f27575e8-900f-438a-a9e9-6e1b9ec6ad2d)
+### [Invoke-ADCDisableNstrafficdomain](configuration/ns/nstrafficdomain/a3c8914b-fc3d-408d-9b10-a1fb06937bc1)
 Configuration for Traffic Domain resource.
 
-### [Invoke-ADCGetNstrafficdomain](ns/nstrafficdomain/1b32a082-822e-4f20-bac8-168ad51501ea)
+### [Invoke-ADCGetNstrafficdomain](configuration/ns/nstrafficdomain/f81880fd-9113-4408-a049-85c247ed27e6)
 Configuration for Traffic Domain resource.
 
-### [Invoke-ADCDisableNstrafficdomain](ns/nstrafficdomain/1f3a738e-19f4-4618-8923-0005f49d0a38)
+### [Invoke-ADCAddNstrafficdomain](configuration/ns/nstrafficdomain/c7e6f519-c234-44f9-a296-111a18486dbb)
 Configuration for Traffic Domain resource.
 
-### [Invoke-ADCEnableNstrafficdomain](ns/nstrafficdomain/a738c000-331b-498b-bc91-7d533eb8e3c7)
+### [Invoke-ADCDeleteNstrafficdomain](configuration/ns/nstrafficdomain/bd44ab8b-ca2b-4cdc-bbf5-3732df36260c)
 Configuration for Traffic Domain resource.
 
-### [Invoke-ADCAddNstrafficdomain](ns/nstrafficdomain/a98a5dc0-e722-443c-ac34-b0f8255e77ab)
+### [Invoke-ADCClearNstrafficdomain](configuration/ns/nstrafficdomain/db45efef-eadc-446b-91fa-f3ea6e125f67)
 Configuration for Traffic Domain resource.
 
-### [Invoke-ADCGetNstrafficdomainbinding](ns/nstrafficdomain_binding/6a67ce92-eb33-4271-bd3a-03f4f230d4f8)
+### [Invoke-ADCGetNstrafficdomainbinding](configuration/ns/nstrafficdomain_binding/357b98c1-0bdf-4a79-a092-62930a0f8f93)
 Binding object which returns the resources bound to nstrafficdomain.
 
-### [Invoke-ADCDeleteNstrafficdomainbridgegroupbinding](ns/nstrafficdomain_bridgegroup_binding/f9a582ba-8b1e-48db-826e-81cb5c853ef5)
+### [Invoke-ADCGetNstrafficdomainbridgegroupbinding](configuration/ns/nstrafficdomain_bridgegroup_binding/801dd8c3-5ded-450b-87a1-09330b08a2d8)
 Binding object showing the bridgegroup that can be bound to nstrafficdomain.
 
-### [Invoke-ADCAddNstrafficdomainbridgegroupbinding](ns/nstrafficdomain_bridgegroup_binding/87b8f28f-5231-49c0-af46-82fa83104b1f)
+### [Invoke-ADCDeleteNstrafficdomainbridgegroupbinding](configuration/ns/nstrafficdomain_bridgegroup_binding/bdb0e18a-c4be-4a44-8fa7-8e0d052ea844)
 Binding object showing the bridgegroup that can be bound to nstrafficdomain.
 
-### [Invoke-ADCGetNstrafficdomainbridgegroupbinding](ns/nstrafficdomain_bridgegroup_binding/808c2160-59df-41d9-866c-d5da5b27c5ad)
+### [Invoke-ADCAddNstrafficdomainbridgegroupbinding](configuration/ns/nstrafficdomain_bridgegroup_binding/ccc4a3ee-95aa-4d8d-99cf-05e38e9152ca)
 Binding object showing the bridgegroup that can be bound to nstrafficdomain.
 
-### [Invoke-ADCGetNstrafficdomainvlanbinding](ns/nstrafficdomain_vlan_binding/a3bf25a8-ffa3-4524-ac6b-30531e7455d3)
+### [Invoke-ADCGetNstrafficdomainvlanbinding](configuration/ns/nstrafficdomain_vlan_binding/3b12358f-d732-48ac-bc43-e4d0975c7ae6)
 Binding object showing the vlan that can be bound to nstrafficdomain.
 
-### [Invoke-ADCAddNstrafficdomainvlanbinding](ns/nstrafficdomain_vlan_binding/697667ec-2eb5-402f-8c3e-c5add62659e2)
+### [Invoke-ADCDeleteNstrafficdomainvlanbinding](configuration/ns/nstrafficdomain_vlan_binding/5036113d-46e0-4b16-a626-5599633d5a68)
 Binding object showing the vlan that can be bound to nstrafficdomain.
 
-### [Invoke-ADCDeleteNstrafficdomainvlanbinding](ns/nstrafficdomain_vlan_binding/3e4697b4-4c16-4935-bb4b-49a5fec94760)
+### [Invoke-ADCAddNstrafficdomainvlanbinding](configuration/ns/nstrafficdomain_vlan_binding/38f84286-e25b-4672-a9b9-44bddf4d5abc)
 Binding object showing the vlan that can be bound to nstrafficdomain.
 
-### [Invoke-ADCDeleteNstrafficdomainvxlanbinding](ns/nstrafficdomain_vxlan_binding/a3929952-853b-4364-9872-f51882933200)
+### [Invoke-ADCGetNstrafficdomainvxlanbinding](configuration/ns/nstrafficdomain_vxlan_binding/76f6795a-4eb3-4188-b9c4-e12b15e7b17a)
 Binding object showing the vxlan that can be bound to nstrafficdomain.
 
-### [Invoke-ADCGetNstrafficdomainvxlanbinding](ns/nstrafficdomain_vxlan_binding/abc8e999-077b-4cc5-9a79-880702c693c2)
+### [Invoke-ADCDeleteNstrafficdomainvxlanbinding](configuration/ns/nstrafficdomain_vxlan_binding/5962d33c-ef94-4d9f-9d10-d4a1abcdbbcc)
 Binding object showing the vxlan that can be bound to nstrafficdomain.
 
-### [Invoke-ADCAddNstrafficdomainvxlanbinding](ns/nstrafficdomain_vxlan_binding/e11349e4-e7d9-4eca-98c9-745e7f78b201)
+### [Invoke-ADCAddNstrafficdomainvxlanbinding](configuration/ns/nstrafficdomain_vxlan_binding/18e6f589-fbb2-48b2-88b0-105f34968b79)
 Binding object showing the vxlan that can be bound to nstrafficdomain.
 
-### [Invoke-ADCUpdateNsvariable](ns/nsvariable/47a0b7e2-2fa2-4340-8a00-ffa372b2989b)
+### [Invoke-ADCDeleteNsvariable](configuration/ns/nsvariable/f945ca9a-426c-4465-ac66-b439e932a153)
 Configuration for variable resource.
 
-### [Invoke-ADCUnsetNsvariable](ns/nsvariable/059842df-bcf4-4c5a-a90b-c818fb5ca5f2)
+### [Invoke-ADCGetNsvariable](configuration/ns/nsvariable/54003fbd-c3fe-4538-b06e-ab0ee13e3b89)
 Configuration for variable resource.
 
-### [Invoke-ADCGetNsvariable](ns/nsvariable/04369720-81bb-4c16-8311-9ae9e6d1d38d)
+### [Invoke-ADCUnsetNsvariable](configuration/ns/nsvariable/f37581a1-a76f-4757-9317-0d30caeb2465)
 Configuration for variable resource.
 
-### [Invoke-ADCDeleteNsvariable](ns/nsvariable/9209a8ed-d919-4e3b-accb-e3ef01d23ac5)
+### [Invoke-ADCAddNsvariable](configuration/ns/nsvariable/4cb7da30-72f5-4f60-a5b2-27edd94ffb4f)
 Configuration for variable resource.
 
-### [Invoke-ADCAddNsvariable](ns/nsvariable/a133c90d-ec29-4402-b2cf-77385590345a)
+### [Invoke-ADCUpdateNsvariable](configuration/ns/nsvariable/7a33a59b-84e9-44be-a6ba-93b3fed45aff)
 Configuration for variable resource.
 
-### [Invoke-ADCGetNsversion](ns/nsversion/8c9626c5-dbef-4213-af16-759a66f166d9)
+### [Invoke-ADCGetNsversion](configuration/ns/nsversion/dcab0902-b9ce-499a-817e-d916e73123e1)
 Configuration for version resource.
 
-### [Invoke-ADCUpdateNsvpxparam](ns/nsvpxparam/e6596817-ede0-4729-83ee-8e6a17dbbea5)
+### [Invoke-ADCGetNsvpxparam](configuration/ns/nsvpxparam/a620dbd1-8c87-491d-b321-43ff5b363f39)
 Configuration for "VPX" resource.
 
-### [Invoke-ADCUnsetNsvpxparam](ns/nsvpxparam/dcb6aa32-eef8-4731-99c5-67492bdef0d2)
+### [Invoke-ADCUnsetNsvpxparam](configuration/ns/nsvpxparam/f7cf8397-f609-44ed-9a2e-0c11ae0ec9b9)
 Configuration for "VPX" resource.
 
-### [Invoke-ADCGetNsvpxparam](ns/nsvpxparam/5ec396fa-1cc4-4fd0-817a-997c19c8079f)
+### [Invoke-ADCUpdateNsvpxparam](configuration/ns/nsvpxparam/500477f3-b692-48fa-8299-b65bda8df6f9)
 Configuration for "VPX" resource.
 
-### [Invoke-ADCGetNsweblogparam](ns/nsweblogparam/669bbbc4-69d5-4213-819d-2e2938e721e2)
+### [Invoke-ADCGetNsweblogparam](configuration/ns/nsweblogparam/448aba86-b449-4724-bbcd-83a74f3d5911)
 Configuration for Web log parameters resource.
 
-### [Invoke-ADCUnsetNsweblogparam](ns/nsweblogparam/b63fc900-6107-49ba-bddc-06cb7d5e0ec4)
+### [Invoke-ADCUnsetNsweblogparam](configuration/ns/nsweblogparam/d357d61c-41a4-46d7-9a51-277d481001c0)
 Configuration for Web log parameters resource.
 
-### [Invoke-ADCUpdateNsweblogparam](ns/nsweblogparam/0adf0a8c-1776-44da-9c1b-cfd56a66edf1)
+### [Invoke-ADCUpdateNsweblogparam](configuration/ns/nsweblogparam/a2fcb689-1c2c-41fd-826c-8d0a80d2d8d0)
 Configuration for Web log parameters resource.
 
-### [Invoke-ADCAddNsxmlnamespace](ns/nsxmlnamespace/cb1af8c7-ce4e-47f1-a3f7-fb824dfe73f3)
+### [Invoke-ADCUnsetNsxmlnamespace](configuration/ns/nsxmlnamespace/6662d6e7-aeb8-4656-9812-370a1e51aa53)
 Configuration for XML namespace resource.
 
-### [Invoke-ADCDeleteNsxmlnamespace](ns/nsxmlnamespace/8e5f3997-27bc-4320-b322-6e1e39399149)
+### [Invoke-ADCGetNsxmlnamespace](configuration/ns/nsxmlnamespace/4f9a4e81-db88-4bad-abfd-63bde3f08df8)
 Configuration for XML namespace resource.
 
-### [Invoke-ADCUnsetNsxmlnamespace](ns/nsxmlnamespace/f9389314-9eae-4c90-9cf8-f4b9d256634f)
+### [Invoke-ADCUpdateNsxmlnamespace](configuration/ns/nsxmlnamespace/c15ce84b-e936-4331-878b-8a9c9aae756f)
 Configuration for XML namespace resource.
 
-### [Invoke-ADCUpdateNsxmlnamespace](ns/nsxmlnamespace/47bfe8fc-a99e-44a5-aeec-80c14de34c6d)
+### [Invoke-ADCAddNsxmlnamespace](configuration/ns/nsxmlnamespace/b39fb764-a6fc-4739-84e2-518c809e4927)
 Configuration for XML namespace resource.
 
-### [Invoke-ADCGetNsxmlnamespace](ns/nsxmlnamespace/5f80ca75-590d-4db2-8393-e61841dd81ed)
+### [Invoke-ADCDeleteNsxmlnamespace](configuration/ns/nsxmlnamespace/0393d6c1-3114-45d5-98bf-aae393734776)
 Configuration for XML namespace resource.
 
-### [Invoke-ADCReboot](ns/reboot/96e4bfa2-14ea-4697-9e07-ae01245e396f)
+### [Invoke-ADCReboot](configuration/ns/reboot/03848c17-4099-4b56-8499-f259ead2195e)
 Configuration for 0 resource.
 
 

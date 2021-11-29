@@ -2,529 +2,517 @@
 ## Description
 Application Firewall configuration.
 
-### [Invoke-ADCGetAppfwStats](application-firewall/appfw/6e33bd94-cdc9-405a-bedc-51ab91cd53c5)
-Statistics for appfw.
-
-### [Invoke-ADCGetAppfwarchive](application-firewall/appfwarchive/2d6a019a-2072-442b-9796-441d48ea118f)
+### [Invoke-ADCImportAppfwarchive](configuration/application-firewall/appfwarchive/daaa4aca-5d88-490c-9d69-59ed8ae8d883)
 Configuration for archive resource.
 
-### [Invoke-ADCImportAppfwarchive](application-firewall/appfwarchive/f39dcb0b-6b2f-4ad0-9b57-5499e58235e7)
+### [Invoke-ADCGetAppfwarchive](configuration/application-firewall/appfwarchive/847b93c3-a1e8-47c8-8b2b-57d95bdd3ef7)
 Configuration for archive resource.
 
-### [Invoke-ADCDeleteAppfwarchive](application-firewall/appfwarchive/f7517ec5-52d6-45d9-bca9-8e68793ace7e)
+### [Invoke-ADCDeleteAppfwarchive](configuration/application-firewall/appfwarchive/6df44096-6a08-4ef0-8994-b246997861ea)
 Configuration for archive resource.
 
-### [Invoke-ADCExportAppfwarchive](application-firewall/appfwarchive/394ced42-a05b-48b4-b981-f0d8ca1d7ec4)
+### [Invoke-ADCExportAppfwarchive](configuration/application-firewall/appfwarchive/92f42d4f-8b3e-4dd5-b690-e0c4df62242d)
 Configuration for archive resource.
 
-### [Invoke-ADCAddAppfwconfidfield](application-firewall/appfwconfidfield/bcdc9f3f-cb0c-491c-94df-4277a89a868d)
+### [Invoke-ADCAddAppfwconfidfield](configuration/application-firewall/appfwconfidfield/a7354e1a-ade8-4a35-94fe-b438ec1e64cf)
 Configuration for configured confidential form fields resource.
 
-### [Invoke-ADCGetAppfwconfidfield](application-firewall/appfwconfidfield/b666a2e5-390c-42a7-9a30-0a12cafa231f)
+### [Invoke-ADCGetAppfwconfidfield](configuration/application-firewall/appfwconfidfield/41b7f13a-734d-472a-8050-7bdf2db963cf)
 Configuration for configured confidential form fields resource.
 
-### [Invoke-ADCUnsetAppfwconfidfield](application-firewall/appfwconfidfield/9eaf1678-af9e-459f-970b-393d90470aea)
+### [Invoke-ADCUpdateAppfwconfidfield](configuration/application-firewall/appfwconfidfield/08fd5e60-778b-4f40-8af3-11d483944714)
 Configuration for configured confidential form fields resource.
 
-### [Invoke-ADCDeleteAppfwconfidfield](application-firewall/appfwconfidfield/8dae0760-99da-4de5-9fa3-18416b3c8498)
+### [Invoke-ADCUnsetAppfwconfidfield](configuration/application-firewall/appfwconfidfield/fddca594-6396-4a17-80a1-44d7d3eb9b55)
 Configuration for configured confidential form fields resource.
 
-### [Invoke-ADCUpdateAppfwconfidfield](application-firewall/appfwconfidfield/2140dec6-a121-4144-bc5d-ece8e28755af)
+### [Invoke-ADCDeleteAppfwconfidfield](configuration/application-firewall/appfwconfidfield/2517e8a0-20ff-43f0-b116-198beb80b5e9)
 Configuration for configured confidential form fields resource.
 
-### [Invoke-ADCExportAppfwcustomsettings](application-firewall/appfwcustomsettings/72d316bb-c433-4b2c-a0f3-d8578947d269)
+### [Invoke-ADCExportAppfwcustomsettings](configuration/application-firewall/appfwcustomsettings/09e74278-6da0-4e88-897c-5ebf8ba0f0ea)
 Configuration for application firewall custom settings XML configuration resource.
 
-### [Invoke-ADCGetAppfwfieldtype](application-firewall/appfwfieldtype/8d721686-7840-4c04-b6f0-c76bca7466fe)
+### [Invoke-ADCDeleteAppfwfieldtype](configuration/application-firewall/appfwfieldtype/00a4576b-4a18-4731-ab5a-ac264979276d)
 Configuration for application firewall form field type resource.
 
-### [Invoke-ADCDeleteAppfwfieldtype](application-firewall/appfwfieldtype/93e0d552-177f-4010-a311-31d16e377420)
+### [Invoke-ADCGetAppfwfieldtype](configuration/application-firewall/appfwfieldtype/402d4d24-232d-488c-a888-ed4bf50eb58e)
 Configuration for application firewall form field type resource.
 
-### [Invoke-ADCUpdateAppfwfieldtype](application-firewall/appfwfieldtype/fc54e17b-ba13-44a3-9e58-88653b01d593)
+### [Invoke-ADCUpdateAppfwfieldtype](configuration/application-firewall/appfwfieldtype/2eb364c2-fd54-4942-8c87-504d3963a0d8)
 Configuration for application firewall form field type resource.
 
-### [Invoke-ADCAddAppfwfieldtype](application-firewall/appfwfieldtype/0570e0e0-1432-47a1-bd8d-0ab6876a71a1)
+### [Invoke-ADCAddAppfwfieldtype](configuration/application-firewall/appfwfieldtype/ba122137-4a8a-4895-a8b7-ab45a4ea39c0)
 Configuration for application firewall form field type resource.
 
-### [Invoke-ADCGetAppfwglobalappfwpolicybinding](application-firewall/appfwglobal_appfwpolicy_binding/fd3b5d40-a0da-4883-b206-f58f7564d019)
+### [Invoke-ADCGetAppfwglobalappfwpolicybinding](configuration/application-firewall/appfwglobal_appfwpolicy_binding/463ba578-d6bd-4822-819c-7c0ec5408809)
 Binding object showing the appfwpolicy that can be bound to appfwglobal.
 
-### [Invoke-ADCAddAppfwglobalappfwpolicybinding](application-firewall/appfwglobal_appfwpolicy_binding/80ea928a-5423-4e92-9f80-d5031110fdca)
+### [Invoke-ADCDeleteAppfwglobalappfwpolicybinding](configuration/application-firewall/appfwglobal_appfwpolicy_binding/7b11d3f5-434e-4ca0-9920-0e83d620434e)
 Binding object showing the appfwpolicy that can be bound to appfwglobal.
 
-### [Invoke-ADCDeleteAppfwglobalappfwpolicybinding](application-firewall/appfwglobal_appfwpolicy_binding/35aa711f-519d-4163-9453-a5eefbae4cbf)
+### [Invoke-ADCAddAppfwglobalappfwpolicybinding](configuration/application-firewall/appfwglobal_appfwpolicy_binding/34a6ba24-833c-4d48-863e-4f404303ab5c)
 Binding object showing the appfwpolicy that can be bound to appfwglobal.
 
-### [Invoke-ADCGetAppfwglobalauditnslogpolicybinding](application-firewall/appfwglobal_auditnslogpolicy_binding/1810787b-db00-46e4-abc9-5ad1eff3f7d8)
+### [Invoke-ADCGetAppfwglobalauditnslogpolicybinding](configuration/application-firewall/appfwglobal_auditnslogpolicy_binding/36859b1d-dbdd-46b7-b4f9-6f6f77dad5ec)
 Binding object showing the auditnslogpolicy that can be bound to appfwglobal.
 
-### [Invoke-ADCAddAppfwglobalauditnslogpolicybinding](application-firewall/appfwglobal_auditnslogpolicy_binding/fd4b9b79-5548-4a2f-8e22-3db9c6da1890)
+### [Invoke-ADCDeleteAppfwglobalauditnslogpolicybinding](configuration/application-firewall/appfwglobal_auditnslogpolicy_binding/53f44b80-eceb-425e-b548-6f8a24b9329b)
 Binding object showing the auditnslogpolicy that can be bound to appfwglobal.
 
-### [Invoke-ADCDeleteAppfwglobalauditnslogpolicybinding](application-firewall/appfwglobal_auditnslogpolicy_binding/72e9f6e6-9227-4e64-b0d6-5637d619ddcd)
+### [Invoke-ADCAddAppfwglobalauditnslogpolicybinding](configuration/application-firewall/appfwglobal_auditnslogpolicy_binding/535a8169-e485-4203-8e69-8eec77d3e6a9)
 Binding object showing the auditnslogpolicy that can be bound to appfwglobal.
 
-### [Invoke-ADCGetAppfwglobalauditsyslogpolicybinding](application-firewall/appfwglobal_auditsyslogpolicy_binding/b5e0b437-cffc-4012-8f10-7d7452b82ec1)
+### [Invoke-ADCGetAppfwglobalauditsyslogpolicybinding](configuration/application-firewall/appfwglobal_auditsyslogpolicy_binding/1369bc10-0224-4c2b-ba8e-b9f94738bd29)
 Binding object showing the auditsyslogpolicy that can be bound to appfwglobal.
 
-### [Invoke-ADCAddAppfwglobalauditsyslogpolicybinding](application-firewall/appfwglobal_auditsyslogpolicy_binding/3985444e-df29-40fd-8893-cc11c7a4625e)
+### [Invoke-ADCDeleteAppfwglobalauditsyslogpolicybinding](configuration/application-firewall/appfwglobal_auditsyslogpolicy_binding/b92c1ab4-6f7e-4771-b673-d1adff2b7e27)
 Binding object showing the auditsyslogpolicy that can be bound to appfwglobal.
 
-### [Invoke-ADCDeleteAppfwglobalauditsyslogpolicybinding](application-firewall/appfwglobal_auditsyslogpolicy_binding/c81d5eff-71eb-49fe-acea-6ca701ac93b8)
+### [Invoke-ADCAddAppfwglobalauditsyslogpolicybinding](configuration/application-firewall/appfwglobal_auditsyslogpolicy_binding/09b5bffc-7528-45cb-8192-fa3a376fc923)
 Binding object showing the auditsyslogpolicy that can be bound to appfwglobal.
 
-### [Invoke-ADCGetAppfwglobalbinding](application-firewall/appfwglobal_binding/ba10e8f3-adaa-43aa-9f30-85d30fc659dc)
+### [Invoke-ADCGetAppfwglobalbinding](configuration/application-firewall/appfwglobal_binding/76958aac-28b6-4616-a7d6-4a5a0e78570a)
 Binding object which returns the resources bound to appfwglobal.
 
-### [Invoke-ADCGetAppfwhtmlerrorpage](application-firewall/appfwhtmlerrorpage/050eb1b5-975c-4379-8250-c8e730774f0d)
+### [Invoke-ADCDeleteAppfwhtmlerrorpage](configuration/application-firewall/appfwhtmlerrorpage/0570f0b7-8718-425c-b5b5-9b2bced4cf8f)
 Configuration for HTML error page resource.
 
-### [Invoke-ADCDeleteAppfwhtmlerrorpage](application-firewall/appfwhtmlerrorpage/23784990-4f9b-4766-869c-d6435424d959)
+### [Invoke-ADCGetAppfwhtmlerrorpage](configuration/application-firewall/appfwhtmlerrorpage/7a76e844-710a-46f6-b66a-3589ae97c01d)
 Configuration for HTML error page resource.
 
-### [Invoke-ADCImportAppfwhtmlerrorpage](application-firewall/appfwhtmlerrorpage/849b7a83-fb6c-4eb5-b6a1-810499a6c57c)
+### [Invoke-ADCImportAppfwhtmlerrorpage](configuration/application-firewall/appfwhtmlerrorpage/6c4ec1f8-a76e-482c-9f47-b8da40c9e5d4)
 Configuration for HTML error page resource.
 
-### [Invoke-ADCChangeAppfwhtmlerrorpage](application-firewall/appfwhtmlerrorpage/047134fe-bf62-4f86-9792-61b95ba45c87)
+### [Invoke-ADCChangeAppfwhtmlerrorpage](configuration/application-firewall/appfwhtmlerrorpage/0bdfc1f7-89fe-4edb-b03d-7bdbd1e7a65a)
 Configuration for HTML error page resource.
 
-### [Invoke-ADCGetAppfwjsoncontenttype](application-firewall/appfwjsoncontenttype/9df26d7a-e83b-47f5-812d-854ac368409a)
+### [Invoke-ADCGetAppfwjsoncontenttype](configuration/application-firewall/appfwjsoncontenttype/57e1492d-dddd-455d-b391-a26e38f4d80b)
 Configuration for JSON content type resource.
 
-### [Invoke-ADCDeleteAppfwjsoncontenttype](application-firewall/appfwjsoncontenttype/3bf3cbf5-33f5-4eea-b8bc-ec02bb49e317)
+### [Invoke-ADCAddAppfwjsoncontenttype](configuration/application-firewall/appfwjsoncontenttype/23efd99d-2be8-4e7e-9906-e372347feb0c)
 Configuration for JSON content type resource.
 
-### [Invoke-ADCAddAppfwjsoncontenttype](application-firewall/appfwjsoncontenttype/b4c408b7-af8c-410d-a236-31676405c924)
+### [Invoke-ADCDeleteAppfwjsoncontenttype](configuration/application-firewall/appfwjsoncontenttype/9f473478-d255-452e-8b3c-6914c6ea5c3d)
 Configuration for JSON content type resource.
 
-### [Invoke-ADCGetAppfwjsonerrorpage](application-firewall/appfwjsonerrorpage/a1986204-67e3-4c4e-9f79-00a1ff7090ba)
+### [Invoke-ADCDeleteAppfwjsonerrorpage](configuration/application-firewall/appfwjsonerrorpage/e0f2baee-4e74-49cc-b458-71fd1d35e262)
 Configuration for JSON error page resource.
 
-### [Invoke-ADCDeleteAppfwjsonerrorpage](application-firewall/appfwjsonerrorpage/1434cd3b-f6ed-4178-b554-d358d239ca9e)
+### [Invoke-ADCGetAppfwjsonerrorpage](configuration/application-firewall/appfwjsonerrorpage/5d1050b1-b06d-4baf-9364-bc992e22b429)
 Configuration for JSON error page resource.
 
-### [Invoke-ADCImportAppfwjsonerrorpage](application-firewall/appfwjsonerrorpage/04018b04-7f6e-48d2-9717-959b46349537)
+### [Invoke-ADCImportAppfwjsonerrorpage](configuration/application-firewall/appfwjsonerrorpage/c3128475-ecfa-4349-8532-f55f2a501ee1)
 Configuration for JSON error page resource.
 
-### [Invoke-ADCChangeAppfwjsonerrorpage](application-firewall/appfwjsonerrorpage/740e1eca-b1ef-4101-b03d-89c4bbc4afd2)
+### [Invoke-ADCChangeAppfwjsonerrorpage](configuration/application-firewall/appfwjsonerrorpage/c5a9ad62-42f8-4563-af5d-f9038b66afca)
 Configuration for JSON error page resource.
 
-### [Invoke-ADCGetAppfwlearningdata](application-firewall/appfwlearningdata/c8436bf3-0ab5-4367-91bc-43df0826f73f)
+### [Invoke-ADCDeleteAppfwlearningdata](configuration/application-firewall/appfwlearningdata/ce582dd9-fcf7-4fc4-bed7-998d14b05cb2)
 Configuration for learning data resource.
 
-### [Invoke-ADCDeleteAppfwlearningdata](application-firewall/appfwlearningdata/45fcda4a-84fb-4791-abd4-b5bcf9d457ad)
+### [Invoke-ADCGetAppfwlearningdata](configuration/application-firewall/appfwlearningdata/69d07650-b307-41ed-9059-de9ea9e8583b)
 Configuration for learning data resource.
 
-### [Invoke-ADCResetAppfwlearningdata](application-firewall/appfwlearningdata/046d4403-ccf0-44c8-8618-3ce61109b395)
+### [Invoke-ADCResetAppfwlearningdata](configuration/application-firewall/appfwlearningdata/332856c6-fdd0-4650-8bba-687a1811dc89)
 Configuration for learning data resource.
 
-### [Invoke-ADCExportAppfwlearningdata](application-firewall/appfwlearningdata/accf9850-3f79-42b1-8290-cf6da5f43fb0)
+### [Invoke-ADCExportAppfwlearningdata](configuration/application-firewall/appfwlearningdata/0667b831-8da4-45dd-9b95-7325c4419c51)
 Configuration for learning data resource.
 
-### [Invoke-ADCGetAppfwlearningsettings](application-firewall/appfwlearningsettings/f0467a4c-6a26-4f6b-b135-6ae3858df486)
+### [Invoke-ADCGetAppfwlearningsettings](configuration/application-firewall/appfwlearningsettings/21dbb3b6-1ce5-477d-b52d-21ee163db563)
 Configuration for learning settings resource.
 
-### [Invoke-ADCUnsetAppfwlearningsettings](application-firewall/appfwlearningsettings/67488374-2c31-435e-854b-d250589eab4e)
+### [Invoke-ADCUpdateAppfwlearningsettings](configuration/application-firewall/appfwlearningsettings/b681f79d-eab8-4fca-97f8-5064f6b0c4fd)
 Configuration for learning settings resource.
 
-### [Invoke-ADCUpdateAppfwlearningsettings](application-firewall/appfwlearningsettings/71cc2164-e90e-4d4e-9081-80ab1b034876)
+### [Invoke-ADCUnsetAppfwlearningsettings](configuration/application-firewall/appfwlearningsettings/a17556eb-d897-483d-90c8-619a39852b34)
 Configuration for learning settings resource.
 
-### [Invoke-ADCGetAppfwmultipartformcontenttype](application-firewall/appfwmultipartformcontenttype/102eea99-23ca-486a-ad7c-0312470e7c56)
+### [Invoke-ADCGetAppfwmultipartformcontenttype](configuration/application-firewall/appfwmultipartformcontenttype/34670d45-eeab-434c-a82a-357bd27c04a4)
 Configuration for Multipart form content type resource.
 
-### [Invoke-ADCDeleteAppfwmultipartformcontenttype](application-firewall/appfwmultipartformcontenttype/ef978adf-3da1-4f60-99e6-3279d5280a24)
+### [Invoke-ADCAddAppfwmultipartformcontenttype](configuration/application-firewall/appfwmultipartformcontenttype/1948f413-4133-4034-8b1c-ac83f6ca08a6)
 Configuration for Multipart form content type resource.
 
-### [Invoke-ADCAddAppfwmultipartformcontenttype](application-firewall/appfwmultipartformcontenttype/8fbf63d3-4c40-4eb7-8401-bfdd545042cc)
+### [Invoke-ADCDeleteAppfwmultipartformcontenttype](configuration/application-firewall/appfwmultipartformcontenttype/1b5d16d0-af7b-46c7-bf7f-4ddb46e64006)
 Configuration for Multipart form content type resource.
 
-### [Invoke-ADCAddAppfwpolicy](application-firewall/appfwpolicy/4963a927-d902-4d98-bf8d-278ef92e3f22)
+### [Invoke-ADCUpdateAppfwpolicy](configuration/application-firewall/appfwpolicy/c150bf6e-fb93-4f70-9dd1-008c0bf990d0)
 Configuration for application firewall policy resource.
 
-### [Invoke-ADCGetAppfwpolicy](application-firewall/appfwpolicy/0d68f826-359e-4957-acbb-b178dc75faa9)
+### [Invoke-ADCAddAppfwpolicy](configuration/application-firewall/appfwpolicy/9be49670-d27f-4e04-a868-c25bca7d596c)
 Configuration for application firewall policy resource.
 
-### [Invoke-ADCGetAppfwpolicyStats](application-firewall/appfwpolicy/1e3bdfd7-31dc-4513-b217-5cd4fb143b1b)
-Statistics for application firewall policy resource.
-
-### [Invoke-ADCUnsetAppfwpolicy](application-firewall/appfwpolicy/e0cd2c52-c476-460d-9003-9955aefb98cc)
+### [Invoke-ADCGetAppfwpolicy](configuration/application-firewall/appfwpolicy/0e3a9225-02d9-4311-a637-37c1da48405f)
 Configuration for application firewall policy resource.
 
-### [Invoke-ADCRenameAppfwpolicy](application-firewall/appfwpolicy/d0ab3ed2-4db2-4ab3-9a66-83c58ce34667)
+### [Invoke-ADCRenameAppfwpolicy](configuration/application-firewall/appfwpolicy/3b272790-e8b0-486e-8471-13a97f0228cb)
 Configuration for application firewall policy resource.
 
-### [Invoke-ADCUpdateAppfwpolicy](application-firewall/appfwpolicy/eabb071e-28bf-455d-99a9-bface7932651)
+### [Invoke-ADCUnsetAppfwpolicy](configuration/application-firewall/appfwpolicy/4d8e2390-cd4c-4d0f-863a-5c3e468d98fc)
 Configuration for application firewall policy resource.
 
-### [Invoke-ADCDeleteAppfwpolicy](application-firewall/appfwpolicy/20c7b39a-5390-44d6-a8fc-93f78ecb0caa)
+### [Invoke-ADCDeleteAppfwpolicy](configuration/application-firewall/appfwpolicy/430cf28c-7594-474b-ba91-14142b907013)
 Configuration for application firewall policy resource.
 
-### [Invoke-ADCGetAppfwpolicyappfwglobalbinding](application-firewall/appfwpolicy_appfwglobal_binding/dbfa188c-d62f-47e0-aad4-4022df532400)
+### [Invoke-ADCGetAppfwpolicyappfwglobalbinding](configuration/application-firewall/appfwpolicy_appfwglobal_binding/0df008ab-696e-4eb0-bf42-830b378aad99)
 Binding object showing the appfwglobal that can be bound to appfwpolicy.
 
-### [Invoke-ADCGetAppfwpolicyappfwpolicylabelbinding](application-firewall/appfwpolicy_appfwpolicylabel_binding/538f94bb-3d0b-4ee4-94c9-8235ce478939)
+### [Invoke-ADCGetAppfwpolicyappfwpolicylabelbinding](configuration/application-firewall/appfwpolicy_appfwpolicylabel_binding/cd5ccc7d-5b7d-46d9-8355-7a4228d0f473)
 Binding object showing the appfwpolicylabel that can be bound to appfwpolicy.
 
-### [Invoke-ADCGetAppfwpolicybinding](application-firewall/appfwpolicy_binding/443120c3-4d51-4277-bc6f-14904b7eb949)
+### [Invoke-ADCGetAppfwpolicybinding](configuration/application-firewall/appfwpolicy_binding/279cb712-cbf9-4eea-bdb6-9a2882883c9f)
 Binding object which returns the resources bound to appfwpolicy.
 
-### [Invoke-ADCGetAppfwpolicycsvserverbinding](application-firewall/appfwpolicy_csvserver_binding/38111627-23c8-48e7-855b-5c667ff66383)
+### [Invoke-ADCGetAppfwpolicycsvserverbinding](configuration/application-firewall/appfwpolicy_csvserver_binding/5a21c20d-9a42-4e2e-b32d-fa4496cfab8f)
 Binding object showing the csvserver that can be bound to appfwpolicy.
 
-### [Invoke-ADCGetAppfwpolicylbvserverbinding](application-firewall/appfwpolicy_lbvserver_binding/6a3280a1-a991-4aa3-b324-db9bb69eb104)
+### [Invoke-ADCGetAppfwpolicylbvserverbinding](configuration/application-firewall/appfwpolicy_lbvserver_binding/f1c5d5f7-3ad8-46a7-86d6-c367c8851c5f)
 Binding object showing the lbvserver that can be bound to appfwpolicy.
 
-### [Invoke-ADCGetAppfwpolicylabelStats](application-firewall/appfwpolicylabel/60f44b4e-4277-41a6-ad3d-11cde0f88b34)
-Statistics for application firewall policy label resource.
-
-### [Invoke-ADCDeleteAppfwpolicylabel](application-firewall/appfwpolicylabel/82dd9e80-d954-47b1-917f-e0e3adb731b3)
+### [Invoke-ADCDeleteAppfwpolicylabel](configuration/application-firewall/appfwpolicylabel/5ca8ec3a-9c9b-43d5-9fcb-f7f048743a9c)
 Configuration for application firewall policy label resource.
 
-### [Invoke-ADCRenameAppfwpolicylabel](application-firewall/appfwpolicylabel/0d149ee3-8402-431c-8c45-3331d8d5dbbb)
+### [Invoke-ADCAddAppfwpolicylabel](configuration/application-firewall/appfwpolicylabel/baa523fc-269b-4c09-8cab-01af2048583a)
 Configuration for application firewall policy label resource.
 
-### [Invoke-ADCAddAppfwpolicylabel](application-firewall/appfwpolicylabel/ebb40844-eda7-4f7e-b005-16d341c88b2b)
+### [Invoke-ADCGetAppfwpolicylabel](configuration/application-firewall/appfwpolicylabel/591d1ba4-9d12-4d88-a631-86c6f8618aeb)
 Configuration for application firewall policy label resource.
 
-### [Invoke-ADCGetAppfwpolicylabel](application-firewall/appfwpolicylabel/b729eec9-86ea-47ef-a546-7939b97c807e)
+### [Invoke-ADCRenameAppfwpolicylabel](configuration/application-firewall/appfwpolicylabel/918ebc35-2e3d-4a64-8e16-15149c0c420e)
 Configuration for application firewall policy label resource.
 
-### [Invoke-ADCDeleteAppfwpolicylabelappfwpolicybinding](application-firewall/appfwpolicylabel_appfwpolicy_binding/3ac040e9-fae1-4512-9c8d-16e4d80b0f4e)
+### [Invoke-ADCDeleteAppfwpolicylabelappfwpolicybinding](configuration/application-firewall/appfwpolicylabel_appfwpolicy_binding/294c03cf-a3d8-4f5b-9922-a85540cb63bb)
 Binding object showing the appfwpolicy that can be bound to appfwpolicylabel.
 
-### [Invoke-ADCGetAppfwpolicylabelappfwpolicybinding](application-firewall/appfwpolicylabel_appfwpolicy_binding/79c146a0-a9e2-4ad1-bf16-45fd27c6c111)
+### [Invoke-ADCGetAppfwpolicylabelappfwpolicybinding](configuration/application-firewall/appfwpolicylabel_appfwpolicy_binding/3e504cfe-eef0-403a-abb0-51a66946b6e8)
 Binding object showing the appfwpolicy that can be bound to appfwpolicylabel.
 
-### [Invoke-ADCAddAppfwpolicylabelappfwpolicybinding](application-firewall/appfwpolicylabel_appfwpolicy_binding/6ff99f6d-ee17-4d2c-b9c6-b8a531a7ebb6)
+### [Invoke-ADCAddAppfwpolicylabelappfwpolicybinding](configuration/application-firewall/appfwpolicylabel_appfwpolicy_binding/0c282210-fc9a-44d8-99b4-d5d2fc7e4dae)
 Binding object showing the appfwpolicy that can be bound to appfwpolicylabel.
 
-### [Invoke-ADCGetAppfwpolicylabelbinding](application-firewall/appfwpolicylabel_binding/5d914c60-0a92-4e73-b1d8-598f40401204)
+### [Invoke-ADCGetAppfwpolicylabelbinding](configuration/application-firewall/appfwpolicylabel_binding/0dac4737-86fc-43af-8369-c28ed1de99df)
 Binding object which returns the resources bound to appfwpolicylabel.
 
-### [Invoke-ADCGetAppfwpolicylabelpolicybindingbinding](application-firewall/appfwpolicylabel_policybinding_binding/0e5aab14-0210-4998-ba0d-d205984b233f)
+### [Invoke-ADCGetAppfwpolicylabelpolicybindingbinding](configuration/application-firewall/appfwpolicylabel_policybinding_binding/a09074d9-6122-429b-9e61-9f577d21da51)
 Binding object showing the policybinding that can be bound to appfwpolicylabel.
 
-### [Invoke-ADCGetAppfwprofile](application-firewall/appfwprofile/b0b7ef40-5a12-4571-b3a5-a825933b2fdf)
+### [Invoke-ADCUpdateAppfwprofile](configuration/application-firewall/appfwprofile/7ccf3ec1-027b-4c46-b2f4-726e310a1106)
 Configuration for application firewall profile resource.
 
-### [Invoke-ADCGetAppfwprofileStats](application-firewall/appfwprofile/dae27cd6-c37a-4ea9-bfa2-3431cf737900)
-Statistics for application firewall profile resource.
-
-### [Invoke-ADCDeleteAppfwprofile](application-firewall/appfwprofile/dfade7bc-9b4c-4bee-96f3-e4d33864aac0)
+### [Invoke-ADCAddAppfwprofile](configuration/application-firewall/appfwprofile/93b7791f-390a-4b3b-907a-e5bd38ffa13f)
 Configuration for application firewall profile resource.
 
-### [Invoke-ADCUpdateAppfwprofile](application-firewall/appfwprofile/ed9c63e0-5cfb-46a7-b762-b41c86e7925f)
+### [Invoke-ADCGetAppfwprofile](configuration/application-firewall/appfwprofile/7f8eb6cf-98f7-4d54-8c35-c4ddb7105ecf)
 Configuration for application firewall profile resource.
 
-### [Invoke-ADCRestoreAppfwprofile](application-firewall/appfwprofile/39daa423-0450-47f2-b462-cb63cc31de1d)
+### [Invoke-ADCRestoreAppfwprofile](configuration/application-firewall/appfwprofile/9776dcc9-2a51-45c9-9e08-cbccb5d23214)
 Configuration for application firewall profile resource.
 
-### [Invoke-ADCUnsetAppfwprofile](application-firewall/appfwprofile/4baf3d6f-9b81-4507-b7e7-f166985ea0da)
+### [Invoke-ADCUnsetAppfwprofile](configuration/application-firewall/appfwprofile/73c4a5f0-ff26-40cf-9314-53b0a1ef0f0b)
 Configuration for application firewall profile resource.
 
-### [Invoke-ADCAddAppfwprofile](application-firewall/appfwprofile/538eb6ac-8011-46fb-8fb5-437ef032317b)
+### [Invoke-ADCDeleteAppfwprofile](configuration/application-firewall/appfwprofile/5d42ca89-797b-4e9f-bd1a-54e87d0c4702)
 Configuration for application firewall profile resource.
 
-### [Invoke-ADCGetAppfwprofilebinding](application-firewall/appfwprofile_binding/94a40da2-eb57-43c2-bb2c-374766043107)
+### [Invoke-ADCGetAppfwprofilebinding](configuration/application-firewall/appfwprofile_binding/e91edbf0-c92c-4593-87b4-a472c7d0e997)
 Binding object which returns the resources bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilecmdinjectionbinding](application-firewall/appfwprofile_cmdinjection_binding/0b859ddd-f6f9-4e6d-b26a-582b134b037a)
+### [Invoke-ADCGetAppfwprofilecmdinjectionbinding](configuration/application-firewall/appfwprofile_cmdinjection_binding/83671404-b327-4a7a-89fc-05ed801b6d12)
 Binding object showing the cmdinjection that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilecmdinjectionbinding](application-firewall/appfwprofile_cmdinjection_binding/fcb930fa-090f-4a1f-b358-e8c13abd1874)
+### [Invoke-ADCDeleteAppfwprofilecmdinjectionbinding](configuration/application-firewall/appfwprofile_cmdinjection_binding/e596c3a8-2aec-4631-bd3a-fc44db6a4780)
 Binding object showing the cmdinjection that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilecmdinjectionbinding](application-firewall/appfwprofile_cmdinjection_binding/254cbedd-86b9-477d-a562-b2ab96885dc5)
+### [Invoke-ADCAddAppfwprofilecmdinjectionbinding](configuration/application-firewall/appfwprofile_cmdinjection_binding/7ba1da0c-3c4c-4bfa-8aa2-f1b8e83f0759)
 Binding object showing the cmdinjection that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilecontenttypebinding](application-firewall/appfwprofile_contenttype_binding/bb2e4bd3-02b1-4bf3-ab7c-db9a35cf89f6)
+### [Invoke-ADCGetAppfwprofilecontenttypebinding](configuration/application-firewall/appfwprofile_contenttype_binding/2071fb17-b3c1-4cf8-81bf-2915dbcc66e6)
 Binding object showing the contenttype that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilecontenttypebinding](application-firewall/appfwprofile_contenttype_binding/399befd9-99af-4873-83c8-698492fd1771)
+### [Invoke-ADCDeleteAppfwprofilecontenttypebinding](configuration/application-firewall/appfwprofile_contenttype_binding/80970240-3f3b-4d9e-8b3b-056502a94df9)
 Binding object showing the contenttype that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilecontenttypebinding](application-firewall/appfwprofile_contenttype_binding/3b4e3701-405d-4acc-b046-def16651610c)
+### [Invoke-ADCAddAppfwprofilecontenttypebinding](configuration/application-firewall/appfwprofile_contenttype_binding/6e54cadb-5a6f-41b4-a906-33f7a77a9477)
 Binding object showing the contenttype that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilecookieconsistencybinding](application-firewall/appfwprofile_cookieconsistency_binding/a2824691-abb9-4a86-94b9-af655266443d)
+### [Invoke-ADCGetAppfwprofilecookieconsistencybinding](configuration/application-firewall/appfwprofile_cookieconsistency_binding/bc91833c-5c90-4d53-9615-575b0f157795)
 Binding object showing the cookieconsistency that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilecookieconsistencybinding](application-firewall/appfwprofile_cookieconsistency_binding/3ba78513-3a2b-41a2-9eaf-b074609b973d)
+### [Invoke-ADCDeleteAppfwprofilecookieconsistencybinding](configuration/application-firewall/appfwprofile_cookieconsistency_binding/8ba05aa6-d0a7-4954-b564-3dc294083c39)
 Binding object showing the cookieconsistency that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilecookieconsistencybinding](application-firewall/appfwprofile_cookieconsistency_binding/8497faa3-9350-4928-8eea-46d46b597349)
+### [Invoke-ADCAddAppfwprofilecookieconsistencybinding](configuration/application-firewall/appfwprofile_cookieconsistency_binding/79900ed4-381d-4104-b65b-142ddd0ef64c)
 Binding object showing the cookieconsistency that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilecreditcardnumberbinding](application-firewall/appfwprofile_creditcardnumber_binding/b776d0a6-1943-4df7-aedb-36554936d5c7)
+### [Invoke-ADCGetAppfwprofilecreditcardnumberbinding](configuration/application-firewall/appfwprofile_creditcardnumber_binding/dbf35ede-96e6-4ce1-a805-783fab3f96c3)
 Binding object showing the creditcardnumber that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilecreditcardnumberbinding](application-firewall/appfwprofile_creditcardnumber_binding/280e913c-5082-486b-b71c-10bc4a039cf1)
+### [Invoke-ADCDeleteAppfwprofilecreditcardnumberbinding](configuration/application-firewall/appfwprofile_creditcardnumber_binding/86baa2f8-23ec-4220-802c-f6a393f5558d)
 Binding object showing the creditcardnumber that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilecreditcardnumberbinding](application-firewall/appfwprofile_creditcardnumber_binding/1faafdce-1232-45eb-a827-25100e1aa7c5)
+### [Invoke-ADCAddAppfwprofilecreditcardnumberbinding](configuration/application-firewall/appfwprofile_creditcardnumber_binding/5edcc35b-998f-40dc-94b8-3d1d55814bb2)
 Binding object showing the creditcardnumber that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilecrosssitescriptingbinding](application-firewall/appfwprofile_crosssitescripting_binding/f232aa47-2198-4157-9f00-d9264129a191)
+### [Invoke-ADCGetAppfwprofilecrosssitescriptingbinding](configuration/application-firewall/appfwprofile_crosssitescripting_binding/880f9c48-606a-428a-9499-dd39c1fc1760)
 Binding object showing the crosssitescripting that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilecrosssitescriptingbinding](application-firewall/appfwprofile_crosssitescripting_binding/06baf133-bbb1-4aeb-bdc1-ef4e37f0340f)
+### [Invoke-ADCDeleteAppfwprofilecrosssitescriptingbinding](configuration/application-firewall/appfwprofile_crosssitescripting_binding/2398bd48-ba2a-427e-b2bf-91357cfabca3)
 Binding object showing the crosssitescripting that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilecrosssitescriptingbinding](application-firewall/appfwprofile_crosssitescripting_binding/cd9e6298-d110-42ab-bb9f-320a3effe846)
+### [Invoke-ADCAddAppfwprofilecrosssitescriptingbinding](configuration/application-firewall/appfwprofile_crosssitescripting_binding/fbe1e614-b27d-4d5c-82a0-e4872dae6838)
 Binding object showing the crosssitescripting that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilecsrftagbinding](application-firewall/appfwprofile_csrftag_binding/c6f762b4-f544-4693-8930-a72589be3838)
+### [Invoke-ADCGetAppfwprofilecsrftagbinding](configuration/application-firewall/appfwprofile_csrftag_binding/d12a57a7-c467-4c20-a8bc-03532e7e6fae)
 Binding object showing the csrftag that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilecsrftagbinding](application-firewall/appfwprofile_csrftag_binding/fc2e18aa-a39f-402e-b6bf-1bae0e8e337e)
+### [Invoke-ADCDeleteAppfwprofilecsrftagbinding](configuration/application-firewall/appfwprofile_csrftag_binding/8fbc7c62-cb88-4de7-99b0-41e3ced3e07d)
 Binding object showing the csrftag that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilecsrftagbinding](application-firewall/appfwprofile_csrftag_binding/dab77419-1374-44d6-a5ae-12533fb115aa)
+### [Invoke-ADCAddAppfwprofilecsrftagbinding](configuration/application-firewall/appfwprofile_csrftag_binding/71cebb1e-e104-4825-8a6f-f32319356e94)
 Binding object showing the csrftag that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofiledenyurlbinding](application-firewall/appfwprofile_denyurl_binding/1c498de1-eced-49ab-9fab-6748c32a16b8)
+### [Invoke-ADCGetAppfwprofiledenyurlbinding](configuration/application-firewall/appfwprofile_denyurl_binding/d74b6537-703e-4b4e-96d1-b9a760e4b461)
 Binding object showing the denyurl that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofiledenyurlbinding](application-firewall/appfwprofile_denyurl_binding/63524c5c-e4ef-4db8-b655-e1676c8ec02f)
+### [Invoke-ADCDeleteAppfwprofiledenyurlbinding](configuration/application-firewall/appfwprofile_denyurl_binding/45907c53-aa3c-445f-bf36-d9512d755e4a)
 Binding object showing the denyurl that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofiledenyurlbinding](application-firewall/appfwprofile_denyurl_binding/11ff8035-1d1f-490f-a70d-ffca4bd2635e)
+### [Invoke-ADCAddAppfwprofiledenyurlbinding](configuration/application-firewall/appfwprofile_denyurl_binding/3d3521b5-61e9-4f1a-a181-3043f88169be)
 Binding object showing the denyurl that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofileexcluderescontenttypebinding](application-firewall/appfwprofile_excluderescontenttype_binding/c2c78626-0733-41ec-b2c1-98098aa10df5)
+### [Invoke-ADCGetAppfwprofileexcluderescontenttypebinding](configuration/application-firewall/appfwprofile_excluderescontenttype_binding/7388ae54-65b7-4a77-b4af-6c1489c94f6e)
 Binding object showing the excluderescontenttype that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofileexcluderescontenttypebinding](application-firewall/appfwprofile_excluderescontenttype_binding/d858c45a-bdf4-42be-a4c6-4afab1b129ab)
+### [Invoke-ADCDeleteAppfwprofileexcluderescontenttypebinding](configuration/application-firewall/appfwprofile_excluderescontenttype_binding/8fe4ea73-b279-49c4-be29-e3d27e99f6ae)
 Binding object showing the excluderescontenttype that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofileexcluderescontenttypebinding](application-firewall/appfwprofile_excluderescontenttype_binding/10fb9e6e-9fd4-4212-87d2-4f1c21de5caa)
+### [Invoke-ADCAddAppfwprofileexcluderescontenttypebinding](configuration/application-firewall/appfwprofile_excluderescontenttype_binding/112ee7b2-b8fc-483a-8a5c-ae0cae370519)
 Binding object showing the excluderescontenttype that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilefieldconsistencybinding](application-firewall/appfwprofile_fieldconsistency_binding/da3e7820-d243-480c-9fd4-639f7070e3bf)
+### [Invoke-ADCGetAppfwprofilefieldconsistencybinding](configuration/application-firewall/appfwprofile_fieldconsistency_binding/ef2155c6-237b-440a-b882-301037bb2618)
 Binding object showing the fieldconsistency that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilefieldconsistencybinding](application-firewall/appfwprofile_fieldconsistency_binding/b55c202d-801b-4c9b-bc9f-2f4938e88748)
+### [Invoke-ADCDeleteAppfwprofilefieldconsistencybinding](configuration/application-firewall/appfwprofile_fieldconsistency_binding/61b9cccc-dbaf-412c-9c33-c97601da108f)
 Binding object showing the fieldconsistency that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilefieldconsistencybinding](application-firewall/appfwprofile_fieldconsistency_binding/02c1c425-3923-481f-ad47-80ea5f4c4275)
+### [Invoke-ADCAddAppfwprofilefieldconsistencybinding](configuration/application-firewall/appfwprofile_fieldconsistency_binding/b7ec966d-b9bc-4cc7-b4d9-b230afb4b949)
 Binding object showing the fieldconsistency that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilefieldformatbinding](application-firewall/appfwprofile_fieldformat_binding/993b523a-c681-4d5c-bf8a-10b45ca97153)
+### [Invoke-ADCGetAppfwprofilefieldformatbinding](configuration/application-firewall/appfwprofile_fieldformat_binding/beec008f-3fe1-4875-9baf-a36a9932bb49)
 Binding object showing the fieldformat that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilefieldformatbinding](application-firewall/appfwprofile_fieldformat_binding/952e03b0-779a-433d-b180-b1b76fefcd48)
+### [Invoke-ADCDeleteAppfwprofilefieldformatbinding](configuration/application-firewall/appfwprofile_fieldformat_binding/cb530f90-8bc0-4b1d-907c-5effed0ef9ce)
 Binding object showing the fieldformat that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilefieldformatbinding](application-firewall/appfwprofile_fieldformat_binding/7b1ec153-bde0-448f-82f9-20b46616efb1)
+### [Invoke-ADCAddAppfwprofilefieldformatbinding](configuration/application-firewall/appfwprofile_fieldformat_binding/84707422-b2fa-43e9-a27e-ca3c53c90025)
 Binding object showing the fieldformat that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilefileuploadtypebinding](application-firewall/appfwprofile_fileuploadtype_binding/66e562ad-3841-4900-ac12-5e69805ac08f)
+### [Invoke-ADCGetAppfwprofilefileuploadtypebinding](configuration/application-firewall/appfwprofile_fileuploadtype_binding/b05af0c5-3e3d-46b4-9ff1-4b93bc8eef2f)
 Binding object showing the fileuploadtype that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilefileuploadtypebinding](application-firewall/appfwprofile_fileuploadtype_binding/5a4d524d-5a30-4edd-899d-58d0d5079edd)
+### [Invoke-ADCDeleteAppfwprofilefileuploadtypebinding](configuration/application-firewall/appfwprofile_fileuploadtype_binding/6f8a7637-7005-4d16-9c56-b5326157d864)
 Binding object showing the fileuploadtype that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilefileuploadtypebinding](application-firewall/appfwprofile_fileuploadtype_binding/4a07f872-bb0d-4f9d-9d4e-c1659138bd8c)
+### [Invoke-ADCAddAppfwprofilefileuploadtypebinding](configuration/application-firewall/appfwprofile_fileuploadtype_binding/27075df9-2e17-472e-a206-9dc7cb3fc68e)
 Binding object showing the fileuploadtype that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilejsondosurlbinding](application-firewall/appfwprofile_jsondosurl_binding/83e05c71-1653-4e14-b760-b9599738a5f2)
+### [Invoke-ADCGetAppfwprofilejsondosurlbinding](configuration/application-firewall/appfwprofile_jsondosurl_binding/943832da-8d0d-4795-9720-bcf5e1600817)
 Binding object showing the jsondosurl that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilejsondosurlbinding](application-firewall/appfwprofile_jsondosurl_binding/d4be7358-ec04-4610-be2d-1002a5e9eeff)
+### [Invoke-ADCDeleteAppfwprofilejsondosurlbinding](configuration/application-firewall/appfwprofile_jsondosurl_binding/267eab96-44e0-49df-81d6-0dee6cf41ca3)
 Binding object showing the jsondosurl that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilejsondosurlbinding](application-firewall/appfwprofile_jsondosurl_binding/0b62478e-98ea-48cb-8a7b-0192600179cb)
+### [Invoke-ADCAddAppfwprofilejsondosurlbinding](configuration/application-firewall/appfwprofile_jsondosurl_binding/b3ae5277-d6cc-4202-ba81-0081c6d2a66f)
 Binding object showing the jsondosurl that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilejsonsqlurlbinding](application-firewall/appfwprofile_jsonsqlurl_binding/52b58937-7e85-412d-8252-da197d8e091e)
+### [Invoke-ADCGetAppfwprofilejsonsqlurlbinding](configuration/application-firewall/appfwprofile_jsonsqlurl_binding/a97b7953-cd97-4bda-b7a9-ac452b8a9199)
 Binding object showing the jsonsqlurl that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilejsonsqlurlbinding](application-firewall/appfwprofile_jsonsqlurl_binding/dbc8cfe6-26aa-4d4b-a0cd-2b1718ba97cf)
+### [Invoke-ADCDeleteAppfwprofilejsonsqlurlbinding](configuration/application-firewall/appfwprofile_jsonsqlurl_binding/b3eeedd9-ef48-40b4-bd40-38c509a5a7d9)
 Binding object showing the jsonsqlurl that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilejsonsqlurlbinding](application-firewall/appfwprofile_jsonsqlurl_binding/ea58b2ea-eabf-44b6-884f-4c4dfd347414)
+### [Invoke-ADCAddAppfwprofilejsonsqlurlbinding](configuration/application-firewall/appfwprofile_jsonsqlurl_binding/578c32e4-a21e-461a-942f-6737c25f5fee)
 Binding object showing the jsonsqlurl that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilejsonxssurlbinding](application-firewall/appfwprofile_jsonxssurl_binding/b89af816-ab47-4350-9505-ac5ce41dfa02)
+### [Invoke-ADCGetAppfwprofilejsonxssurlbinding](configuration/application-firewall/appfwprofile_jsonxssurl_binding/b3fdc5b6-3bb1-4791-b8ad-2dbf981311d1)
 Binding object showing the jsonxssurl that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilejsonxssurlbinding](application-firewall/appfwprofile_jsonxssurl_binding/56df7bb1-2909-4d49-81d4-600dcc31c0fc)
+### [Invoke-ADCDeleteAppfwprofilejsonxssurlbinding](configuration/application-firewall/appfwprofile_jsonxssurl_binding/d5a7f8d0-2fc5-47e4-a35b-47a6f4351913)
 Binding object showing the jsonxssurl that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilejsonxssurlbinding](application-firewall/appfwprofile_jsonxssurl_binding/76b89a68-07a7-4adf-935b-0ab53e0f3749)
+### [Invoke-ADCAddAppfwprofilejsonxssurlbinding](configuration/application-firewall/appfwprofile_jsonxssurl_binding/8fff0e4a-662e-4945-81ba-edd6807cd4af)
 Binding object showing the jsonxssurl that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilelogexpressionbinding](application-firewall/appfwprofile_logexpression_binding/2dce0349-d5ba-42af-9770-99ab06b0132d)
+### [Invoke-ADCGetAppfwprofilelogexpressionbinding](configuration/application-firewall/appfwprofile_logexpression_binding/9dc1a17c-8f6f-45db-9702-ebbff1795bad)
 Binding object showing the logexpression that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilelogexpressionbinding](application-firewall/appfwprofile_logexpression_binding/2e1fc25e-cb7c-48f2-8b9c-c2631a660fe6)
+### [Invoke-ADCDeleteAppfwprofilelogexpressionbinding](configuration/application-firewall/appfwprofile_logexpression_binding/a4e852ae-eb9b-4a4a-b49a-84954990e5e2)
 Binding object showing the logexpression that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilelogexpressionbinding](application-firewall/appfwprofile_logexpression_binding/4b5a373a-374b-49e7-9c08-b2f39f055ff9)
+### [Invoke-ADCAddAppfwprofilelogexpressionbinding](configuration/application-firewall/appfwprofile_logexpression_binding/41cd6ed4-5123-40d8-bc63-3f5bbaff920d)
 Binding object showing the logexpression that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilesafeobjectbinding](application-firewall/appfwprofile_safeobject_binding/52cd5eb4-a44e-45f3-8471-4ebbcd8e396b)
+### [Invoke-ADCGetAppfwprofilesafeobjectbinding](configuration/application-firewall/appfwprofile_safeobject_binding/65fa9203-2a9f-4b3c-b62a-1a4d8efa53ed)
 Binding object showing the safeobject that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilesafeobjectbinding](application-firewall/appfwprofile_safeobject_binding/1c58be40-b78e-4b94-8e29-0da68f402d83)
+### [Invoke-ADCDeleteAppfwprofilesafeobjectbinding](configuration/application-firewall/appfwprofile_safeobject_binding/8b7d2103-4bc2-4038-aadd-b795da39dcf7)
 Binding object showing the safeobject that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilesafeobjectbinding](application-firewall/appfwprofile_safeobject_binding/e9a7461e-fb3b-4d05-abf9-bdddf79aaf03)
+### [Invoke-ADCAddAppfwprofilesafeobjectbinding](configuration/application-firewall/appfwprofile_safeobject_binding/4125db48-3f1c-45a8-b592-a016c24ec047)
 Binding object showing the safeobject that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilesqlinjectionbinding](application-firewall/appfwprofile_sqlinjection_binding/f2330602-445a-4710-986a-19b7a5726181)
+### [Invoke-ADCGetAppfwprofilesqlinjectionbinding](configuration/application-firewall/appfwprofile_sqlinjection_binding/287e4851-183d-4ba4-9dfc-66e5708ec61a)
 Binding object showing the sqlinjection that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilesqlinjectionbinding](application-firewall/appfwprofile_sqlinjection_binding/b449c376-ac83-4d5c-8e93-e75e4007f036)
+### [Invoke-ADCDeleteAppfwprofilesqlinjectionbinding](configuration/application-firewall/appfwprofile_sqlinjection_binding/358209c4-2a8f-49b0-b1d9-f07c79ec420c)
 Binding object showing the sqlinjection that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilesqlinjectionbinding](application-firewall/appfwprofile_sqlinjection_binding/6b653f2b-1c69-4d7e-ac34-e3fa35436c68)
+### [Invoke-ADCAddAppfwprofilesqlinjectionbinding](configuration/application-firewall/appfwprofile_sqlinjection_binding/20b3921b-6dc8-4c08-9b95-629d7ef983cf)
 Binding object showing the sqlinjection that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilestarturlbinding](application-firewall/appfwprofile_starturl_binding/f8ac9e28-3b97-49d2-b0b9-ea4685c19722)
+### [Invoke-ADCGetAppfwprofilestarturlbinding](configuration/application-firewall/appfwprofile_starturl_binding/4b5f5d0c-ac5c-4376-a2b8-fd9de5de129a)
 Binding object showing the starturl that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilestarturlbinding](application-firewall/appfwprofile_starturl_binding/e5291095-c34b-433d-b03c-b776c929bea1)
+### [Invoke-ADCDeleteAppfwprofilestarturlbinding](configuration/application-firewall/appfwprofile_starturl_binding/bab515cc-897d-4062-a095-8e473b3be068)
 Binding object showing the starturl that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilestarturlbinding](application-firewall/appfwprofile_starturl_binding/1a99b18b-51aa-4e01-be3c-886672a647e5)
+### [Invoke-ADCAddAppfwprofilestarturlbinding](configuration/application-firewall/appfwprofile_starturl_binding/4e9668c8-f00d-4233-9be6-2f67a6bc8106)
 Binding object showing the starturl that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofiletrustedlearningclientsbinding](application-firewall/appfwprofile_trustedlearningclients_binding/3a6083e0-dc17-4e44-afb2-15d5e4c03e0c)
+### [Invoke-ADCGetAppfwprofiletrustedlearningclientsbinding](configuration/application-firewall/appfwprofile_trustedlearningclients_binding/88d303ab-7fad-41ac-8138-f7425d33406e)
 Binding object showing the trustedlearningclients that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofiletrustedlearningclientsbinding](application-firewall/appfwprofile_trustedlearningclients_binding/feed1f6f-826c-45a4-a830-ecf3a0651bc3)
+### [Invoke-ADCDeleteAppfwprofiletrustedlearningclientsbinding](configuration/application-firewall/appfwprofile_trustedlearningclients_binding/489c3357-22a8-4f5b-b970-ba5d64e17d31)
 Binding object showing the trustedlearningclients that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofiletrustedlearningclientsbinding](application-firewall/appfwprofile_trustedlearningclients_binding/96fde3f2-bfdc-4f6a-89cc-313f22438e5e)
+### [Invoke-ADCAddAppfwprofiletrustedlearningclientsbinding](configuration/application-firewall/appfwprofile_trustedlearningclients_binding/c068b971-578b-4e21-b169-d0fd073a8bf4)
 Binding object showing the trustedlearningclients that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilexmlattachmenturlbinding](application-firewall/appfwprofile_xmlattachmenturl_binding/7e0a4e2f-cd64-4f89-9032-f633207747c4)
+### [Invoke-ADCGetAppfwprofilexmlattachmenturlbinding](configuration/application-firewall/appfwprofile_xmlattachmenturl_binding/201717b4-2f8d-431e-81dc-dad6f60e99df)
 Binding object showing the xmlattachmenturl that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilexmlattachmenturlbinding](application-firewall/appfwprofile_xmlattachmenturl_binding/1f6779f1-2e6b-479b-84f0-7829d362afd9)
+### [Invoke-ADCDeleteAppfwprofilexmlattachmenturlbinding](configuration/application-firewall/appfwprofile_xmlattachmenturl_binding/f9446d6d-828a-40a1-87b0-25b35b3c6d78)
 Binding object showing the xmlattachmenturl that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilexmlattachmenturlbinding](application-firewall/appfwprofile_xmlattachmenturl_binding/d9bebe46-3171-48fc-800e-3741024c4888)
+### [Invoke-ADCAddAppfwprofilexmlattachmenturlbinding](configuration/application-firewall/appfwprofile_xmlattachmenturl_binding/80fca1aa-36f7-4ee5-aa18-f97f3d72c395)
 Binding object showing the xmlattachmenturl that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilexmldosurlbinding](application-firewall/appfwprofile_xmldosurl_binding/9abbac63-ce99-4e42-a30a-bb1597918a1d)
+### [Invoke-ADCGetAppfwprofilexmldosurlbinding](configuration/application-firewall/appfwprofile_xmldosurl_binding/b47a2943-a527-46df-b315-53a9a762ba36)
 Binding object showing the xmldosurl that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilexmldosurlbinding](application-firewall/appfwprofile_xmldosurl_binding/3ef771f0-d663-409f-891a-3bcbcbfa0f05)
+### [Invoke-ADCDeleteAppfwprofilexmldosurlbinding](configuration/application-firewall/appfwprofile_xmldosurl_binding/c4326880-2b8a-4010-ba6d-fd654b7f769c)
 Binding object showing the xmldosurl that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilexmldosurlbinding](application-firewall/appfwprofile_xmldosurl_binding/8450daee-d96a-48d8-b6a3-997f18c6030b)
+### [Invoke-ADCAddAppfwprofilexmldosurlbinding](configuration/application-firewall/appfwprofile_xmldosurl_binding/e3c11b38-6500-4fcc-af8a-ad0c4103fb22)
 Binding object showing the xmldosurl that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilexmlsqlinjectionbinding](application-firewall/appfwprofile_xmlsqlinjection_binding/f7a9f9a1-e8eb-4054-8a05-754b5cb5271f)
+### [Invoke-ADCGetAppfwprofilexmlsqlinjectionbinding](configuration/application-firewall/appfwprofile_xmlsqlinjection_binding/d88f4de9-ee88-43c9-8b8f-bf4c5ab48301)
 Binding object showing the xmlsqlinjection that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilexmlsqlinjectionbinding](application-firewall/appfwprofile_xmlsqlinjection_binding/e2354bce-6182-4823-9ba9-30bc7d77c0c1)
+### [Invoke-ADCDeleteAppfwprofilexmlsqlinjectionbinding](configuration/application-firewall/appfwprofile_xmlsqlinjection_binding/4a7e1e85-417c-47f3-a88b-00f2ffa1625e)
 Binding object showing the xmlsqlinjection that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilexmlsqlinjectionbinding](application-firewall/appfwprofile_xmlsqlinjection_binding/08c2f47e-f4ca-4e21-be01-1d076cecc515)
+### [Invoke-ADCAddAppfwprofilexmlsqlinjectionbinding](configuration/application-firewall/appfwprofile_xmlsqlinjection_binding/346d7e34-e069-4431-942d-65e05336b612)
 Binding object showing the xmlsqlinjection that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilexmlvalidationurlbinding](application-firewall/appfwprofile_xmlvalidationurl_binding/55bd80ff-7031-42aa-bcf4-e288f4c9969b)
+### [Invoke-ADCGetAppfwprofilexmlvalidationurlbinding](configuration/application-firewall/appfwprofile_xmlvalidationurl_binding/d11e158c-f810-4c3d-a31f-9cdb05c891b6)
 Binding object showing the xmlvalidationurl that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilexmlvalidationurlbinding](application-firewall/appfwprofile_xmlvalidationurl_binding/22f08d30-fdac-458f-b557-ba05b8e97377)
+### [Invoke-ADCDeleteAppfwprofilexmlvalidationurlbinding](configuration/application-firewall/appfwprofile_xmlvalidationurl_binding/827cf15d-e143-493f-8ef7-37e2e678e2d1)
 Binding object showing the xmlvalidationurl that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilexmlvalidationurlbinding](application-firewall/appfwprofile_xmlvalidationurl_binding/d7fd73de-463f-4110-900f-7827ec4c32dd)
+### [Invoke-ADCAddAppfwprofilexmlvalidationurlbinding](configuration/application-firewall/appfwprofile_xmlvalidationurl_binding/bae99b1c-22a5-4cbd-be23-ec8a2015f126)
 Binding object showing the xmlvalidationurl that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilexmlwsiurlbinding](application-firewall/appfwprofile_xmlwsiurl_binding/d97079bb-f4cd-4ead-9a1a-88d178b56159)
+### [Invoke-ADCGetAppfwprofilexmlwsiurlbinding](configuration/application-firewall/appfwprofile_xmlwsiurl_binding/2d16aeee-1b59-472b-9f5f-be85a55f447a)
 Binding object showing the xmlwsiurl that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilexmlwsiurlbinding](application-firewall/appfwprofile_xmlwsiurl_binding/8f0d6a95-620f-43c3-a46a-d421db17abd2)
+### [Invoke-ADCDeleteAppfwprofilexmlwsiurlbinding](configuration/application-firewall/appfwprofile_xmlwsiurl_binding/a4719562-8931-49b9-a14f-ab6c5120e379)
 Binding object showing the xmlwsiurl that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilexmlwsiurlbinding](application-firewall/appfwprofile_xmlwsiurl_binding/eb19bb68-f9e8-4da7-a4e8-a3eb05427f35)
+### [Invoke-ADCAddAppfwprofilexmlwsiurlbinding](configuration/application-firewall/appfwprofile_xmlwsiurl_binding/6533f2f4-d12f-4b5c-b628-e804d21d570c)
 Binding object showing the xmlwsiurl that can be bound to appfwprofile.
 
-### [Invoke-ADCAddAppfwprofilexmlxssbinding](application-firewall/appfwprofile_xmlxss_binding/d613e214-448d-4cf0-bb23-85f64d1e39cb)
+### [Invoke-ADCGetAppfwprofilexmlxssbinding](configuration/application-firewall/appfwprofile_xmlxss_binding/031f69c4-d209-4b65-80db-6bf77266b4db)
 Binding object showing the xmlxss that can be bound to appfwprofile.
 
-### [Invoke-ADCDeleteAppfwprofilexmlxssbinding](application-firewall/appfwprofile_xmlxss_binding/a090448d-6235-4bc8-8ee0-13b8b55b1a6a)
+### [Invoke-ADCDeleteAppfwprofilexmlxssbinding](configuration/application-firewall/appfwprofile_xmlxss_binding/81ab36a6-d1bf-428c-976a-47b8d824dfad)
 Binding object showing the xmlxss that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwprofilexmlxssbinding](application-firewall/appfwprofile_xmlxss_binding/3df35738-6927-4d11-92f1-ba41203fb9ed)
+### [Invoke-ADCAddAppfwprofilexmlxssbinding](configuration/application-firewall/appfwprofile_xmlxss_binding/cb73861c-1629-44f6-b893-459117795f43)
 Binding object showing the xmlxss that can be bound to appfwprofile.
 
-### [Invoke-ADCGetAppfwsettings](application-firewall/appfwsettings/5b237748-266f-4f36-bd5d-3974189e24c8)
+### [Invoke-ADCGetAppfwsettings](configuration/application-firewall/appfwsettings/6e9783c9-a65f-430e-bfdd-932553ef6140)
 Configuration for AS settings resource.
 
-### [Invoke-ADCUnsetAppfwsettings](application-firewall/appfwsettings/3dcc6f12-7c03-4057-999a-b4f4fcc5d26d)
+### [Invoke-ADCUpdateAppfwsettings](configuration/application-firewall/appfwsettings/a9103a7e-05bb-484d-b3f3-d8b6801c7c76)
 Configuration for AS settings resource.
 
-### [Invoke-ADCUpdateAppfwsettings](application-firewall/appfwsettings/cda9fe23-5ead-4f1e-bf5c-0a08f43dd952)
+### [Invoke-ADCUnsetAppfwsettings](configuration/application-firewall/appfwsettings/e88ef9fb-019e-4e61-9a8f-44aee54e5a1d)
 Configuration for AS settings resource.
 
-### [Invoke-ADCChangeAppfwsignatures](application-firewall/appfwsignatures/fe61485f-2fd9-418a-9fe0-7fe782e8bd12)
+### [Invoke-ADCDeleteAppfwsignatures](configuration/application-firewall/appfwsignatures/a5f86c86-ca0f-4066-95f4-88186688a369)
 Configuration for application firewall signatures XML configuration resource.
 
-### [Invoke-ADCImportAppfwsignatures](application-firewall/appfwsignatures/50cd1926-eb5b-4303-bc4d-03073c3e8e23)
+### [Invoke-ADCGetAppfwsignatures](configuration/application-firewall/appfwsignatures/57c16a7d-20bc-488a-be48-f9638d6396ae)
 Configuration for application firewall signatures XML configuration resource.
 
-### [Invoke-ADCDeleteAppfwsignatures](application-firewall/appfwsignatures/ee9e9cbe-3a77-497a-b0b6-08640cc4f9f7)
+### [Invoke-ADCChangeAppfwsignatures](configuration/application-firewall/appfwsignatures/1582e2d2-e169-4943-b8d9-63a2119fd37c)
 Configuration for application firewall signatures XML configuration resource.
 
-### [Invoke-ADCGetAppfwsignatures](application-firewall/appfwsignatures/8726fe3e-ca54-4163-a14c-b482d22cbb24)
+### [Invoke-ADCImportAppfwsignatures](configuration/application-firewall/appfwsignatures/a174a0d0-292a-44a2-b1dc-06c452ff3e3a)
 Configuration for application firewall signatures XML configuration resource.
 
-### [Invoke-ADCGetAppfwtransactionrecords](application-firewall/appfwtransactionrecords/f38db477-9891-4cb1-bf0a-039e65f8e37a)
+### [Invoke-ADCGetAppfwtransactionrecords](configuration/application-firewall/appfwtransactionrecords/cef06090-6ce9-45eb-89ee-a5e0f52172bb)
 Configuration for Application firewall transaction record resource.
 
-### [Invoke-ADCDeleteAppfwurlencodedformcontenttype](application-firewall/appfwurlencodedformcontenttype/91bf0ee2-d1db-4bf0-8fb2-2e7259b02ad8)
+### [Invoke-ADCGetAppfwurlencodedformcontenttype](configuration/application-firewall/appfwurlencodedformcontenttype/2b8d72f7-5be3-4fa0-9dfd-9e31c57ac3ee)
 Configuration for Urlencoded form content type resource.
 
-### [Invoke-ADCAddAppfwurlencodedformcontenttype](application-firewall/appfwurlencodedformcontenttype/e6897ab5-c7d2-4051-acc3-a5667a95d40e)
+### [Invoke-ADCAddAppfwurlencodedformcontenttype](configuration/application-firewall/appfwurlencodedformcontenttype/a06e91c4-8043-4ff9-8a79-79bddfb92b48)
 Configuration for Urlencoded form content type resource.
 
-### [Invoke-ADCGetAppfwurlencodedformcontenttype](application-firewall/appfwurlencodedformcontenttype/b695d679-585c-4738-9939-01709440639e)
+### [Invoke-ADCDeleteAppfwurlencodedformcontenttype](configuration/application-firewall/appfwurlencodedformcontenttype/d836ad4f-838c-4467-a166-28b12dfe08a8)
 Configuration for Urlencoded form content type resource.
 
-### [Invoke-ADCDeleteAppfwwsdl](application-firewall/appfwwsdl/2d3313e8-d1c4-449f-8e06-205f6bf472c3)
+### [Invoke-ADCGetAppfwwsdl](configuration/application-firewall/appfwwsdl/6dd92467-419b-4980-80d1-04d2aa5da458)
 Configuration for WSDL file resource.
 
-### [Invoke-ADCImportAppfwwsdl](application-firewall/appfwwsdl/a5913c6c-4482-4729-99da-822669ee8f98)
+### [Invoke-ADCImportAppfwwsdl](configuration/application-firewall/appfwwsdl/d76f60a5-a7b4-4840-a7b7-a049d38cbeab)
 Configuration for WSDL file resource.
 
-### [Invoke-ADCGetAppfwwsdl](application-firewall/appfwwsdl/4bef7c86-967a-415b-9540-591a281628ff)
+### [Invoke-ADCDeleteAppfwwsdl](configuration/application-firewall/appfwwsdl/5f60ce2c-afb4-4ca2-8205-459dceeee146)
 Configuration for WSDL file resource.
 
-### [Invoke-ADCGetAppfwxmlcontenttype](application-firewall/appfwxmlcontenttype/43347971-91f2-44a2-b6a1-db8b645be44f)
+### [Invoke-ADCGetAppfwxmlcontenttype](configuration/application-firewall/appfwxmlcontenttype/0f364c78-7e70-461a-ba90-1a49be354638)
 Configuration for XML Content type resource.
 
-### [Invoke-ADCAddAppfwxmlcontenttype](application-firewall/appfwxmlcontenttype/b9bfc46b-b3df-4215-b824-01db58b2d52d)
+### [Invoke-ADCAddAppfwxmlcontenttype](configuration/application-firewall/appfwxmlcontenttype/56e0cd71-90c7-4d69-a7d6-3bde8477c210)
 Configuration for XML Content type resource.
 
-### [Invoke-ADCDeleteAppfwxmlcontenttype](application-firewall/appfwxmlcontenttype/c0306eac-4051-4589-9843-ef7b1501db36)
+### [Invoke-ADCDeleteAppfwxmlcontenttype](configuration/application-firewall/appfwxmlcontenttype/a0d82e39-ce29-4e68-b3f1-8288a6f568d9)
 Configuration for XML Content type resource.
 
-### [Invoke-ADCGetAppfwxmlerrorpage](application-firewall/appfwxmlerrorpage/5ed33616-d9f8-483a-888c-783e5f1a80f3)
+### [Invoke-ADCDeleteAppfwxmlerrorpage](configuration/application-firewall/appfwxmlerrorpage/3abd5dff-d717-4485-8f62-a637c659c5d6)
 Configuration for xml error page resource.
 
-### [Invoke-ADCImportAppfwxmlerrorpage](application-firewall/appfwxmlerrorpage/77a7e145-f1cb-4416-b89c-02c63896b8e7)
+### [Invoke-ADCGetAppfwxmlerrorpage](configuration/application-firewall/appfwxmlerrorpage/e8bebea5-1eef-447d-b3e9-f2a754342b16)
 Configuration for xml error page resource.
 
-### [Invoke-ADCDeleteAppfwxmlerrorpage](application-firewall/appfwxmlerrorpage/b8250c80-f0ec-467d-b4d4-97ec8865e93b)
+### [Invoke-ADCImportAppfwxmlerrorpage](configuration/application-firewall/appfwxmlerrorpage/00a29c24-d36b-4af5-b534-4869f133215f)
 Configuration for xml error page resource.
 
-### [Invoke-ADCChangeAppfwxmlerrorpage](application-firewall/appfwxmlerrorpage/44cb1be6-54b1-4500-a836-f7ac680de5b2)
+### [Invoke-ADCChangeAppfwxmlerrorpage](configuration/application-firewall/appfwxmlerrorpage/6d9fcabb-85a0-4a1e-aa43-2e62ff46ef60)
 Configuration for xml error page resource.
 
-### [Invoke-ADCGetAppfwxmlschema](application-firewall/appfwxmlschema/cbf616ed-850c-41ca-ba6d-c6bcea6fa4e0)
+### [Invoke-ADCGetAppfwxmlschema](configuration/application-firewall/appfwxmlschema/b33dc04f-0617-46fa-8bfd-80e1b4337b84)
 Configuration for XML schema resource.
 
-### [Invoke-ADCImportAppfwxmlschema](application-firewall/appfwxmlschema/2e795725-508f-4097-914e-2087e7cdeaf4)
+### [Invoke-ADCDeleteAppfwxmlschema](configuration/application-firewall/appfwxmlschema/c56b844c-5671-499f-945e-90ea1e95611f)
 Configuration for XML schema resource.
 
-### [Invoke-ADCDeleteAppfwxmlschema](application-firewall/appfwxmlschema/904a1176-20da-4d3a-aba5-d55626eb7227)
+### [Invoke-ADCImportAppfwxmlschema](configuration/application-firewall/appfwxmlschema/cc54b596-76ec-43c7-89d7-b17c0b0e886f)
 Configuration for XML schema resource.
 
 

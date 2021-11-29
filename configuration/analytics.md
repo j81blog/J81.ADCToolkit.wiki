@@ -2,31 +2,31 @@
 ## Description
 Analytics configuration.
 
-### [Invoke-ADCGetAnalyticsglobalanalyticsprofilebinding](analytics/analyticsglobal_analyticsprofile_binding/64974e50-f772-48c5-904d-62c79beaedc5)
+### [Invoke-ADCGetAnalyticsglobalanalyticsprofilebinding](configuration/analytics/analyticsglobal_analyticsprofile_binding/6b6bc988-ac29-47c7-8129-4afbf43b7244)
 Binding object showing the analyticsprofile that can be bound to analyticsglobal.
 
-### [Invoke-ADCDeleteAnalyticsglobalanalyticsprofilebinding](analytics/analyticsglobal_analyticsprofile_binding/ee3e5362-6a61-4393-be92-4fb674186a1b)
+### [Invoke-ADCDeleteAnalyticsglobalanalyticsprofilebinding](configuration/analytics/analyticsglobal_analyticsprofile_binding/62dc3616-3abf-4b7e-a8c1-3d2367ca126a)
 Binding object showing the analyticsprofile that can be bound to analyticsglobal.
 
-### [Invoke-ADCAddAnalyticsglobalanalyticsprofilebinding](analytics/analyticsglobal_analyticsprofile_binding/4b96fda0-2b86-48bd-81da-9ba0ff2a9d04)
+### [Invoke-ADCAddAnalyticsglobalanalyticsprofilebinding](configuration/analytics/analyticsglobal_analyticsprofile_binding/34b2a069-fef6-4899-b3d0-de511ccea700)
 Binding object showing the analyticsprofile that can be bound to analyticsglobal.
 
-### [Invoke-ADCGetAnalyticsglobalbinding](analytics/analyticsglobal_binding/c6e5f80a-f820-4fa5-9fd1-464aaa837ec0)
+### [Invoke-ADCGetAnalyticsglobalbinding](configuration/analytics/analyticsglobal_binding/278385bc-58d2-4ec4-93e8-0d117202aa9e)
 Binding object which returns the resources bound to analyticsglobal.
 
-### [Invoke-ADCAddAnalyticsprofile](analytics/analyticsprofile/ad9c2b19-4b9b-46ca-9ca2-9e684c06bb36)
+### [Invoke-ADCAddAnalyticsprofile](configuration/analytics/analyticsprofile/99b57712-786f-4b6d-bae3-95ddbb266896)
 Configuration for Analytics profile resource.
 
-### [Invoke-ADCGetAnalyticsprofile](analytics/analyticsprofile/76a647c7-260a-40a4-97e5-82da117b7fad)
+### [Invoke-ADCGetAnalyticsprofile](configuration/analytics/analyticsprofile/d377972a-963f-44a7-b33e-4bb96cfc7fff)
 Configuration for Analytics profile resource.
 
-### [Invoke-ADCUpdateAnalyticsprofile](analytics/analyticsprofile/57556b6a-569f-4577-a5d3-4cb3b1ed05c3)
+### [Invoke-ADCUpdateAnalyticsprofile](configuration/analytics/analyticsprofile/e100cd39-9bfe-4063-ad10-f7ddea8a8452)
 Configuration for Analytics profile resource.
 
-### [Invoke-ADCDeleteAnalyticsprofile](analytics/analyticsprofile/f10f6045-053a-4e5f-b181-da58b8ec0c6e)
+### [Invoke-ADCDeleteAnalyticsprofile](configuration/analytics/analyticsprofile/eccc97ba-1bfc-4e88-814d-3ab0b01a8fc6)
 Configuration for Analytics profile resource.
 
-### [Invoke-ADCUnsetAnalyticsprofile](analytics/analyticsprofile/bfd04f4b-477f-4eb8-a365-b000b293b36d)
+### [Invoke-ADCUnsetAnalyticsprofile](configuration/analytics/analyticsprofile/16bbbc09-5589-4efa-99fd-49a3744fd4f7)
 Configuration for Analytics profile resource.
 
 

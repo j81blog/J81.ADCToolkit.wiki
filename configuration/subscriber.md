@@ -2,52 +2,52 @@
 ## Description
 Subscriber configuration
 
-### [Invoke-ADCGetSubscribergxinterface](subscriber/subscribergxinterface/f64f819b-cc44-4b5e-ab66-e93dfe393bf1)
+### [Invoke-ADCGetSubscribergxinterface](configuration/subscriber/subscribergxinterface/c4daf873-913b-435a-9b32-ec3a3cb4c20c)
 Configuration for Gx interface Parameters resource.
 
-### [Invoke-ADCUnsetSubscribergxinterface](subscriber/subscribergxinterface/2bee46df-8e13-4075-a2ed-5e0d7972af26)
+### [Invoke-ADCUnsetSubscribergxinterface](configuration/subscriber/subscribergxinterface/ddb9431b-9103-4ce6-bbbe-c1b53a85b60d)
 Configuration for Gx interface Parameters resource.
 
-### [Invoke-ADCUpdateSubscribergxinterface](subscriber/subscribergxinterface/aeeac8df-0d59-4459-9037-46e5150b99fb)
+### [Invoke-ADCUpdateSubscribergxinterface](configuration/subscriber/subscribergxinterface/be9d5e76-16ed-422e-889f-1a52dcd0c5cb)
 Configuration for Gx interface Parameters resource.
 
-### [Invoke-ADCGetSubscriberparam](subscriber/subscriberparam/de3098a5-5c31-4968-ac42-af7d9d37944c)
+### [Invoke-ADCGetSubscriberparam](configuration/subscriber/subscriberparam/fd58b2f8-5987-4aea-a799-f872940ac93c)
 Configuration for Subscriber Params resource.
 
-### [Invoke-ADCUnsetSubscriberparam](subscriber/subscriberparam/4cf322bc-4f1d-4b6a-8d7b-74b34130d3df)
+### [Invoke-ADCUnsetSubscriberparam](configuration/subscriber/subscriberparam/8635f9a3-ea80-4d40-8064-34f4e135f6a2)
 Configuration for Subscriber Params resource.
 
-### [Invoke-ADCUpdateSubscriberparam](subscriber/subscriberparam/677e56be-9e5a-4044-b99d-9142cadd8bb5)
+### [Invoke-ADCUpdateSubscriberparam](configuration/subscriber/subscriberparam/d85cb8ab-563d-4bf9-ad86-5090dc47b7e8)
 Configuration for Subscriber Params resource.
 
-### [Invoke-ADCDeleteSubscriberprofile](subscriber/subscriberprofile/ba3cf5ab-d92a-4ccd-bb96-05fe33fb632b)
+### [Invoke-ADCDeleteSubscriberprofile](configuration/subscriber/subscriberprofile/bed84c3a-7353-4802-8239-608157aa76eb)
 Configuration for Subscriber Profile resource.
 
-### [Invoke-ADCGetSubscriberprofile](subscriber/subscriberprofile/ab2060f3-78c4-46a8-92b0-1d49e63fc67b)
+### [Invoke-ADCGetSubscriberprofile](configuration/subscriber/subscriberprofile/1bb29dd8-9eb6-4990-abe7-07da59bf1633)
 Configuration for Subscriber Profile resource.
 
-### [Invoke-ADCUnsetSubscriberprofile](subscriber/subscriberprofile/6acfb448-1a03-4163-bd51-3d34e6824cdb)
+### [Invoke-ADCUnsetSubscriberprofile](configuration/subscriber/subscriberprofile/da2c3f15-6a9f-4eb9-aa22-bd67ed50abd6)
 Configuration for Subscriber Profile resource.
 
-### [Invoke-ADCAddSubscriberprofile](subscriber/subscriberprofile/9e705288-1533-4ecc-a584-cde1ce97e7f2)
+### [Invoke-ADCAddSubscriberprofile](configuration/subscriber/subscriberprofile/e00cf21b-6001-4234-be59-43d3e09a9759)
 Configuration for Subscriber Profile resource.
 
-### [Invoke-ADCUpdateSubscriberprofile](subscriber/subscriberprofile/f7ea464a-25ca-4f09-86b6-d670ca837a22)
+### [Invoke-ADCUpdateSubscriberprofile](configuration/subscriber/subscriberprofile/29f60b0e-e3a5-4807-89ca-9a643c8a4b97)
 Configuration for Subscriber Profile resource.
 
-### [Invoke-ADCGetSubscriberradiusinterface](subscriber/subscriberradiusinterface/3a206755-9d37-44d6-86bf-07651bb37b24)
+### [Invoke-ADCGetSubscriberradiusinterface](configuration/subscriber/subscriberradiusinterface/6c4c9e46-7bfd-4a11-8ad7-102ed3e6ee2e)
 Configuration for RADIUS interface Parameters resource.
 
-### [Invoke-ADCUnsetSubscriberradiusinterface](subscriber/subscriberradiusinterface/fbd2125f-61ec-4ffd-8187-ad1d220328d2)
+### [Invoke-ADCUnsetSubscriberradiusinterface](configuration/subscriber/subscriberradiusinterface/99cfa513-3184-4cbb-b981-6e1c37c8715b)
 Configuration for RADIUS interface Parameters resource.
 
-### [Invoke-ADCUpdateSubscriberradiusinterface](subscriber/subscriberradiusinterface/18a87ced-9cec-4c03-8f18-c340d48bcdc5)
+### [Invoke-ADCUpdateSubscriberradiusinterface](configuration/subscriber/subscriberradiusinterface/b8e95a8e-cd66-4a63-b00b-d72c88564674)
 Configuration for RADIUS interface Parameters resource.
 
-### [Invoke-ADCGetSubscribersessions](subscriber/subscribersessions/d2425f93-4b72-4632-89ee-fc736c735129)
+### [Invoke-ADCGetSubscribersessions](configuration/subscriber/subscribersessions/05252874-5eeb-4003-9088-309a3b48e9a3)
 Configuration for subscriber sesions resource.
 
-### [Invoke-ADCClearSubscribersessions](subscriber/subscribersessions/84925570-2d58-4732-ae55-5aebf148c6fa)
+### [Invoke-ADCClearSubscribersessions](configuration/subscriber/subscribersessions/0659f7ed-1351-40b3-bede-f51fc95d840b)
 Configuration for subscriber sesions resource.
 
 

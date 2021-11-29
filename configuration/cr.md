@@ -2,205 +2,202 @@
 ## Description
 Cache redirection configuration. The cache redirection feature can transparently redirect cacheable HTTP requests to a cache and send non-cacheable or dynamic HTTP requests to the origin server. A cache stores or caches frequently requested web content and serves such web content to a client on behalf of the origin servers, alleviating the load on the origin server farm.
 
-### [Invoke-ADCGetCraction](cache-redirection/craction/d9a90112-161f-4b8e-b32b-d99bd8524f43)
+### [Invoke-ADCGetCraction](configuration/cache-redirection/craction/7083390f-720c-44b2-802a-4208a7a9cf9d)
 Configuration for cache redirection action resource.
 
-### [Invoke-ADCUnsetCrpolicy](cache-redirection/crpolicy/ac7dd3d1-1f42-4ea9-8574-9e03a01c0e24)
+### [Invoke-ADCUnsetCrpolicy](configuration/cache-redirection/crpolicy/b9208c3b-4085-4999-a3f1-e0a2f3055123)
 Configuration for cache redirection policy resource.
 
-### [Invoke-ADCRenameCrpolicy](cache-redirection/crpolicy/564d087d-6430-4473-aee1-e4d67f9c6158)
+### [Invoke-ADCRenameCrpolicy](configuration/cache-redirection/crpolicy/cdf87bfa-6e2f-41a3-835e-b94c848bddd0)
 Configuration for cache redirection policy resource.
 
-### [Invoke-ADCGetCrpolicy](cache-redirection/crpolicy/7ffa17a4-e3fc-4ca2-913c-dfcbc42f87c3)
+### [Invoke-ADCGetCrpolicy](configuration/cache-redirection/crpolicy/f509f6c7-c02b-49ba-967f-ac198f3845ae)
 Configuration for cache redirection policy resource.
 
-### [Invoke-ADCAddCrpolicy](cache-redirection/crpolicy/b2b1078d-4ab4-44e7-b335-599e0407c56e)
+### [Invoke-ADCAddCrpolicy](configuration/cache-redirection/crpolicy/db4465fe-c2d2-4b4f-8ee3-5555bcac5a73)
 Configuration for cache redirection policy resource.
 
-### [Invoke-ADCDeleteCrpolicy](cache-redirection/crpolicy/0c8cabe9-051e-4046-963a-b95037e34797)
+### [Invoke-ADCDeleteCrpolicy](configuration/cache-redirection/crpolicy/53fb7266-e510-4a3b-b042-6cf392b4e48c)
 Configuration for cache redirection policy resource.
 
-### [Invoke-ADCUpdateCrpolicy](cache-redirection/crpolicy/f76e005f-cbf1-4a72-8be0-a56c7865de39)
+### [Invoke-ADCUpdateCrpolicy](configuration/cache-redirection/crpolicy/19b6c150-6d95-41ea-afc5-330c94fb51ed)
 Configuration for cache redirection policy resource.
 
-### [Invoke-ADCGetCrpolicybinding](cache-redirection/crpolicy_binding/6bf7ecd8-86f3-4a64-93d4-cafef565c561)
+### [Invoke-ADCGetCrpolicybinding](configuration/cache-redirection/crpolicy_binding/da112351-89f0-4c64-8819-a780d3dca279)
 Binding object which returns the resources bound to crpolicy.
 
-### [Invoke-ADCGetCrpolicycrvserverbinding](cache-redirection/crpolicy_crvserver_binding/621beada-9ac5-4512-9f65-d6cb3110b4c3)
+### [Invoke-ADCGetCrpolicycrvserverbinding](configuration/cache-redirection/crpolicy_crvserver_binding/37ccd8e3-0d43-488e-a869-a17540f32f3f)
 Binding object showing the crvserver that can be bound to crpolicy.
 
-### [Invoke-ADCRenameCrvserver](cache-redirection/crvserver/bda4e08d-8df3-467f-b2a5-9d10c87bcd2e)
+### [Invoke-ADCDisableCrvserver](configuration/cache-redirection/crvserver/ce3e144e-3203-4b02-814c-1f636899450b)
 Configuration for CR virtual server resource.
 
-### [Invoke-ADCDisableCrvserver](cache-redirection/crvserver/b1ea64fe-080d-4e46-8f2e-9fbfbb266189)
+### [Invoke-ADCEnableCrvserver](configuration/cache-redirection/crvserver/491e8cbc-e074-401b-95bd-d318c405f945)
 Configuration for CR virtual server resource.
 
-### [Invoke-ADCGetCrvserverStats](cache-redirection/crvserver/10e613bc-9fbc-4533-8346-e4377cd3b9fc)
-Statistics for CR virtual server resource.
-
-### [Invoke-ADCGetCrvserver](cache-redirection/crvserver/b7d70df1-003d-4f8b-bc93-d3eec87a23d9)
+### [Invoke-ADCGetCrvserver](configuration/cache-redirection/crvserver/9ce6d604-eb5f-4e49-8ed9-07bb1c35c62f)
 Configuration for CR virtual server resource.
 
-### [Invoke-ADCEnableCrvserver](cache-redirection/crvserver/ae071fc7-1ae2-41ed-b789-f47015f3e773)
+### [Invoke-ADCRenameCrvserver](configuration/cache-redirection/crvserver/f09aa7a8-190b-4ebd-86d8-896e7d86b41e)
 Configuration for CR virtual server resource.
 
-### [Invoke-ADCDeleteCrvserver](cache-redirection/crvserver/f128148c-59fd-4e38-91b5-fb4d91f23ed6)
+### [Invoke-ADCDeleteCrvserver](configuration/cache-redirection/crvserver/82d6c1b7-648c-45e4-9d92-eef0e8df49b8)
 Configuration for CR virtual server resource.
 
-### [Invoke-ADCAddCrvserver](cache-redirection/crvserver/e2d05bb5-2797-49d5-b866-957ff52958ee)
+### [Invoke-ADCAddCrvserver](configuration/cache-redirection/crvserver/de95c3e2-ed10-4849-948e-256ca9acf665)
 Configuration for CR virtual server resource.
 
-### [Invoke-ADCUnsetCrvserver](cache-redirection/crvserver/63bfee25-8065-43a6-b48e-3ddf8399c447)
+### [Invoke-ADCUnsetCrvserver](configuration/cache-redirection/crvserver/a0d24c6b-72da-4e4e-a395-590b9b9ae34f)
 Configuration for CR virtual server resource.
 
-### [Invoke-ADCUpdateCrvserver](cache-redirection/crvserver/c1a73a96-2199-426b-bbff-706210f62ec8)
+### [Invoke-ADCUpdateCrvserver](configuration/cache-redirection/crvserver/ad3b6b0e-39cd-4634-bbe7-944400a6328f)
 Configuration for CR virtual server resource.
 
-### [Invoke-ADCGetCrvserveranalyticsprofilebinding](cache-redirection/crvserver_analyticsprofile_binding/75b731b2-d996-4130-9c32-582bba03ace7)
+### [Invoke-ADCGetCrvserveranalyticsprofilebinding](configuration/cache-redirection/crvserver_analyticsprofile_binding/63457bff-413e-4e2f-a7e1-ca7a06458217)
 Binding object showing the analyticsprofile that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvserveranalyticsprofilebinding](cache-redirection/crvserver_analyticsprofile_binding/d2e0105a-8dc0-4790-bfee-80fe24887b2b)
+### [Invoke-ADCDeleteCrvserveranalyticsprofilebinding](configuration/cache-redirection/crvserver_analyticsprofile_binding/07eb0afc-0b3a-47fb-a60c-601886eec1cb)
 Binding object showing the analyticsprofile that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvserveranalyticsprofilebinding](cache-redirection/crvserver_analyticsprofile_binding/f741a87b-61a0-45c2-ad2a-d5e33f2490e3)
+### [Invoke-ADCAddCrvserveranalyticsprofilebinding](configuration/cache-redirection/crvserver_analyticsprofile_binding/de5de649-5530-4757-bc89-ba61e38bd37e)
 Binding object showing the analyticsprofile that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvserverappflowpolicybinding](cache-redirection/crvserver_appflowpolicy_binding/80010729-eb25-4b73-9d7d-185a5ca64255)
+### [Invoke-ADCGetCrvserverappflowpolicybinding](configuration/cache-redirection/crvserver_appflowpolicy_binding/55be5911-4bdb-40de-ba0d-2cdb200b504d)
 Binding object showing the appflowpolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvserverappflowpolicybinding](cache-redirection/crvserver_appflowpolicy_binding/1857f3af-fdd1-4353-9ca5-5c869be4f27a)
+### [Invoke-ADCDeleteCrvserverappflowpolicybinding](configuration/cache-redirection/crvserver_appflowpolicy_binding/b15a27e8-157f-48ba-9e9f-f9d570e24ec6)
 Binding object showing the appflowpolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvserverappflowpolicybinding](cache-redirection/crvserver_appflowpolicy_binding/64724945-2555-4e0c-a6a1-47f71d583e1d)
+### [Invoke-ADCAddCrvserverappflowpolicybinding](configuration/cache-redirection/crvserver_appflowpolicy_binding/0ce05ab7-1955-4949-8e7a-c10e70695c87)
 Binding object showing the appflowpolicy that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvserverappfwpolicybinding](cache-redirection/crvserver_appfwpolicy_binding/17721d93-80bc-4d09-a7e7-ffda6f7c0696)
+### [Invoke-ADCGetCrvserverappfwpolicybinding](configuration/cache-redirection/crvserver_appfwpolicy_binding/b266f0d6-5afb-43ee-aa3b-5efe773bd2bd)
 Binding object showing the appfwpolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvserverappfwpolicybinding](cache-redirection/crvserver_appfwpolicy_binding/1b06643b-9170-4852-8426-b8ac9995d8a3)
+### [Invoke-ADCDeleteCrvserverappfwpolicybinding](configuration/cache-redirection/crvserver_appfwpolicy_binding/1b6fbfde-fdd5-45b5-8047-9e8333514143)
 Binding object showing the appfwpolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvserverappfwpolicybinding](cache-redirection/crvserver_appfwpolicy_binding/37ac43ac-9b64-4d3c-9964-2d857eb16f48)
+### [Invoke-ADCAddCrvserverappfwpolicybinding](configuration/cache-redirection/crvserver_appfwpolicy_binding/aba7ea69-ec58-4820-9e4c-1eb618afa6c4)
 Binding object showing the appfwpolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvserverappqoepolicybinding](cache-redirection/crvserver_appqoepolicy_binding/ad9b27c8-0b3e-4334-aeca-5bd036e89725)
+### [Invoke-ADCGetCrvserverappqoepolicybinding](configuration/cache-redirection/crvserver_appqoepolicy_binding/9aed3d61-e013-4bf7-be55-889903c3814e)
 Binding object showing the appqoepolicy that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvserverappqoepolicybinding](cache-redirection/crvserver_appqoepolicy_binding/0515164e-fcdf-40d5-93c1-fd3b4220da9d)
+### [Invoke-ADCDeleteCrvserverappqoepolicybinding](configuration/cache-redirection/crvserver_appqoepolicy_binding/a17722d0-60a9-448a-ae69-ca7b1e468b78)
 Binding object showing the appqoepolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvserverappqoepolicybinding](cache-redirection/crvserver_appqoepolicy_binding/7a81c657-87b7-49ea-8b21-facbc40e80bf)
+### [Invoke-ADCAddCrvserverappqoepolicybinding](configuration/cache-redirection/crvserver_appqoepolicy_binding/90e2085e-3914-44ff-a9c6-3ad7c97b4192)
 Binding object showing the appqoepolicy that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvserverbinding](cache-redirection/crvserver_binding/4c8adf85-4297-4f8d-8de5-d0bc6a04d10f)
+### [Invoke-ADCGetCrvserverbinding](configuration/cache-redirection/crvserver_binding/3c2c01d9-0de8-46c7-ba41-3ec93e9e0366)
 Binding object which returns the resources bound to crvserver.
 
-### [Invoke-ADCGetCrvservercachepolicybinding](cache-redirection/crvserver_cachepolicy_binding/fd9cc753-9678-4b86-9f4d-97bf64452c09)
+### [Invoke-ADCGetCrvservercachepolicybinding](configuration/cache-redirection/crvserver_cachepolicy_binding/fdef8f67-7a9d-436f-9c5f-fd7c01302eca)
 Binding object showing the cachepolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvservercachepolicybinding](cache-redirection/crvserver_cachepolicy_binding/1c49413f-c7db-4a21-9620-cc8320cc4fc5)
+### [Invoke-ADCDeleteCrvservercachepolicybinding](configuration/cache-redirection/crvserver_cachepolicy_binding/f92048c8-ef1e-468e-b261-ee62822c7a6b)
 Binding object showing the cachepolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvservercachepolicybinding](cache-redirection/crvserver_cachepolicy_binding/54e7e29a-98ee-4995-b6b2-d02e49616f11)
+### [Invoke-ADCAddCrvservercachepolicybinding](configuration/cache-redirection/crvserver_cachepolicy_binding/115e85a9-40b2-4bf5-b33d-501e660ecefc)
 Binding object showing the cachepolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvservercmppolicybinding](cache-redirection/crvserver_cmppolicy_binding/5918f8f2-ea30-491a-bbf7-dffcb1c0835e)
+### [Invoke-ADCGetCrvservercmppolicybinding](configuration/cache-redirection/crvserver_cmppolicy_binding/8c383ad4-6134-44f4-b379-318c34c732fd)
 Binding object showing the cmppolicy that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvservercmppolicybinding](cache-redirection/crvserver_cmppolicy_binding/8ce962e5-dcf8-41ee-87f5-c2b39a67216e)
+### [Invoke-ADCDeleteCrvservercmppolicybinding](configuration/cache-redirection/crvserver_cmppolicy_binding/8a844f62-148f-4bcd-ace4-53d88934a942)
 Binding object showing the cmppolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvservercmppolicybinding](cache-redirection/crvserver_cmppolicy_binding/bd4bb915-eb3a-4304-84ce-61cd9ce2bfb3)
+### [Invoke-ADCAddCrvservercmppolicybinding](configuration/cache-redirection/crvserver_cmppolicy_binding/aa447d0d-1c96-489f-8971-0c4096964059)
 Binding object showing the cmppolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvservercrpolicybinding](cache-redirection/crvserver_crpolicy_binding/84f09f8d-ad6d-4e5a-b4aa-a41d90b4a449)
+### [Invoke-ADCGetCrvservercrpolicybinding](configuration/cache-redirection/crvserver_crpolicy_binding/1ce13550-d0b0-4ba7-8926-9f1ea638c42a)
 Binding object showing the crpolicy that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvservercrpolicybinding](cache-redirection/crvserver_crpolicy_binding/741577ad-971f-4b32-8ff2-d74a6fb3f3bc)
+### [Invoke-ADCDeleteCrvservercrpolicybinding](configuration/cache-redirection/crvserver_crpolicy_binding/fc16aac1-2950-4979-a271-0e168d7798c6)
 Binding object showing the crpolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvservercrpolicybinding](cache-redirection/crvserver_crpolicy_binding/4d2dda3c-01e3-423d-a1c7-10a19e6f0f94)
+### [Invoke-ADCAddCrvservercrpolicybinding](configuration/cache-redirection/crvserver_crpolicy_binding/1be0a7c7-aad0-49ce-ac5b-79c9f30440ce)
 Binding object showing the crpolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvservercspolicybinding](cache-redirection/crvserver_cspolicy_binding/6eaa54b8-38a3-470a-b5c1-dcd5db00bf92)
+### [Invoke-ADCGetCrvservercspolicybinding](configuration/cache-redirection/crvserver_cspolicy_binding/ff40de36-f2ac-4f2b-9409-6c38bf23c8d6)
 Binding object showing the cspolicy that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvservercspolicybinding](cache-redirection/crvserver_cspolicy_binding/9876f965-c9bc-4170-94dd-25732dd7d751)
+### [Invoke-ADCDeleteCrvservercspolicybinding](configuration/cache-redirection/crvserver_cspolicy_binding/c369823c-9075-4505-af55-48b891c67375)
 Binding object showing the cspolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvservercspolicybinding](cache-redirection/crvserver_cspolicy_binding/f1b2a38c-4729-4052-a618-fda43753d144)
+### [Invoke-ADCAddCrvservercspolicybinding](configuration/cache-redirection/crvserver_cspolicy_binding/0eaf50f4-5955-446b-9121-979b77246506)
 Binding object showing the cspolicy that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvserverfeopolicybinding](cache-redirection/crvserver_feopolicy_binding/16df7f81-21a6-4f1f-8c99-6cc811d246b7)
+### [Invoke-ADCGetCrvserverfeopolicybinding](configuration/cache-redirection/crvserver_feopolicy_binding/521c75e8-b7bc-42d8-b020-98817e083328)
 Binding object showing the feopolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvserverfeopolicybinding](cache-redirection/crvserver_feopolicy_binding/4c32ada6-ee90-4942-96d1-a09ed54e4a34)
+### [Invoke-ADCDeleteCrvserverfeopolicybinding](configuration/cache-redirection/crvserver_feopolicy_binding/8607d837-4a38-4b42-9521-42c9df254d8a)
 Binding object showing the feopolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvserverfeopolicybinding](cache-redirection/crvserver_feopolicy_binding/05b5edcd-f19b-4448-b219-92eb91d3a942)
+### [Invoke-ADCAddCrvserverfeopolicybinding](configuration/cache-redirection/crvserver_feopolicy_binding/3a981fb4-e418-45c0-8a46-7a65f59b1fdd)
 Binding object showing the feopolicy that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvserverfilterpolicybinding](cache-redirection/crvserver_filterpolicy_binding/85f07c42-7917-4cef-b950-e0a4d435b76a)
+### [Invoke-ADCGetCrvserverfilterpolicybinding](configuration/cache-redirection/crvserver_filterpolicy_binding/9a7ee9bd-e637-43e2-9af4-1c409c4d7e18)
 Binding object showing the filterpolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvserverfilterpolicybinding](cache-redirection/crvserver_filterpolicy_binding/2f073280-6952-4444-90a2-7b2bdd1e583a)
+### [Invoke-ADCDeleteCrvserverfilterpolicybinding](configuration/cache-redirection/crvserver_filterpolicy_binding/f2b0a6f4-b3d6-44aa-b9cf-a67b8ee77f7a)
 Binding object showing the filterpolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvserverfilterpolicybinding](cache-redirection/crvserver_filterpolicy_binding/2381a6d4-5f06-4fa6-a5ee-4372b8302f03)
+### [Invoke-ADCAddCrvserverfilterpolicybinding](configuration/cache-redirection/crvserver_filterpolicy_binding/b75db4ea-3b42-4c58-a3e4-76745bdd8be5)
 Binding object showing the filterpolicy that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvservericapolicybinding](cache-redirection/crvserver_icapolicy_binding/97da74a6-f19b-48b1-8d17-a2572b50e067)
+### [Invoke-ADCGetCrvservericapolicybinding](configuration/cache-redirection/crvserver_icapolicy_binding/bddb14c7-93c9-417b-a879-ceccb4fec6e0)
 Binding object showing the icapolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvservericapolicybinding](cache-redirection/crvserver_icapolicy_binding/a807ddba-7f11-4605-874f-c2468a98fe10)
+### [Invoke-ADCDeleteCrvservericapolicybinding](configuration/cache-redirection/crvserver_icapolicy_binding/91db2c4e-46b0-41b2-9878-e7d54c652c24)
 Binding object showing the icapolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvservericapolicybinding](cache-redirection/crvserver_icapolicy_binding/13e50053-c1ad-44c0-86b2-6dcb388c8d0c)
+### [Invoke-ADCAddCrvservericapolicybinding](configuration/cache-redirection/crvserver_icapolicy_binding/69b64aeb-f134-4f46-98c3-06c089254c1b)
 Binding object showing the icapolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvserverlbvserverbinding](cache-redirection/crvserver_lbvserver_binding/53e6aedf-6a12-4f64-8544-60fa40f71ecf)
+### [Invoke-ADCGetCrvserverlbvserverbinding](configuration/cache-redirection/crvserver_lbvserver_binding/a2e94826-3839-4e49-a183-486237603ea8)
 Binding object showing the lbvserver that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvserverlbvserverbinding](cache-redirection/crvserver_lbvserver_binding/7be3115a-1a12-4bf6-ae51-b210f4b9375a)
+### [Invoke-ADCDeleteCrvserverlbvserverbinding](configuration/cache-redirection/crvserver_lbvserver_binding/5588b851-2d3a-485a-840e-e7f1a045489a)
 Binding object showing the lbvserver that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvserverlbvserverbinding](cache-redirection/crvserver_lbvserver_binding/4a8de9d9-2fea-473e-bd55-d36a2acc500f)
+### [Invoke-ADCAddCrvserverlbvserverbinding](configuration/cache-redirection/crvserver_lbvserver_binding/408a595a-64b8-4b2e-ace2-5c1590bdca07)
 Binding object showing the lbvserver that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvserverpolicymapbinding](cache-redirection/crvserver_policymap_binding/b806e47f-e121-42fa-8585-4a195755521e)
+### [Invoke-ADCGetCrvserverpolicymapbinding](configuration/cache-redirection/crvserver_policymap_binding/ae83dc43-c66a-4f61-b73b-a452025ffd8f)
 Binding object showing the policymap that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvserverpolicymapbinding](cache-redirection/crvserver_policymap_binding/3e7b6bd7-749e-4c86-b24c-9e5f3e0698d5)
+### [Invoke-ADCDeleteCrvserverpolicymapbinding](configuration/cache-redirection/crvserver_policymap_binding/c33a69f7-2cd5-4946-832f-6e9c8d7ea17c)
 Binding object showing the policymap that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvserverpolicymapbinding](cache-redirection/crvserver_policymap_binding/2834b3e1-414c-4bf1-8c60-d94fdc06a00a)
+### [Invoke-ADCAddCrvserverpolicymapbinding](configuration/cache-redirection/crvserver_policymap_binding/86ce5b08-8bd0-46d3-ace7-28030bce899d)
 Binding object showing the policymap that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvserverresponderpolicybinding](cache-redirection/crvserver_responderpolicy_binding/6713417b-3e4d-4304-8cb3-1bfa17779049)
+### [Invoke-ADCGetCrvserverresponderpolicybinding](configuration/cache-redirection/crvserver_responderpolicy_binding/4038e6a7-7c77-4f1c-94bd-c04ddcab8a20)
 Binding object showing the responderpolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvserverresponderpolicybinding](cache-redirection/crvserver_responderpolicy_binding/8da10ebf-a206-4a61-9fce-288f8057f253)
+### [Invoke-ADCDeleteCrvserverresponderpolicybinding](configuration/cache-redirection/crvserver_responderpolicy_binding/4c7ec963-4ba5-47c1-a9dd-4c339e2b5544)
 Binding object showing the responderpolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvserverresponderpolicybinding](cache-redirection/crvserver_responderpolicy_binding/0eb7c093-841a-4dca-b697-a019e893bc3e)
+### [Invoke-ADCAddCrvserverresponderpolicybinding](configuration/cache-redirection/crvserver_responderpolicy_binding/bc548041-db8c-464a-8671-29358bac7285)
 Binding object showing the responderpolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvserverrewritepolicybinding](cache-redirection/crvserver_rewritepolicy_binding/2fe1160b-a4c2-4ea2-b0f8-6f2b60b8829b)
+### [Invoke-ADCGetCrvserverrewritepolicybinding](configuration/cache-redirection/crvserver_rewritepolicy_binding/17bc61eb-03ac-42ec-b89a-0319398b6fb4)
 Binding object showing the rewritepolicy that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvserverrewritepolicybinding](cache-redirection/crvserver_rewritepolicy_binding/fbeeeeef-2168-4a60-991f-c26d135ad8de)
+### [Invoke-ADCDeleteCrvserverrewritepolicybinding](configuration/cache-redirection/crvserver_rewritepolicy_binding/c4130270-4be4-4b3f-9732-0f4b360a5a1d)
 Binding object showing the rewritepolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvserverrewritepolicybinding](cache-redirection/crvserver_rewritepolicy_binding/a1ea6cef-efdc-4d8b-bcd6-5eabbd5fb751)
+### [Invoke-ADCAddCrvserverrewritepolicybinding](configuration/cache-redirection/crvserver_rewritepolicy_binding/9a5c91a2-4084-477f-87af-3445ac990be6)
 Binding object showing the rewritepolicy that can be bound to crvserver.
 
-### [Invoke-ADCAddCrvserverspilloverpolicybinding](cache-redirection/crvserver_spilloverpolicy_binding/cbfbb132-7f32-4da4-8fc8-f935864b9040)
+### [Invoke-ADCGetCrvserverspilloverpolicybinding](configuration/cache-redirection/crvserver_spilloverpolicy_binding/6769cec7-6bfe-4434-9c58-f753c1cfebc3)
 Binding object showing the spilloverpolicy that can be bound to crvserver.
 
-### [Invoke-ADCGetCrvserverspilloverpolicybinding](cache-redirection/crvserver_spilloverpolicy_binding/fd5f41bf-9ff5-467d-a41b-d731b40f099b)
+### [Invoke-ADCDeleteCrvserverspilloverpolicybinding](configuration/cache-redirection/crvserver_spilloverpolicy_binding/9e069a9c-807b-4cf0-879a-780c1dc468c6)
 Binding object showing the spilloverpolicy that can be bound to crvserver.
 
-### [Invoke-ADCDeleteCrvserverspilloverpolicybinding](cache-redirection/crvserver_spilloverpolicy_binding/f841e125-2ab4-4a4f-94f7-6bb4d57038c4)
+### [Invoke-ADCAddCrvserverspilloverpolicybinding](configuration/cache-redirection/crvserver_spilloverpolicy_binding/7553a367-42bd-4b72-8611-b08025ec405f)
 Binding object showing the spilloverpolicy that can be bound to crvserver.
 
 

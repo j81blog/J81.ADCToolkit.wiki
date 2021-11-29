@@ -2,136 +2,133 @@
 ## Description
 AppFlow configuration.
 
-### [Invoke-ADCGetAppflowStats](appflow/appflow/96ca989c-8581-483b-878f-30fe3ada0560)
-Statistics for appflow.
-
-### [Invoke-ADCAddAppflowaction](appflow/appflowaction/a5b1bd8b-4a79-467e-ab9e-629f26ff5244)
+### [Invoke-ADCUpdateAppflowaction](configuration/appflow/appflowaction/4e803766-877c-41cb-8193-55f343971b53)
 Configuration for AppFlow action resource.
 
-### [Invoke-ADCGetAppflowaction](appflow/appflowaction/5022debe-ca45-4279-9d0e-bd2ff1c5d534)
+### [Invoke-ADCAddAppflowaction](configuration/appflow/appflowaction/0cd824ea-649f-416c-a41a-45fd806ab42a)
 Configuration for AppFlow action resource.
 
-### [Invoke-ADCRenameAppflowaction](appflow/appflowaction/fb136a3f-604d-465e-9f95-0588d9dca61b)
+### [Invoke-ADCGetAppflowaction](configuration/appflow/appflowaction/4c66bb98-9dd5-47ef-ace0-eaf99006142b)
 Configuration for AppFlow action resource.
 
-### [Invoke-ADCUnsetAppflowaction](appflow/appflowaction/e825dd5a-cf37-4511-a35a-379eaa0895a8)
+### [Invoke-ADCRenameAppflowaction](configuration/appflow/appflowaction/0dd28850-3640-4c8a-a386-b47b43837e35)
 Configuration for AppFlow action resource.
 
-### [Invoke-ADCDeleteAppflowaction](appflow/appflowaction/0c6dfb15-3a2c-462a-82bb-8c32cca1df3a)
+### [Invoke-ADCUnsetAppflowaction](configuration/appflow/appflowaction/ec883ba4-a8f3-41c9-b131-2a2bc623abee)
 Configuration for AppFlow action resource.
 
-### [Invoke-ADCUpdateAppflowaction](appflow/appflowaction/c93fe4b5-e0bd-4646-8e4b-27342282051a)
+### [Invoke-ADCDeleteAppflowaction](configuration/appflow/appflowaction/106f533f-057c-4ccb-9776-ea4d1fd9907b)
 Configuration for AppFlow action resource.
 
-### [Invoke-ADCAddAppflowactionanalyticsprofilebinding](appflow/appflowaction_analyticsprofile_binding/d06fbbe3-7592-45c8-97e1-52aba5cb8f46)
+### [Invoke-ADCGetAppflowactionanalyticsprofilebinding](configuration/appflow/appflowaction_analyticsprofile_binding/f8366517-de6c-4603-84bb-39335e1c389a)
 Binding object showing the analyticsprofile that can be bound to appflowaction.
 
-### [Invoke-ADCGetAppflowactionanalyticsprofilebinding](appflow/appflowaction_analyticsprofile_binding/d76911c1-e300-4dbb-8fdb-1410f9712326)
+### [Invoke-ADCDeleteAppflowactionanalyticsprofilebinding](configuration/appflow/appflowaction_analyticsprofile_binding/557371f2-2bea-456b-bde1-6636ad81a5c5)
 Binding object showing the analyticsprofile that can be bound to appflowaction.
 
-### [Invoke-ADCDeleteAppflowactionanalyticsprofilebinding](appflow/appflowaction_analyticsprofile_binding/84113905-c1f5-4222-8563-dfa74bfcb570)
+### [Invoke-ADCAddAppflowactionanalyticsprofilebinding](configuration/appflow/appflowaction_analyticsprofile_binding/a788acaf-df30-4cbe-804d-24a7e92d3797)
 Binding object showing the analyticsprofile that can be bound to appflowaction.
 
-### [Invoke-ADCGetAppflowactionbinding](appflow/appflowaction_binding/7b01806f-501e-4bc7-9d02-d8791434ebd3)
+### [Invoke-ADCGetAppflowactionbinding](configuration/appflow/appflowaction_binding/1ce68b6b-fd13-4115-8d20-9b87f9d595d0)
 Binding object which returns the resources bound to appflowaction.
 
-### [Invoke-ADCUpdateAppflowcollector](appflow/appflowcollector/d6cfb622-1f1b-4254-a61b-dfe51389cee3)
+### [Invoke-ADCAddAppflowcollector](configuration/appflow/appflowcollector/7cbae9f8-e3f1-4cf1-9fdd-2b1bafcf2d05)
 Configuration for AppFlow collector resource.
 
-### [Invoke-ADCDeleteAppflowcollector](appflow/appflowcollector/7659691d-1c44-495d-a993-d24aced75f88)
+### [Invoke-ADCUpdateAppflowcollector](configuration/appflow/appflowcollector/d602e127-4c70-4575-ba46-5bcadf4b63ad)
 Configuration for AppFlow collector resource.
 
-### [Invoke-ADCGetAppflowcollector](appflow/appflowcollector/fd882257-e1b6-4412-9948-62d4c96c32b7)
+### [Invoke-ADCGetAppflowcollector](configuration/appflow/appflowcollector/58d7b943-3e65-40a3-8671-b8f716042168)
 Configuration for AppFlow collector resource.
 
-### [Invoke-ADCRenameAppflowcollector](appflow/appflowcollector/730cb758-f05b-49fe-b7a9-1a864d86fa8e)
+### [Invoke-ADCRenameAppflowcollector](configuration/appflow/appflowcollector/60af9724-8912-4eba-a730-e66bbe20a668)
 Configuration for AppFlow collector resource.
 
-### [Invoke-ADCUnsetAppflowcollector](appflow/appflowcollector/a30d91a7-2d51-4908-9d6a-9eb57724ef97)
+### [Invoke-ADCUnsetAppflowcollector](configuration/appflow/appflowcollector/8b154869-7e00-4c2d-82c5-88a8cbcc8a9f)
 Configuration for AppFlow collector resource.
 
-### [Invoke-ADCAddAppflowcollector](appflow/appflowcollector/de9dcd17-c964-4a3d-b01a-d4d76fffd2e0)
+### [Invoke-ADCDeleteAppflowcollector](configuration/appflow/appflowcollector/e62c9808-11e4-4e0b-8987-fa530f771618)
 Configuration for AppFlow collector resource.
 
-### [Invoke-ADCDeleteAppflowglobalappflowpolicybinding](appflow/appflowglobal_appflowpolicy_binding/e864d117-6cec-4170-915c-8306f3270dfb)
+### [Invoke-ADCGetAppflowglobalappflowpolicybinding](configuration/appflow/appflowglobal_appflowpolicy_binding/5cea8d29-b765-4fa4-b1db-2ffce0ad85e0)
 Binding object showing the appflowpolicy that can be bound to appflowglobal.
 
-### [Invoke-ADCGetAppflowglobalappflowpolicybinding](appflow/appflowglobal_appflowpolicy_binding/cb0f2960-19ef-4dfe-a61e-0f813cb6ac89)
+### [Invoke-ADCDeleteAppflowglobalappflowpolicybinding](configuration/appflow/appflowglobal_appflowpolicy_binding/d577d070-0972-4f96-b33b-5bfef590186a)
 Binding object showing the appflowpolicy that can be bound to appflowglobal.
 
-### [Invoke-ADCAddAppflowglobalappflowpolicybinding](appflow/appflowglobal_appflowpolicy_binding/46c06888-4a9f-4d58-bb61-7bf499bb6ca1)
+### [Invoke-ADCAddAppflowglobalappflowpolicybinding](configuration/appflow/appflowglobal_appflowpolicy_binding/0b3518b2-d4e3-44d0-ae0b-1e0117da9254)
 Binding object showing the appflowpolicy that can be bound to appflowglobal.
 
-### [Invoke-ADCGetAppflowglobalbinding](appflow/appflowglobal_binding/0e740ccc-db98-4b53-9967-fc9bedb89daf)
+### [Invoke-ADCGetAppflowglobalbinding](configuration/appflow/appflowglobal_binding/02b1f150-2908-4298-84e7-783d3878fecf)
 Binding object which returns the resources bound to appflowglobal.
 
-### [Invoke-ADCUpdateAppflowparam](appflow/appflowparam/f7a88128-833c-4b00-897f-1f43b01bdb5c)
+### [Invoke-ADCGetAppflowparam](configuration/appflow/appflowparam/9c0b45be-ac7f-4ad3-81d2-74a2fc801fca)
 Configuration for AppFlow parameter resource.
 
-### [Invoke-ADCGetAppflowparam](appflow/appflowparam/3d281b6d-894e-4284-bbd7-2bb9a0c93054)
+### [Invoke-ADCUpdateAppflowparam](configuration/appflow/appflowparam/3b7f23bc-72b8-4b69-9762-154cfc2cf2b3)
 Configuration for AppFlow parameter resource.
 
-### [Invoke-ADCUnsetAppflowparam](appflow/appflowparam/d64831cf-6423-4b33-ac0c-8b74dcc7f9a0)
+### [Invoke-ADCUnsetAppflowparam](configuration/appflow/appflowparam/74859543-fe0a-4670-a907-105a31086977)
 Configuration for AppFlow parameter resource.
 
-### [Invoke-ADCAddAppflowpolicy](appflow/appflowpolicy/3b18eee3-5e5d-461c-b495-c4014067b6ee)
+### [Invoke-ADCUnsetAppflowpolicy](configuration/appflow/appflowpolicy/055ac3b5-b759-4492-83c5-816aebcbbb98)
 Configuration for AppFlow policy resource.
 
-### [Invoke-ADCGetAppflowpolicy](appflow/appflowpolicy/765224ea-d00d-4835-b08e-8441c3ebf07c)
+### [Invoke-ADCAddAppflowpolicy](configuration/appflow/appflowpolicy/a045ed66-8ddf-4c7d-8612-a2511b8759a9)
 Configuration for AppFlow policy resource.
 
-### [Invoke-ADCRenameAppflowpolicy](appflow/appflowpolicy/569cedbe-5362-43df-8b18-057399e6211d)
+### [Invoke-ADCGetAppflowpolicy](configuration/appflow/appflowpolicy/aca6ff58-9b6d-4aef-8b39-c207feaa34e7)
 Configuration for AppFlow policy resource.
 
-### [Invoke-ADCDeleteAppflowpolicy](appflow/appflowpolicy/cfabebde-f551-47c5-bcdc-1cc4735ffdf4)
+### [Invoke-ADCRenameAppflowpolicy](configuration/appflow/appflowpolicy/8c3c6ee1-097e-485d-ab65-8be0622d8dec)
 Configuration for AppFlow policy resource.
 
-### [Invoke-ADCUpdateAppflowpolicy](appflow/appflowpolicy/f5632e26-d21e-4e26-b66c-16b479f9dd46)
+### [Invoke-ADCDeleteAppflowpolicy](configuration/appflow/appflowpolicy/bde5e3c8-b4ee-416f-a23d-2086ba652441)
 Configuration for AppFlow policy resource.
 
-### [Invoke-ADCUnsetAppflowpolicy](appflow/appflowpolicy/adda6cd6-6e42-4a9c-a580-9f1a1dfd3ff8)
+### [Invoke-ADCUpdateAppflowpolicy](configuration/appflow/appflowpolicy/e684454a-6423-4c0a-b391-3c4554a12c19)
 Configuration for AppFlow policy resource.
 
-### [Invoke-ADCGetAppflowpolicyappflowglobalbinding](appflow/appflowpolicy_appflowglobal_binding/b7f8c8df-3e0a-40cb-9336-5468ad8fc530)
+### [Invoke-ADCGetAppflowpolicyappflowglobalbinding](configuration/appflow/appflowpolicy_appflowglobal_binding/f82b1fba-b477-4975-998a-5108dde1ef07)
 Binding object showing the appflowglobal that can be bound to appflowpolicy.
 
-### [Invoke-ADCGetAppflowpolicyappflowpolicylabelbinding](appflow/appflowpolicy_appflowpolicylabel_binding/03974569-1f39-482a-8a24-c74913a0c4e3)
+### [Invoke-ADCGetAppflowpolicyappflowpolicylabelbinding](configuration/appflow/appflowpolicy_appflowpolicylabel_binding/ea5368e8-dbf1-4484-a45b-8eb17b48f625)
 Binding object showing the appflowpolicylabel that can be bound to appflowpolicy.
 
-### [Invoke-ADCGetAppflowpolicybinding](appflow/appflowpolicy_binding/abdd2c62-f9e2-453f-9274-ddba6a20cbb8)
+### [Invoke-ADCGetAppflowpolicybinding](configuration/appflow/appflowpolicy_binding/fc38fa6c-6620-4eb3-89d5-1500c607bfad)
 Binding object which returns the resources bound to appflowpolicy.
 
-### [Invoke-ADCGetAppflowpolicycsvserverbinding](appflow/appflowpolicy_csvserver_binding/99e628b7-61c3-4606-b26e-78e4cee38cd7)
+### [Invoke-ADCGetAppflowpolicycsvserverbinding](configuration/appflow/appflowpolicy_csvserver_binding/140dde68-3085-4d1b-b3b9-54d08cbe34fd)
 Binding object showing the csvserver that can be bound to appflowpolicy.
 
-### [Invoke-ADCGetAppflowpolicylbvserverbinding](appflow/appflowpolicy_lbvserver_binding/46a4bab2-3fb5-4a99-8958-76efa09663b1)
+### [Invoke-ADCGetAppflowpolicylbvserverbinding](configuration/appflow/appflowpolicy_lbvserver_binding/9e769d9d-a33d-4f29-92de-b31a75d095be)
 Binding object showing the lbvserver that can be bound to appflowpolicy.
 
-### [Invoke-ADCGetAppflowpolicyvpnvserverbinding](appflow/appflowpolicy_vpnvserver_binding/d0357d1f-8a94-40b5-8cfe-f9e794b82e2d)
+### [Invoke-ADCGetAppflowpolicyvpnvserverbinding](configuration/appflow/appflowpolicy_vpnvserver_binding/762d513c-38d3-488e-b9bb-c5f5c502a8de)
 Binding object showing the vpnvserver that can be bound to appflowpolicy.
 
-### [Invoke-ADCDeleteAppflowpolicylabel](appflow/appflowpolicylabel/13dbb42d-4824-4031-9545-530be4bdf67e)
+### [Invoke-ADCDeleteAppflowpolicylabel](configuration/appflow/appflowpolicylabel/3d077d14-141a-49ab-ae69-1a97ea3573e2)
 Configuration for AppFlow policy label resource.
 
-### [Invoke-ADCAddAppflowpolicylabel](appflow/appflowpolicylabel/13b9133a-41cf-45ef-a06b-26c1c643de1c)
+### [Invoke-ADCAddAppflowpolicylabel](configuration/appflow/appflowpolicylabel/61d41cb1-04f5-48d6-a708-a447f925681e)
 Configuration for AppFlow policy label resource.
 
-### [Invoke-ADCRenameAppflowpolicylabel](appflow/appflowpolicylabel/5410c7c5-aac4-497e-acc1-ee4b01a8ec75)
+### [Invoke-ADCRenameAppflowpolicylabel](configuration/appflow/appflowpolicylabel/0ef5405b-1f50-4177-9d1d-012fe6bc59f6)
 Configuration for AppFlow policy label resource.
 
-### [Invoke-ADCGetAppflowpolicylabel](appflow/appflowpolicylabel/f3502343-36f3-4d43-a980-d61162d9ac20)
+### [Invoke-ADCGetAppflowpolicylabel](configuration/appflow/appflowpolicylabel/2edf31a6-32e1-4e74-ad8d-3443087541f7)
 Configuration for AppFlow policy label resource.
 
-### [Invoke-ADCAddAppflowpolicylabelappflowpolicybinding](appflow/appflowpolicylabel_appflowpolicy_binding/74da7aaa-99fb-4dfe-8b02-03816011a4be)
+### [Invoke-ADCGetAppflowpolicylabelappflowpolicybinding](configuration/appflow/appflowpolicylabel_appflowpolicy_binding/a2474d83-8a8c-4615-b6d6-4e68c22fac58)
 Binding object showing the appflowpolicy that can be bound to appflowpolicylabel.
 
-### [Invoke-ADCDeleteAppflowpolicylabelappflowpolicybinding](appflow/appflowpolicylabel_appflowpolicy_binding/86bb8597-25e1-4d5c-80cc-d3b0e6428fac)
+### [Invoke-ADCDeleteAppflowpolicylabelappflowpolicybinding](configuration/appflow/appflowpolicylabel_appflowpolicy_binding/99a5acf2-8c9a-40a0-a32c-db9e6c2b85fc)
 Binding object showing the appflowpolicy that can be bound to appflowpolicylabel.
 
-### [Invoke-ADCGetAppflowpolicylabelappflowpolicybinding](appflow/appflowpolicylabel_appflowpolicy_binding/1a297061-6fcf-46da-bdf9-af3e0d1d5401)
+### [Invoke-ADCAddAppflowpolicylabelappflowpolicybinding](configuration/appflow/appflowpolicylabel_appflowpolicy_binding/e86afb56-b131-4c22-8d8f-4dfc7ec1626a)
 Binding object showing the appflowpolicy that can be bound to appflowpolicylabel.
 
-### [Invoke-ADCGetAppflowpolicylabelbinding](appflow/appflowpolicylabel_binding/92ea0469-82e4-4ce9-b25e-82eee16b5d42)
+### [Invoke-ADCGetAppflowpolicylabelbinding](configuration/appflow/appflowpolicylabel_binding/259e0037-b8b4-4524-9a52-b1a61aae460d)
 Binding object which returns the resources bound to appflowpolicylabel.
 
 

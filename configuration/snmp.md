@@ -2,142 +2,139 @@
 ## Description
 SNMP(Simple Network Management Protocol) configuration.
 
-### [Invoke-ADCGetSnmpStats](snmp/snmp/ab80fa9b-d1f1-4e2b-b800-57797867c7c1)
-Statistics for snmp.
-
-### [Invoke-ADCGetSnmpalarm](snmp/snmpalarm/1d469405-af13-4973-a8a6-71f8112de655)
+### [Invoke-ADCDisableSnmpalarm](configuration/snmp/snmpalarm/d5cc0cb0-d06b-4164-8f9a-4fa0a207aff4)
 Configuration for alarm resource.
 
-### [Invoke-ADCUpdateSnmpalarm](snmp/snmpalarm/5ff6c7d4-3ea0-4d06-b941-ef70e9afc917)
+### [Invoke-ADCGetSnmpalarm](configuration/snmp/snmpalarm/c049b177-0569-4afb-992b-330a10abaa55)
 Configuration for alarm resource.
 
-### [Invoke-ADCDisableSnmpalarm](snmp/snmpalarm/0e89808b-3c73-4233-9e7f-600b909edb4e)
+### [Invoke-ADCEnableSnmpalarm](configuration/snmp/snmpalarm/ddbddf6a-8f2f-4283-83ad-0440e1aad901)
 Configuration for alarm resource.
 
-### [Invoke-ADCUnsetSnmpalarm](snmp/snmpalarm/b4f99ad9-bbce-488a-acba-b3149b135050)
+### [Invoke-ADCUpdateSnmpalarm](configuration/snmp/snmpalarm/f78b95f5-2bfb-47d1-bbf2-284e265ae751)
 Configuration for alarm resource.
 
-### [Invoke-ADCEnableSnmpalarm](snmp/snmpalarm/b5ba759b-8272-4173-a1ad-0122b8ed5cb7)
+### [Invoke-ADCUnsetSnmpalarm](configuration/snmp/snmpalarm/459f971d-7cab-4ca3-9b40-206f99d232dd)
 Configuration for alarm resource.
 
-### [Invoke-ADCGetSnmpcommunity](snmp/snmpcommunity/b76d0ff8-138f-471d-8bb6-e383f6951408)
+### [Invoke-ADCGetSnmpcommunity](configuration/snmp/snmpcommunity/154b9033-78bb-4658-bd8f-580f4f96ea4a)
 Configuration for community resource.
 
-### [Invoke-ADCAddSnmpcommunity](snmp/snmpcommunity/2a3d8538-f74c-4c59-bfc8-512e51cf68c2)
+### [Invoke-ADCDeleteSnmpcommunity](configuration/snmp/snmpcommunity/a3e3cff3-a843-414c-b7c6-4ac566bad334)
 Configuration for community resource.
 
-### [Invoke-ADCDeleteSnmpcommunity](snmp/snmpcommunity/7310e287-59d3-4592-bbc9-8f30117c7ab2)
+### [Invoke-ADCAddSnmpcommunity](configuration/snmp/snmpcommunity/7790c59e-128b-47e4-9edf-5b4a614ae1e6)
 Configuration for community resource.
 
-### [Invoke-ADCGetSnmpengineid](snmp/snmpengineid/842367bb-7d31-4d56-ad85-c670940ea4db)
+### [Invoke-ADCGetSnmpengineid](configuration/snmp/snmpengineid/d8ab3cf2-2b24-4923-9592-cda6cf1e0af3)
 Configuration for SNMP engine id resource.
 
-### [Invoke-ADCUpdateSnmpengineid](snmp/snmpengineid/b681fe64-9c59-402d-bc71-d3eb05b38de4)
+### [Invoke-ADCUnsetSnmpengineid](configuration/snmp/snmpengineid/711d2c23-16f0-4709-ae5b-07870fde1f0b)
 Configuration for SNMP engine id resource.
 
-### [Invoke-ADCUnsetSnmpengineid](snmp/snmpengineid/3f3395ef-ed4c-408b-a7df-66f7172d5641)
+### [Invoke-ADCUpdateSnmpengineid](configuration/snmp/snmpengineid/c7b4941f-fb00-4b8f-b784-dc22b40a88fa)
 Configuration for SNMP engine id resource.
 
-### [Invoke-ADCGetSnmpgroup](snmp/snmpgroup/157de893-cd6f-42ce-94dd-d6709076df3e)
+### [Invoke-ADCUpdateSnmpgroup](configuration/snmp/snmpgroup/b3946408-bd3f-48d4-96dc-adac11db98a8)
 Configuration for SNMP group resource.
 
-### [Invoke-ADCDeleteSnmpgroup](snmp/snmpgroup/f65c2135-20d8-40d0-b855-88a0b82a6685)
+### [Invoke-ADCGetSnmpgroup](configuration/snmp/snmpgroup/eeff198d-2e3a-465f-8280-98ca99c35b91)
 Configuration for SNMP group resource.
 
-### [Invoke-ADCAddSnmpgroup](snmp/snmpgroup/fea67892-a099-4aba-9ae3-0104c69131a7)
+### [Invoke-ADCAddSnmpgroup](configuration/snmp/snmpgroup/c0da56d0-9481-490c-9c29-345add19a4dc)
 Configuration for SNMP group resource.
 
-### [Invoke-ADCUpdateSnmpgroup](snmp/snmpgroup/403a64cb-c7d3-4f27-8f36-abd7ec44ab5a)
+### [Invoke-ADCDeleteSnmpgroup](configuration/snmp/snmpgroup/7becaa4c-53b3-4adf-80fe-e5676d5211c1)
 Configuration for SNMP group resource.
 
-### [Invoke-ADCUpdateSnmpmanager](snmp/snmpmanager/70fafabd-c7e9-4088-ab1b-eed9a74589ad)
+### [Invoke-ADCUnsetSnmpmanager](configuration/snmp/snmpmanager/53ba092b-a910-4bd6-99b8-9549ce0d40a8)
 Configuration for manager resource.
 
-### [Invoke-ADCGetSnmpmanager](snmp/snmpmanager/edd4ff62-de52-45cb-8e17-b605b18afa81)
+### [Invoke-ADCGetSnmpmanager](configuration/snmp/snmpmanager/a5e3a957-d248-402e-9545-e292a1bbfafd)
 Configuration for manager resource.
 
-### [Invoke-ADCUnsetSnmpmanager](snmp/snmpmanager/cd2c8367-eac9-4631-90c8-e58ebd597241)
+### [Invoke-ADCUpdateSnmpmanager](configuration/snmp/snmpmanager/c724476a-8015-4835-849f-2137c96dfe15)
 Configuration for manager resource.
 
-### [Invoke-ADCAddSnmpmanager](snmp/snmpmanager/64616c60-c3fd-4e94-8a7d-276a043ae82f)
+### [Invoke-ADCAddSnmpmanager](configuration/snmp/snmpmanager/1fb9fd07-d472-44ab-899b-ebf68baeab10)
 Configuration for manager resource.
 
-### [Invoke-ADCDeleteSnmpmanager](snmp/snmpmanager/301a88e0-05e8-4b4f-8c01-e3d90287da5b)
+### [Invoke-ADCDeleteSnmpmanager](configuration/snmp/snmpmanager/bf737730-acd5-4d6f-8502-56c9ed91a4b5)
 Configuration for manager resource.
 
-### [Invoke-ADCGetSnmpmib](snmp/snmpmib/93e51b4d-3013-4277-a571-9c509796abf2)
+### [Invoke-ADCGetSnmpmib](configuration/snmp/snmpmib/d18fe537-aec0-4d11-ad0e-d71dbe6b641c)
 Configuration for SNMP mib resource.
 
-### [Invoke-ADCUpdateSnmpmib](snmp/snmpmib/567aa40c-6784-4440-a558-e448543b8d53)
+### [Invoke-ADCUnsetSnmpmib](configuration/snmp/snmpmib/6b1acd65-622b-4832-9920-2ede635595ad)
 Configuration for SNMP mib resource.
 
-### [Invoke-ADCUnsetSnmpmib](snmp/snmpmib/d4b510e0-5089-4b98-b154-03edd70e60fb)
+### [Invoke-ADCUpdateSnmpmib](configuration/snmp/snmpmib/6ea67033-4115-462b-9653-c45518bb218b)
 Configuration for SNMP mib resource.
 
-### [Invoke-ADCGetSnmpoid](snmp/snmpoid/a8a6fd6f-16b8-4cb1-98f7-2db88deec995)
+### [Invoke-ADCGetSnmpoid](configuration/snmp/snmpoid/bfd09163-fc1b-4637-a2b9-49f6f09f6607)
 Configuration for SNMP Object Identifier resource.
 
-### [Invoke-ADCUpdateSnmpoption](snmp/snmpoption/4a27e7ca-2b6d-4c40-b21d-8105465f60cc)
+### [Invoke-ADCGetSnmpoption](configuration/snmp/snmpoption/b15220ce-0aa3-4c8e-8e15-702d4f8fc164)
 Configuration for SNMP option resource.
 
-### [Invoke-ADCGetSnmpoption](snmp/snmpoption/02e2093f-a5f7-4d3f-91cf-1c941c68886d)
+### [Invoke-ADCUnsetSnmpoption](configuration/snmp/snmpoption/158845f6-99f0-47fc-8686-df37400bed0c)
 Configuration for SNMP option resource.
 
-### [Invoke-ADCUnsetSnmpoption](snmp/snmpoption/c1fed5d1-305f-4cff-814e-755864de1366)
+### [Invoke-ADCUpdateSnmpoption](configuration/snmp/snmpoption/cb9b5ee9-74f7-4ceb-9af7-b67461c42d8e)
 Configuration for SNMP option resource.
 
-### [Invoke-ADCUnsetSnmptrap](snmp/snmptrap/f0705948-ce80-4480-98d2-57c5fd68ce72)
+### [Invoke-ADCUnsetSnmptrap](configuration/snmp/snmptrap/9c3031d7-67c7-4afc-9dc6-7cb00257b72e)
 Configuration for snmp trap resource.
 
-### [Invoke-ADCGetSnmptrap](snmp/snmptrap/54adcdc1-8d4a-4f70-8ffc-0f0d21043d31)
+### [Invoke-ADCGetSnmptrap](configuration/snmp/snmptrap/6a4cab43-ee6f-4e82-8f2f-926b70cae992)
 Configuration for snmp trap resource.
 
-### [Invoke-ADCAddSnmptrap](snmp/snmptrap/b11737c9-59b7-43d2-8d89-e9327bac223b)
+### [Invoke-ADCUpdateSnmptrap](configuration/snmp/snmptrap/8eb55dbe-690c-40f4-a50a-b7681fa03db2)
 Configuration for snmp trap resource.
 
-### [Invoke-ADCDeleteSnmptrap](snmp/snmptrap/ef72ff10-b4ec-4561-b1de-a11fdcb3b517)
+### [Invoke-ADCAddSnmptrap](configuration/snmp/snmptrap/316f13be-2e6d-472d-97e2-85424bad9960)
 Configuration for snmp trap resource.
 
-### [Invoke-ADCUpdateSnmptrap](snmp/snmptrap/139632fb-6feb-4e5a-9f9b-4860276db9be)
+### [Invoke-ADCDeleteSnmptrap](configuration/snmp/snmptrap/b1b6793a-d831-432c-a58f-a8a021135d46)
 Configuration for snmp trap resource.
 
-### [Invoke-ADCGetSnmptrapbinding](snmp/snmptrap_binding/e53ca05d-59e0-4b17-b48f-29e7d81bb14a)
+### [Invoke-ADCGetSnmptrapbinding](configuration/snmp/snmptrap_binding/e846e765-eac5-4f4b-ac15-bcbaea26c49d)
 Binding object which returns the resources bound to snmptrap.
 
-### [Invoke-ADCAddSnmptrapsnmpuserbinding](snmp/snmptrap_snmpuser_binding/ca507bc2-797a-4532-968f-0617beeb1b0e)
+### [Invoke-ADCGetSnmptrapsnmpuserbinding](configuration/snmp/snmptrap_snmpuser_binding/134993c8-d8d2-41b5-878d-9129ca18b61e)
 Binding object showing the snmpuser that can be bound to snmptrap.
 
-### [Invoke-ADCGetSnmptrapsnmpuserbinding](snmp/snmptrap_snmpuser_binding/c4dafffa-2443-481d-b149-56927fc6340e)
+### [Invoke-ADCDeleteSnmptrapsnmpuserbinding](configuration/snmp/snmptrap_snmpuser_binding/eea2b1e3-8998-4ebe-afcd-27f6ada2d617)
 Binding object showing the snmpuser that can be bound to snmptrap.
 
-### [Invoke-ADCDeleteSnmptrapsnmpuserbinding](snmp/snmptrap_snmpuser_binding/c1b2f67e-2b4e-4c64-8c60-cb2f8e47d041)
+### [Invoke-ADCAddSnmptrapsnmpuserbinding](configuration/snmp/snmptrap_snmpuser_binding/8bba769a-f87c-49ea-982a-22f87cde7857)
 Binding object showing the snmpuser that can be bound to snmptrap.
 
-### [Invoke-ADCGetSnmpuser](snmp/snmpuser/1d499f0c-4939-4d57-b3bd-b886b214224b)
+### [Invoke-ADCUnsetSnmpuser](configuration/snmp/snmpuser/6f7d7e83-5791-4946-97e9-4ae9ac3300fa)
 Configuration for SNMP user resource.
 
-### [Invoke-ADCAddSnmpuser](snmp/snmpuser/4e11db29-e5da-4c8c-8fff-9e8ed150583c)
+### [Invoke-ADCGetSnmpuser](configuration/snmp/snmpuser/1308fe3d-3c3f-4e32-88ff-3266b30288c0)
 Configuration for SNMP user resource.
 
-### [Invoke-ADCUnsetSnmpuser](snmp/snmpuser/1bf9bd30-0ead-403b-ab7a-ab25a8d72af3)
+### [Invoke-ADCUpdateSnmpuser](configuration/snmp/snmpuser/4e6c4348-fe26-42a7-a170-e6819b49af87)
 Configuration for SNMP user resource.
 
-### [Invoke-ADCDeleteSnmpuser](snmp/snmpuser/a4a39701-fc8d-4011-95cf-b8b84973b12e)
+### [Invoke-ADCAddSnmpuser](configuration/snmp/snmpuser/c6903c25-9282-42aa-ab9c-88bab36d4c8a)
 Configuration for SNMP user resource.
 
-### [Invoke-ADCUpdateSnmpuser](snmp/snmpuser/9cd84f37-26df-4f75-ae00-15dadd16f56f)
+### [Invoke-ADCDeleteSnmpuser](configuration/snmp/snmpuser/0239c2a0-e637-4dcc-9e29-87da14eff197)
 Configuration for SNMP user resource.
 
-### [Invoke-ADCGetSnmpview](snmp/snmpview/b44f58a3-7ceb-41e8-aa61-b981a702ddce)
+### [Invoke-ADCUpdateSnmpview](configuration/snmp/snmpview/5a619c59-a16f-4ce8-bf02-1d5df7df582a)
 Configuration for view resource.
 
-### [Invoke-ADCDeleteSnmpview](snmp/snmpview/d5350b3b-ad55-4447-b2d5-0733074a5bc5)
+### [Invoke-ADCGetSnmpview](configuration/snmp/snmpview/66b05824-b011-4c29-9823-9eca93a795b8)
 Configuration for view resource.
 
-### [Invoke-ADCAddSnmpview](snmp/snmpview/6805746e-e1dd-4859-b06a-a73dc68844ad)
+### [Invoke-ADCAddSnmpview](configuration/snmp/snmpview/2ed6e29c-638d-4b24-b741-af92adf8427e)
 Configuration for view resource.
 
-### [Invoke-ADCUpdateSnmpview](snmp/snmpview/b519cb68-8b23-48be-b247-3dd75a5e023d)
+### [Invoke-ADCDeleteSnmpview](configuration/snmp/snmpview/ccb22c2c-70b6-45d3-8acb-22ae481de89c)
 Configuration for view resource.
 
 

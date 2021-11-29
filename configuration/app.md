@@ -2,13 +2,13 @@
 ## Description
 Application
 
-### [Invoke-ADCDeleteApplication](app/application/458e8372-1a02-4a16-9535-f6ce016e9919)
+### [Invoke-ADCDeleteApplication](configuration/app/application/fd337943-6a8f-4625-bb71-2c1a6a9facc1)
 Configuration for application resource.
 
-### [Invoke-ADCExportApplication](app/application/ba20cc70-b88e-4391-91e2-79c6f5da2cf3)
+### [Invoke-ADCExportApplication](configuration/app/application/c59d2a21-0da3-4e9b-8209-32e3dcfeb77d)
 Configuration for application resource.
 
-### [Invoke-ADCImportApplication](app/application/d0a053c5-0aa0-4109-b591-49e3ba40473e)
+### [Invoke-ADCImportApplication](configuration/app/application/96b46064-d839-4cd8-bbc5-efc799bdeb5c)
 Configuration for application resource.
 
 

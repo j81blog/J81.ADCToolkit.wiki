@@ -2,106 +2,103 @@
 ## Description
 ICA configuration.
 
-### [Invoke-ADCUnsetIcaaccessprofile](ica/icaaccessprofile/b31b3e98-f138-435e-9584-1a5f07493eb3)
+### [Invoke-ADCUnsetIcaaccessprofile](configuration/ica/icaaccessprofile/36c1d338-0a9c-4642-97d1-6e8e1647d751)
 Configuration for ica accessprofile resource.
 
-### [Invoke-ADCGetIcaaccessprofile](ica/icaaccessprofile/18158b58-0ac1-4236-ac8f-eb13140ebb1e)
+### [Invoke-ADCGetIcaaccessprofile](configuration/ica/icaaccessprofile/fbda9422-ed92-436b-b0fd-0c5fc8e6b8be)
 Configuration for ica accessprofile resource.
 
-### [Invoke-ADCUpdateIcaaccessprofile](ica/icaaccessprofile/289f5d0c-ddb7-4c79-8404-6055ebafdfd8)
+### [Invoke-ADCUpdateIcaaccessprofile](configuration/ica/icaaccessprofile/03473823-bc57-400b-8ca5-2784593d782a)
 Configuration for ica accessprofile resource.
 
-### [Invoke-ADCAddIcaaccessprofile](ica/icaaccessprofile/af0dc778-1c56-4957-ba88-0808c2c28e3b)
+### [Invoke-ADCAddIcaaccessprofile](configuration/ica/icaaccessprofile/a7a3bcc9-d9a5-4138-a5d5-daf7c5363e69)
 Configuration for ica accessprofile resource.
 
-### [Invoke-ADCDeleteIcaaccessprofile](ica/icaaccessprofile/a3b544c7-0675-4a37-b01d-b2c0b0463be5)
+### [Invoke-ADCDeleteIcaaccessprofile](configuration/ica/icaaccessprofile/84244281-d144-4d1f-a0bb-9f12c32e53ab)
 Configuration for ica accessprofile resource.
 
-### [Invoke-ADCUnsetIcaaction](ica/icaaction/ddde8731-9b69-4a2b-8d36-153f8efa5985)
+### [Invoke-ADCUnsetIcaaction](configuration/ica/icaaction/55448f79-328b-4146-b56a-8e26655fa2ab)
 Configuration for ica action resource.
 
-### [Invoke-ADCRenameIcaaction](ica/icaaction/ae96d260-a1b3-4ca6-9fcf-b3c31f8ee196)
+### [Invoke-ADCRenameIcaaction](configuration/ica/icaaction/5a8264a8-3928-4c74-a92a-36bfd17a8bbe)
 Configuration for ica action resource.
 
-### [Invoke-ADCGetIcaaction](ica/icaaction/c8038f31-5d35-4d47-a7ff-ab701012ccf4)
+### [Invoke-ADCGetIcaaction](configuration/ica/icaaction/b7d90a8e-765a-43c3-a466-4bed3ec6fc94)
 Configuration for ica action resource.
 
-### [Invoke-ADCAddIcaaction](ica/icaaction/42f8db28-d2ef-4e6f-9e02-c1c594ca2ad3)
+### [Invoke-ADCAddIcaaction](configuration/ica/icaaction/ed7cd01a-6c98-4714-848f-c02c9803a450)
 Configuration for ica action resource.
 
-### [Invoke-ADCDeleteIcaaction](ica/icaaction/1e99473a-5bb5-46f3-b476-0fb639389fef)
+### [Invoke-ADCDeleteIcaaction](configuration/ica/icaaction/6e62b8e6-d47d-4e0f-8dbd-24b1f1a58123)
 Configuration for ica action resource.
 
-### [Invoke-ADCUpdateIcaaction](ica/icaaction/4e57ac42-38b9-45b3-9fc9-f400c0c5093e)
+### [Invoke-ADCUpdateIcaaction](configuration/ica/icaaction/69031009-9e4f-448f-8173-a8d86e7f9317)
 Configuration for ica action resource.
 
-### [Invoke-ADCGetIcaglobalbinding](ica/icaglobal_binding/2860f63b-0064-4a14-9d5a-b09f74da48fb)
+### [Invoke-ADCGetIcaglobalbinding](configuration/ica/icaglobal_binding/243e0fbc-2107-4961-8476-710829f9d702)
 Binding object which returns the resources bound to icaglobal.
 
-### [Invoke-ADCGetIcaglobalicapolicybinding](ica/icaglobal_icapolicy_binding/6d330377-fc6d-44db-a253-5027fdecb65e)
+### [Invoke-ADCGetIcaglobalicapolicybinding](configuration/ica/icaglobal_icapolicy_binding/6f026934-f526-4d56-8e58-a54edb1a48ce)
 Binding object showing the icapolicy that can be bound to icaglobal.
 
-### [Invoke-ADCDeleteIcaglobalicapolicybinding](ica/icaglobal_icapolicy_binding/365b3159-cca7-40e9-8bf6-88c20d766922)
+### [Invoke-ADCDeleteIcaglobalicapolicybinding](configuration/ica/icaglobal_icapolicy_binding/fe758af8-cfd3-435a-9779-af02acbe3eac)
 Binding object showing the icapolicy that can be bound to icaglobal.
 
-### [Invoke-ADCAddIcaglobalicapolicybinding](ica/icaglobal_icapolicy_binding/e1b09d03-a443-4a3e-90a6-4511120714aa)
+### [Invoke-ADCAddIcaglobalicapolicybinding](configuration/ica/icaglobal_icapolicy_binding/0461f569-62d3-4620-af09-c6bdefaf1266)
 Binding object showing the icapolicy that can be bound to icaglobal.
 
-### [Invoke-ADCUnsetIcalatencyprofile](ica/icalatencyprofile/76e560c5-d3de-41a5-8f07-32bbb7fbdf7f)
+### [Invoke-ADCUnsetIcalatencyprofile](configuration/ica/icalatencyprofile/ed4fc1a8-b8bf-49db-8667-e2a03a9c86d2)
 Configuration for Profile for Latency monitoring resource.
 
-### [Invoke-ADCGetIcalatencyprofile](ica/icalatencyprofile/6bfc7ff5-e13e-4bf5-9def-f43958f1be0e)
+### [Invoke-ADCGetIcalatencyprofile](configuration/ica/icalatencyprofile/c1fe0aee-de1e-4e5e-96f6-a8bed6fc243e)
 Configuration for Profile for Latency monitoring resource.
 
-### [Invoke-ADCUpdateIcalatencyprofile](ica/icalatencyprofile/f3c5f9fb-f805-4bfb-ac96-bdaa400a75fb)
+### [Invoke-ADCUpdateIcalatencyprofile](configuration/ica/icalatencyprofile/c69ea619-220b-4c21-a2e8-e9ddf555abb5)
 Configuration for Profile for Latency monitoring resource.
 
-### [Invoke-ADCAddIcalatencyprofile](ica/icalatencyprofile/5099e2d2-8019-464e-b62f-2e530acac596)
+### [Invoke-ADCAddIcalatencyprofile](configuration/ica/icalatencyprofile/44b05081-4af0-4b1e-9418-da1b3a14c553)
 Configuration for Profile for Latency monitoring resource.
 
-### [Invoke-ADCDeleteIcalatencyprofile](ica/icalatencyprofile/ff4a2422-8243-4094-a314-4bcf1b7900bb)
+### [Invoke-ADCDeleteIcalatencyprofile](configuration/ica/icalatencyprofile/366d6723-7f1a-4264-bf72-098a2285e5bc)
 Configuration for Profile for Latency monitoring resource.
 
-### [Invoke-ADCGetIcaparameter](ica/icaparameter/0e1447b6-acce-4cf8-b972-ad948bbbd563)
+### [Invoke-ADCGetIcaparameter](configuration/ica/icaparameter/b2a6b108-9b48-4c28-bf83-3142eade986f)
 Configuration for Config Parameters for NS ICA resource.
 
-### [Invoke-ADCUnsetIcaparameter](ica/icaparameter/8d11ed99-8fc1-4260-9a32-7191783704c4)
+### [Invoke-ADCUnsetIcaparameter](configuration/ica/icaparameter/e350ee0f-df32-41b9-82c2-805f3737f657)
 Configuration for Config Parameters for NS ICA resource.
 
-### [Invoke-ADCUpdateIcaparameter](ica/icaparameter/812a9a2d-058c-40cc-94aa-77cb81519095)
+### [Invoke-ADCUpdateIcaparameter](configuration/ica/icaparameter/db4257be-595d-412b-9279-ba1d6a228cea)
 Configuration for Config Parameters for NS ICA resource.
 
-### [Invoke-ADCRenameIcapolicy](ica/icapolicy/9857a84d-df32-4540-b663-23cafc7359b6)
+### [Invoke-ADCUnsetIcapolicy](configuration/ica/icapolicy/137bad05-980b-470d-a24d-d4dfb8ae25e0)
 Configuration for ICA policy resource.
 
-### [Invoke-ADCGetIcapolicy](ica/icapolicy/83a207f5-d6ae-40eb-8f74-dd9fff1fe4e4)
+### [Invoke-ADCRenameIcapolicy](configuration/ica/icapolicy/fd7326e0-d5ef-4da5-a890-5c8fce272474)
 Configuration for ICA policy resource.
 
-### [Invoke-ADCGetIcapolicyStats](ica/icapolicy/308d05bb-aa22-496e-a01c-88a4c2cd5ff8)
-Statistics for ICA policy resource.
-
-### [Invoke-ADCUnsetIcapolicy](ica/icapolicy/f28c981a-032b-4d77-8d40-08ae933c84a4)
+### [Invoke-ADCGetIcapolicy](configuration/ica/icapolicy/61ae9770-b519-4e21-a038-a62174b527c5)
 Configuration for ICA policy resource.
 
-### [Invoke-ADCAddIcapolicy](ica/icapolicy/7c04e3da-c409-40d7-8d1e-3da577252542)
+### [Invoke-ADCAddIcapolicy](configuration/ica/icapolicy/f8784663-4262-4cae-af35-c59d38da429d)
 Configuration for ICA policy resource.
 
-### [Invoke-ADCDeleteIcapolicy](ica/icapolicy/c2e2c378-7ae3-4ce2-aeb5-efe64d2b4a9a)
+### [Invoke-ADCDeleteIcapolicy](configuration/ica/icapolicy/3ecdcfba-a847-446e-b1a7-d524c3ae9f61)
 Configuration for ICA policy resource.
 
-### [Invoke-ADCUpdateIcapolicy](ica/icapolicy/7ad8b9e7-30e5-42c2-99d3-a593cfbe3ac1)
+### [Invoke-ADCUpdateIcapolicy](configuration/ica/icapolicy/fd7e4899-7c1e-4916-a97f-c8322dffb1ee)
 Configuration for ICA policy resource.
 
-### [Invoke-ADCGetIcapolicybinding](ica/icapolicy_binding/92090665-477f-417e-b0e5-b5835dbab6d6)
+### [Invoke-ADCGetIcapolicybinding](configuration/ica/icapolicy_binding/e333bd90-1ddb-46d6-b430-e4b9afc6a1e5)
 Binding object which returns the resources bound to icapolicy.
 
-### [Invoke-ADCGetIcapolicycrvserverbinding](ica/icapolicy_crvserver_binding/6c22e92b-c33b-4ea4-b981-47a4a747b5d4)
+### [Invoke-ADCGetIcapolicycrvserverbinding](configuration/ica/icapolicy_crvserver_binding/a2f528cd-a88e-4c0c-820b-c3a68bd7aa60)
 Binding object showing the crvserver that can be bound to icapolicy.
 
-### [Invoke-ADCGetIcapolicyicaglobalbinding](ica/icapolicy_icaglobal_binding/739fd0cb-1ac2-477b-b51b-1ffea7b15efc)
+### [Invoke-ADCGetIcapolicyicaglobalbinding](configuration/ica/icapolicy_icaglobal_binding/65f8bc48-44f8-4186-a00f-12627e226a66)
 Binding object showing the icaglobal that can be bound to icapolicy.
 
-### [Invoke-ADCGetIcapolicyvpnvserverbinding](ica/icapolicy_vpnvserver_binding/99a28166-703f-475e-9690-4be51de6cf0b)
+### [Invoke-ADCGetIcapolicyvpnvserverbinding](configuration/ica/icapolicy_vpnvserver_binding/af581a7b-6953-4052-8031-af6d9ef36522)
 Binding object showing the vpnvserver that can be bound to icapolicy.
 
 

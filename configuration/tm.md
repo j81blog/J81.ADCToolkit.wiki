@@ -2,175 +2,169 @@
 ## Description
 TM session/policy configuration.
 
-### [Invoke-ADCUnsetTmformssoaction](traffic-management/tmformssoaction/4d8a6473-efac-4e39-af7f-63fd0d33339a)
+### [Invoke-ADCUnsetTmformssoaction](configuration/traffic-management/tmformssoaction/e3edf34e-1aec-4d0f-af3f-4afa7d956821)
 Configuration for Form sso action resource.
 
-### [Invoke-ADCGetTmformssoaction](traffic-management/tmformssoaction/a962f520-3a4a-452e-8cc3-eb35ecb835bf)
+### [Invoke-ADCGetTmformssoaction](configuration/traffic-management/tmformssoaction/080a1ee6-f416-4038-a73d-9e045aafb32d)
 Configuration for Form sso action resource.
 
-### [Invoke-ADCUpdateTmformssoaction](traffic-management/tmformssoaction/9e82bed5-699a-4ac5-aa64-649afbe61482)
+### [Invoke-ADCUpdateTmformssoaction](configuration/traffic-management/tmformssoaction/1849e123-3387-49e3-88c7-1a65fea3692a)
 Configuration for Form sso action resource.
 
-### [Invoke-ADCAddTmformssoaction](traffic-management/tmformssoaction/2e4eacee-e6df-4d15-a73b-05c9b8098cec)
+### [Invoke-ADCAddTmformssoaction](configuration/traffic-management/tmformssoaction/85f1aed5-81f9-4ae5-bfcb-7c093438ccf9)
 Configuration for Form sso action resource.
 
-### [Invoke-ADCDeleteTmformssoaction](traffic-management/tmformssoaction/9fe03c80-e26a-4091-9f9c-1ed28e3ec633)
+### [Invoke-ADCDeleteTmformssoaction](configuration/traffic-management/tmformssoaction/0eb528b1-d563-4200-858f-d0c3ca1ad30a)
 Configuration for Form sso action resource.
 
-### [Invoke-ADCGetTmglobalauditnslogpolicybinding](traffic-management/tmglobal_auditnslogpolicy_binding/d4149871-6b5c-466a-8d9f-5b6420b2e44d)
+### [Invoke-ADCGetTmglobalauditnslogpolicybinding](configuration/traffic-management/tmglobal_auditnslogpolicy_binding/1b059d98-9ea1-4ab9-b8c4-db526891c236)
 Binding object showing the auditnslogpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCDeleteTmglobalauditnslogpolicybinding](traffic-management/tmglobal_auditnslogpolicy_binding/e9802642-8885-411e-8870-d485614200bc)
+### [Invoke-ADCDeleteTmglobalauditnslogpolicybinding](configuration/traffic-management/tmglobal_auditnslogpolicy_binding/c7849962-2bf4-4328-b931-4f03229554b8)
 Binding object showing the auditnslogpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCAddTmglobalauditnslogpolicybinding](traffic-management/tmglobal_auditnslogpolicy_binding/04ce2c24-804b-44a2-aab3-a68799cc96bb)
+### [Invoke-ADCAddTmglobalauditnslogpolicybinding](configuration/traffic-management/tmglobal_auditnslogpolicy_binding/002e6adb-7556-451c-9a08-0a6870049e2d)
 Binding object showing the auditnslogpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCGetTmglobalauditsyslogpolicybinding](traffic-management/tmglobal_auditsyslogpolicy_binding/b703af85-fd2f-4ddc-8be7-3064a2b85911)
+### [Invoke-ADCGetTmglobalauditsyslogpolicybinding](configuration/traffic-management/tmglobal_auditsyslogpolicy_binding/cce3082b-9fa1-4cb0-8bcb-b16c55659809)
 Binding object showing the auditsyslogpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCDeleteTmglobalauditsyslogpolicybinding](traffic-management/tmglobal_auditsyslogpolicy_binding/d944b031-9990-493d-a702-8dc1783c6542)
+### [Invoke-ADCDeleteTmglobalauditsyslogpolicybinding](configuration/traffic-management/tmglobal_auditsyslogpolicy_binding/9c36e032-f2c5-46ba-af8d-7047cbec6905)
 Binding object showing the auditsyslogpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCAddTmglobalauditsyslogpolicybinding](traffic-management/tmglobal_auditsyslogpolicy_binding/310689f2-60b9-41b6-b825-4dbaebbed828)
+### [Invoke-ADCAddTmglobalauditsyslogpolicybinding](configuration/traffic-management/tmglobal_auditsyslogpolicy_binding/493cf6ae-fd26-4182-9a2d-b909fb087d7a)
 Binding object showing the auditsyslogpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCGetTmglobalbinding](traffic-management/tmglobal_binding/b1a28857-ee2a-4e03-ac72-d8f0867ee5b6)
+### [Invoke-ADCGetTmglobalbinding](configuration/traffic-management/tmglobal_binding/8680048a-059d-4ada-94c4-337e5c1bf177)
 Binding object which returns the resources bound to tmglobal.
 
-### [Invoke-ADCGetTmglobaltmsessionpolicybinding](traffic-management/tmglobal_tmsessionpolicy_binding/371ef2ab-d959-4196-83df-03229ac8616a)
+### [Invoke-ADCGetTmglobaltmsessionpolicybinding](configuration/traffic-management/tmglobal_tmsessionpolicy_binding/b258000d-1b92-468a-b330-511ed861c84c)
 Binding object showing the tmsessionpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCDeleteTmglobaltmsessionpolicybinding](traffic-management/tmglobal_tmsessionpolicy_binding/fedba5cb-ec27-4567-86ef-0cf9bb880add)
+### [Invoke-ADCDeleteTmglobaltmsessionpolicybinding](configuration/traffic-management/tmglobal_tmsessionpolicy_binding/faa194b5-1e4f-4de5-8de8-c3f53d0a44ad)
 Binding object showing the tmsessionpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCAddTmglobaltmsessionpolicybinding](traffic-management/tmglobal_tmsessionpolicy_binding/efa4dea1-7141-44ba-a578-d38c467e49fb)
+### [Invoke-ADCAddTmglobaltmsessionpolicybinding](configuration/traffic-management/tmglobal_tmsessionpolicy_binding/3825e362-01a4-4f0d-be0a-2478be7c6321)
 Binding object showing the tmsessionpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCGetTmglobaltmtrafficpolicybinding](traffic-management/tmglobal_tmtrafficpolicy_binding/158a8f7a-ba5f-4120-8ee4-0c658def223f)
+### [Invoke-ADCGetTmglobaltmtrafficpolicybinding](configuration/traffic-management/tmglobal_tmtrafficpolicy_binding/a9fef430-6aee-4d70-a6ac-9c6088bf9fbf)
 Binding object showing the tmtrafficpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCDeleteTmglobaltmtrafficpolicybinding](traffic-management/tmglobal_tmtrafficpolicy_binding/c7bc83e3-d767-4e23-b827-7f192716b12f)
+### [Invoke-ADCDeleteTmglobaltmtrafficpolicybinding](configuration/traffic-management/tmglobal_tmtrafficpolicy_binding/0411ef59-5367-44d5-b7f7-8833fa257eec)
 Binding object showing the tmtrafficpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCAddTmglobaltmtrafficpolicybinding](traffic-management/tmglobal_tmtrafficpolicy_binding/9a60f74b-5389-474a-9f35-5835c188bf90)
+### [Invoke-ADCAddTmglobaltmtrafficpolicybinding](configuration/traffic-management/tmglobal_tmtrafficpolicy_binding/57e5bb8f-0d7c-423d-ac0f-cc957eb41d76)
 Binding object showing the tmtrafficpolicy that can be bound to tmglobal.
 
-### [Invoke-ADCUnsetTmsamlssoprofile](traffic-management/tmsamlssoprofile/78d1040a-5331-435f-b07e-06aac5052eb0)
+### [Invoke-ADCUnsetTmsamlssoprofile](configuration/traffic-management/tmsamlssoprofile/7eb9a5a7-89e2-42ab-9820-8bb47b388df0)
 Configuration for SAML sso action resource.
 
-### [Invoke-ADCGetTmsamlssoprofile](traffic-management/tmsamlssoprofile/7800cf6e-acb2-41e0-aafb-7399f8a3c812)
+### [Invoke-ADCGetTmsamlssoprofile](configuration/traffic-management/tmsamlssoprofile/537f5cb1-c323-4404-92b9-c824c52a1d3a)
 Configuration for SAML sso action resource.
 
-### [Invoke-ADCUpdateTmsamlssoprofile](traffic-management/tmsamlssoprofile/b86b8500-57af-42ff-83d3-512376f7c4d9)
+### [Invoke-ADCUpdateTmsamlssoprofile](configuration/traffic-management/tmsamlssoprofile/f65a05b8-5aaf-4618-acf3-7228862ff957)
 Configuration for SAML sso action resource.
 
-### [Invoke-ADCAddTmsamlssoprofile](traffic-management/tmsamlssoprofile/a97e7911-0352-49b5-8073-331b32ddf2df)
+### [Invoke-ADCAddTmsamlssoprofile](configuration/traffic-management/tmsamlssoprofile/384c65bd-64bc-493f-957a-120575a49149)
 Configuration for SAML sso action resource.
 
-### [Invoke-ADCDeleteTmsamlssoprofile](traffic-management/tmsamlssoprofile/e09a26dd-842d-482f-8ae0-aa4416625306)
+### [Invoke-ADCDeleteTmsamlssoprofile](configuration/traffic-management/tmsamlssoprofile/780418f3-7c21-49c6-b957-fb28278c9fdd)
 Configuration for SAML sso action resource.
 
-### [Invoke-ADCUnsetTmsessionaction](traffic-management/tmsessionaction/97344c6e-4b6d-4cfb-b568-706f092d7919)
+### [Invoke-ADCUnsetTmsessionaction](configuration/traffic-management/tmsessionaction/09d677bb-088f-40cc-af01-c09e7bfa59e3)
 Configuration for TM session action resource.
 
-### [Invoke-ADCGetTmsessionaction](traffic-management/tmsessionaction/c4ccc74b-8794-44f0-a96e-340b6a59ddec)
+### [Invoke-ADCGetTmsessionaction](configuration/traffic-management/tmsessionaction/3c9371b1-c9fd-432d-8e38-730335dd4971)
 Configuration for TM session action resource.
 
-### [Invoke-ADCUpdateTmsessionaction](traffic-management/tmsessionaction/7c0e9a4c-e42c-4369-9c13-8d78ebb2590e)
+### [Invoke-ADCUpdateTmsessionaction](configuration/traffic-management/tmsessionaction/e8d85f05-6703-4682-a910-107516ff2696)
 Configuration for TM session action resource.
 
-### [Invoke-ADCAddTmsessionaction](traffic-management/tmsessionaction/b1dd8cdf-245f-4d57-96ac-3483f16efc7b)
+### [Invoke-ADCAddTmsessionaction](configuration/traffic-management/tmsessionaction/9cccbfe8-ec46-46ba-8873-f142eca75e18)
 Configuration for TM session action resource.
 
-### [Invoke-ADCDeleteTmsessionaction](traffic-management/tmsessionaction/3bddb2d9-1759-47ad-af91-1935e236da1b)
+### [Invoke-ADCDeleteTmsessionaction](configuration/traffic-management/tmsessionaction/6f7f8b82-c6c8-40b5-8323-e2f229b5afb0)
 Configuration for TM session action resource.
 
-### [Invoke-ADCGetTmsessionparameter](traffic-management/tmsessionparameter/0b5fe9aa-980f-4ed1-a437-a198c7060f03)
+### [Invoke-ADCGetTmsessionparameter](configuration/traffic-management/tmsessionparameter/e2895213-4c3c-44f8-8acf-459dd1dac4ae)
 Configuration for session parameter resource.
 
-### [Invoke-ADCUnsetTmsessionparameter](traffic-management/tmsessionparameter/68a0c3c4-bcfd-4801-994e-d16b6e9941e9)
+### [Invoke-ADCUnsetTmsessionparameter](configuration/traffic-management/tmsessionparameter/3521b816-3253-43d4-bea7-c183dad60ce8)
 Configuration for session parameter resource.
 
-### [Invoke-ADCUpdateTmsessionparameter](traffic-management/tmsessionparameter/da37919a-daa9-4ab4-84ed-d52eb1584cc2)
+### [Invoke-ADCUpdateTmsessionparameter](configuration/traffic-management/tmsessionparameter/49850f79-0890-4cd1-ab72-2c1d063ba498)
 Configuration for session parameter resource.
 
-### [Invoke-ADCUnsetTmsessionpolicy](traffic-management/tmsessionpolicy/e0224063-52ad-4f8c-8e7f-880ec7630b25)
+### [Invoke-ADCUnsetTmsessionpolicy](configuration/traffic-management/tmsessionpolicy/5a70716a-7fb8-4941-b242-0ec63f9150b2)
 Configuration for TM session policy resource.
 
-### [Invoke-ADCGetTmsessionpolicy](traffic-management/tmsessionpolicy/c77746aa-8b0f-4457-a066-9335484d4770)
+### [Invoke-ADCGetTmsessionpolicy](configuration/traffic-management/tmsessionpolicy/ba820ab0-fd61-4502-94d5-e5312642924f)
 Configuration for TM session policy resource.
 
-### [Invoke-ADCGetTmsessionpolicyStats](traffic-management/tmsessionpolicy/c9c774f7-4ad8-44dd-9204-9cc81875182a)
-Statistics for TM session policy resource.
-
-### [Invoke-ADCAddTmsessionpolicy](traffic-management/tmsessionpolicy/737d522b-7dbf-495a-b1d8-85d25ab184a7)
+### [Invoke-ADCUpdateTmsessionpolicy](configuration/traffic-management/tmsessionpolicy/14780803-489a-4947-9e4e-a13fac135039)
 Configuration for TM session policy resource.
 
-### [Invoke-ADCDeleteTmsessionpolicy](traffic-management/tmsessionpolicy/f64a443b-7026-496e-9f27-7633add7c8cf)
+### [Invoke-ADCAddTmsessionpolicy](configuration/traffic-management/tmsessionpolicy/d64a8d5a-a2a7-4b4f-95f2-2720009fcfd0)
 Configuration for TM session policy resource.
 
-### [Invoke-ADCUpdateTmsessionpolicy](traffic-management/tmsessionpolicy/748863e3-53c3-4d48-843b-ed4e2ec31718)
+### [Invoke-ADCDeleteTmsessionpolicy](configuration/traffic-management/tmsessionpolicy/b30ecdf0-263b-4957-a372-2fa431d7ef52)
 Configuration for TM session policy resource.
 
-### [Invoke-ADCGetTmsessionpolicyaaagroupbinding](traffic-management/tmsessionpolicy_aaagroup_binding/8aabbb88-4dd2-491b-a60e-38dbb75bbe84)
+### [Invoke-ADCGetTmsessionpolicyaaagroupbinding](configuration/traffic-management/tmsessionpolicy_aaagroup_binding/2a8806c1-2cd7-45c2-9d57-7c72d46423be)
 Binding object showing the aaagroup that can be bound to tmsessionpolicy.
 
-### [Invoke-ADCGetTmsessionpolicyaaauserbinding](traffic-management/tmsessionpolicy_aaauser_binding/e4867ccf-b950-45fe-8d67-173da13552d7)
+### [Invoke-ADCGetTmsessionpolicyaaauserbinding](configuration/traffic-management/tmsessionpolicy_aaauser_binding/a090575a-f992-4c82-974d-7423bdff0490)
 Binding object showing the aaauser that can be bound to tmsessionpolicy.
 
-### [Invoke-ADCGetTmsessionpolicyauthenticationvserverbinding](traffic-management/tmsessionpolicy_authenticationvserver_binding/96eb193c-7fa5-4bc8-9c09-79e0217e52bc)
+### [Invoke-ADCGetTmsessionpolicyauthenticationvserverbinding](configuration/traffic-management/tmsessionpolicy_authenticationvserver_binding/7eb91378-8452-4810-aa2f-a954443e7906)
 Binding object showing the authenticationvserver that can be bound to tmsessionpolicy.
 
-### [Invoke-ADCGetTmsessionpolicybinding](traffic-management/tmsessionpolicy_binding/8d5152b1-ae73-49d3-ae6a-44e8c55b1554)
+### [Invoke-ADCGetTmsessionpolicybinding](configuration/traffic-management/tmsessionpolicy_binding/0cfac152-448d-4662-97fd-9687975e357f)
 Binding object which returns the resources bound to tmsessionpolicy.
 
-### [Invoke-ADCGetTmsessionpolicytmglobalbinding](traffic-management/tmsessionpolicy_tmglobal_binding/aace8548-bdb7-4cdc-a958-90988a2ab658)
+### [Invoke-ADCGetTmsessionpolicytmglobalbinding](configuration/traffic-management/tmsessionpolicy_tmglobal_binding/8352d419-9aea-4269-a229-6366ae6d1150)
 Binding object showing the tmglobal that can be bound to tmsessionpolicy.
 
-### [Invoke-ADCUnsetTmtrafficaction](traffic-management/tmtrafficaction/6bb9ce2e-d07d-4595-b82d-de8f4ba77915)
+### [Invoke-ADCUnsetTmtrafficaction](configuration/traffic-management/tmtrafficaction/c42d7f6e-e865-4fd6-a400-038f91b6745f)
 Configuration for TM traffic action resource.
 
-### [Invoke-ADCGetTmtrafficaction](traffic-management/tmtrafficaction/f16fb40c-c61f-4604-981a-511bfe1ee768)
+### [Invoke-ADCGetTmtrafficaction](configuration/traffic-management/tmtrafficaction/52b11415-5b03-48ca-b081-fe39cf84f817)
 Configuration for TM traffic action resource.
 
-### [Invoke-ADCAddTmtrafficaction](traffic-management/tmtrafficaction/e2292224-3d44-4c8d-89dd-6ca5aa8ab415)
+### [Invoke-ADCUpdateTmtrafficaction](configuration/traffic-management/tmtrafficaction/efa3141e-bddc-4365-8fc3-b38829344dd8)
 Configuration for TM traffic action resource.
 
-### [Invoke-ADCDeleteTmtrafficaction](traffic-management/tmtrafficaction/ab07d5a1-a26f-40ee-ac87-91b917b67bbd)
+### [Invoke-ADCAddTmtrafficaction](configuration/traffic-management/tmtrafficaction/f4db7012-5dbf-4481-ba10-4893cfe9b2d9)
 Configuration for TM traffic action resource.
 
-### [Invoke-ADCUpdateTmtrafficaction](traffic-management/tmtrafficaction/bef79a22-c2bb-4115-891a-583382276dcd)
+### [Invoke-ADCDeleteTmtrafficaction](configuration/traffic-management/tmtrafficaction/c57f218a-16aa-4ff3-8207-aea704dd013d)
 Configuration for TM traffic action resource.
 
-### [Invoke-ADCGetTmtrafficpolicy](traffic-management/tmtrafficpolicy/f222f912-2fed-414c-837f-526e3dbb24e8)
+### [Invoke-ADCUnsetTmtrafficpolicy](configuration/traffic-management/tmtrafficpolicy/5d65242b-be63-4c3b-bb8b-f12e7c5ecad8)
 Configuration for TM traffic policy resource.
 
-### [Invoke-ADCGetTmtrafficpolicyStats](traffic-management/tmtrafficpolicy/ab0a0db0-d4a1-416a-81ad-54c080faddbb)
-Statistics for TM traffic policy resource.
-
-### [Invoke-ADCUnsetTmtrafficpolicy](traffic-management/tmtrafficpolicy/ae270eaa-43cd-4c7c-a3ab-d192ace81913)
+### [Invoke-ADCGetTmtrafficpolicy](configuration/traffic-management/tmtrafficpolicy/d7220e12-b73b-4c2f-bd75-1776d98b0739)
 Configuration for TM traffic policy resource.
 
-### [Invoke-ADCAddTmtrafficpolicy](traffic-management/tmtrafficpolicy/8f57863e-f186-4eb4-a317-f8282a3ab0f1)
+### [Invoke-ADCUpdateTmtrafficpolicy](configuration/traffic-management/tmtrafficpolicy/c72a4e44-862e-4e25-a600-f6a075949170)
 Configuration for TM traffic policy resource.
 
-### [Invoke-ADCDeleteTmtrafficpolicy](traffic-management/tmtrafficpolicy/653c124e-7563-46bb-8a8b-a20a515355d6)
+### [Invoke-ADCAddTmtrafficpolicy](configuration/traffic-management/tmtrafficpolicy/ead4cc88-ef7f-468a-af94-39656b5847e8)
 Configuration for TM traffic policy resource.
 
-### [Invoke-ADCUpdateTmtrafficpolicy](traffic-management/tmtrafficpolicy/fbac32f6-b293-4464-842b-a1a0aea75ca4)
+### [Invoke-ADCDeleteTmtrafficpolicy](configuration/traffic-management/tmtrafficpolicy/71b7545a-4932-4292-a423-1b464b1f6da1)
 Configuration for TM traffic policy resource.
 
-### [Invoke-ADCGetTmtrafficpolicybinding](traffic-management/tmtrafficpolicy_binding/1cf315c1-0aea-4d74-9481-dba3b26b0c10)
+### [Invoke-ADCGetTmtrafficpolicybinding](configuration/traffic-management/tmtrafficpolicy_binding/39bb3bdb-f2ca-4222-b3bb-a38578ba1044)
 Binding object which returns the resources bound to tmtrafficpolicy.
 
-### [Invoke-ADCGetTmtrafficpolicycsvserverbinding](traffic-management/tmtrafficpolicy_csvserver_binding/a6517bd0-eb24-4b18-b462-697d464e2ef7)
+### [Invoke-ADCGetTmtrafficpolicycsvserverbinding](configuration/traffic-management/tmtrafficpolicy_csvserver_binding/334d1103-7de0-4ed7-8dd6-e387d20d49f6)
 Binding object showing the csvserver that can be bound to tmtrafficpolicy.
 
-### [Invoke-ADCGetTmtrafficpolicylbvserverbinding](traffic-management/tmtrafficpolicy_lbvserver_binding/65711e8e-5430-4439-bdf4-8bf0b8c8f78c)
+### [Invoke-ADCGetTmtrafficpolicylbvserverbinding](configuration/traffic-management/tmtrafficpolicy_lbvserver_binding/a7e7582f-29b8-4367-992a-cff58c197dfc)
 Binding object showing the lbvserver that can be bound to tmtrafficpolicy.
 
-### [Invoke-ADCGetTmtrafficpolicytmglobalbinding](traffic-management/tmtrafficpolicy_tmglobal_binding/267a7c63-edbb-4265-acdf-fc814b2377ab)
+### [Invoke-ADCGetTmtrafficpolicytmglobalbinding](configuration/traffic-management/tmtrafficpolicy_tmglobal_binding/68a1bf93-65e0-4f00-a7ed-8bbf65fa60e7)
 Binding object showing the tmglobal that can be bound to tmtrafficpolicy.
 
 

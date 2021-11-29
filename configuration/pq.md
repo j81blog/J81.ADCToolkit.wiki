@@ -2,28 +2,22 @@
 ## Description
 Priority Queuing configuration. Priority Queuing ensures that key customer web sites get the timely responses they need. System provides priority-based queuing, which provides different levels of service to customers.
 
-### [Invoke-ADCGetPqStats](pq_page/pq/e165b7bd-9da9-4c49-84c5-57a59f33c116)
-Statistics for pq.
-
-### [Invoke-ADCGetPqbinding](pq/pqbinding/9af5d39d-dbfb-4507-9ba3-1e1e2c54d0a3)
+### [Invoke-ADCGetPqbinding](configuration/pq/pqbinding/c180fc3d-be23-4baa-9679-765250485503)
 Configuration for PQ bindings resource.
 
-### [Invoke-ADCGetPqpolicy](pq/pqpolicy/8c483688-d53c-4ea7-b2e7-61c542815518)
+### [Invoke-ADCUnsetPqpolicy](configuration/pq/pqpolicy/62252e39-99a1-43c7-aa3d-ca749fa18edd)
 Configuration for PQ policy resource.
 
-### [Invoke-ADCGetPqpolicyStats](pq_page/pqpolicy/9a0068a7-1f09-46d3-81f7-1f44848377a4)
-Statistics for PQ policy resource.
-
-### [Invoke-ADCUnsetPqpolicy](pq/pqpolicy/424b33cc-2a9d-40de-a616-fbf757aa1f0e)
+### [Invoke-ADCGetPqpolicy](configuration/pq/pqpolicy/602108f6-aa1f-4b47-96fe-f89e262cf6f4)
 Configuration for PQ policy resource.
 
-### [Invoke-ADCAddPqpolicy](pq/pqpolicy/500fabe3-f596-4116-a807-2ed9f5fd139c)
+### [Invoke-ADCUpdatePqpolicy](configuration/pq/pqpolicy/c16c0a4c-1584-4bd1-b8ed-18263afaae0d)
 Configuration for PQ policy resource.
 
-### [Invoke-ADCDeletePqpolicy](pq/pqpolicy/54e28e63-11f0-4165-9417-829dab7a37b1)
+### [Invoke-ADCAddPqpolicy](configuration/pq/pqpolicy/28e3e9e8-0f1e-4e30-8182-9dfa94751bc5)
 Configuration for PQ policy resource.
 
-### [Invoke-ADCUpdatePqpolicy](pq/pqpolicy/1d5dc71a-9efa-4bf7-a8ec-22136fb2e5a5)
+### [Invoke-ADCDeletePqpolicy](configuration/pq/pqpolicy/81a56636-e1cc-4a84-a160-be4d2c4735bc)
 Configuration for PQ policy resource.
 
 

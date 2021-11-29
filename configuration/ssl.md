@@ -2,646 +2,640 @@
 ## Description
 SSL Configuration
 
-### [Invoke-ADCGetSslStats](ssl/ssl/cf61b46c-c948-4231-b3d2-45dc7742b6ca)
-Statistics for ssl.
-
-### [Invoke-ADCAddSslaction](ssl/sslaction/3fe33086-4112-43a0-9d64-f35d569185af)
+### [Invoke-ADCGetSslaction](configuration/ssl/sslaction/df677718-0bf1-420d-91ef-b03ec2d5abf5)
 Configuration for SSL action resource.
 
-### [Invoke-ADCGetSslaction](ssl/sslaction/3a6684e8-a07d-4348-97d6-42a9d2b9a17c)
+### [Invoke-ADCDeleteSslaction](configuration/ssl/sslaction/dbf6581c-d112-40a8-919e-03e9f2a19a12)
 Configuration for SSL action resource.
 
-### [Invoke-ADCDeleteSslaction](ssl/sslaction/85195bfe-65c1-4410-81b5-3d11de0ef2d4)
+### [Invoke-ADCAddSslaction](configuration/ssl/sslaction/a72b8818-8653-451e-b84a-9f9dc7745e3b)
 Configuration for SSL action resource.
 
-### [Invoke-ADCAddSslcacertgroup](ssl/sslcacertgroup/695f95c1-6cf7-45c6-be45-44020929f59c)
+### [Invoke-ADCGetSslcacertgroup](configuration/ssl/sslcacertgroup/db717b77-d936-4aac-bd0d-dd16c428bce1)
 Configuration for Group of CA certificate-key pairs resource.
 
-### [Invoke-ADCGetSslcacertgroup](ssl/sslcacertgroup/462a69c4-8aa7-498c-8f41-e581cbffa843)
+### [Invoke-ADCDeleteSslcacertgroup](configuration/ssl/sslcacertgroup/80aa4b13-d191-4211-9323-eefc13bae872)
 Configuration for Group of CA certificate-key pairs resource.
 
-### [Invoke-ADCDeleteSslcacertgroup](ssl/sslcacertgroup/be77da3a-9174-42c3-beae-b5aaa3050cc7)
+### [Invoke-ADCAddSslcacertgroup](configuration/ssl/sslcacertgroup/e1a3032b-71e5-4fe4-a2d1-0a66fb18ed8d)
 Configuration for Group of CA certificate-key pairs resource.
 
-### [Invoke-ADCGetSslcacertgroupbinding](ssl/sslcacertgroup_binding/18f77074-7acd-4696-b01e-9a5e2b33164d)
+### [Invoke-ADCGetSslcacertgroupbinding](configuration/ssl/sslcacertgroup_binding/e3e119b2-8803-4fb9-9b3a-04548e31b62e)
 Binding object which returns the resources bound to sslcacertgroup.
 
-### [Invoke-ADCAddSslcacertgroupsslcertkeybinding](ssl/sslcacertgroup_sslcertkey_binding/7e58df1b-5d25-4fdd-8590-3310014472f2)
+### [Invoke-ADCGetSslcacertgroupsslcertkeybinding](configuration/ssl/sslcacertgroup_sslcertkey_binding/c244692d-1523-4bb8-9630-086ff4e94ea0)
 Binding object showing the sslcertkey that can be bound to sslcacertgroup.
 
-### [Invoke-ADCGetSslcacertgroupsslcertkeybinding](ssl/sslcacertgroup_sslcertkey_binding/cdb8a2e9-51db-4a34-b4d9-86e68684ba36)
+### [Invoke-ADCDeleteSslcacertgroupsslcertkeybinding](configuration/ssl/sslcacertgroup_sslcertkey_binding/6dc9b793-3f34-408e-a5e7-7762315793b2)
 Binding object showing the sslcertkey that can be bound to sslcacertgroup.
 
-### [Invoke-ADCDeleteSslcacertgroupsslcertkeybinding](ssl/sslcacertgroup_sslcertkey_binding/a759fa4f-0870-4be2-9402-e4981bb925df)
+### [Invoke-ADCAddSslcacertgroupsslcertkeybinding](configuration/ssl/sslcacertgroup_sslcertkey_binding/a8e15321-14c3-4523-b88e-f9e8628bf63d)
 Binding object showing the sslcertkey that can be bound to sslcacertgroup.
 
-### [Invoke-ADCCreateSslcert](ssl/sslcert/eae8784b-483b-44ef-95f6-20a819afad3b)
+### [Invoke-ADCCreateSslcert](configuration/ssl/sslcert/d4e07384-6a8f-4697-8594-6612ccc3f52f)
 Configuration for cerificate resource.
 
-### [Invoke-ADCExportSslcertbundle](ssl/sslcertbundle/fc989937-9433-44af-8596-0de55cacd016)
+### [Invoke-ADCExportSslcertbundle](configuration/ssl/sslcertbundle/091291cc-f4ce-42a2-b667-9290e3e154c3)
 Configuration for Imported Certbundle resource.
 
-### [Invoke-ADCGetSslcertbundle](ssl/sslcertbundle/dfb385bb-15e5-437f-8422-7121c7796390)
+### [Invoke-ADCGetSslcertbundle](configuration/ssl/sslcertbundle/ff82dbf6-db4e-45c3-826b-9a6203b3d484)
 Configuration for Imported Certbundle resource.
 
-### [Invoke-ADCImportSslcertbundle](ssl/sslcertbundle/9cf14019-f66c-4f6c-854d-ccb40c2449a0)
+### [Invoke-ADCApplySslcertbundle](configuration/ssl/sslcertbundle/9fd2c141-1d2c-41b9-a2be-93c7c7d09db6)
 Configuration for Imported Certbundle resource.
 
-### [Invoke-ADCDeleteSslcertbundle](ssl/sslcertbundle/b44e735c-52c9-478c-b007-657b8df77f80)
+### [Invoke-ADCImportSslcertbundle](configuration/ssl/sslcertbundle/c6a67b2b-68dc-4dba-9137-3e9575cbf69d)
 Configuration for Imported Certbundle resource.
 
-### [Invoke-ADCApplySslcertbundle](ssl/sslcertbundle/4d38765d-8081-41be-bcba-dec3d58cbb1e)
+### [Invoke-ADCDeleteSslcertbundle](configuration/ssl/sslcertbundle/ab6a19c8-189a-4a85-abf2-631d578cf7b5)
 Configuration for Imported Certbundle resource.
 
-### [Invoke-ADCGetSslcertchain](ssl/sslcertchain/55bfd05d-9473-44bc-83a8-d051714e31e3)
+### [Invoke-ADCGetSslcertchain](configuration/ssl/sslcertchain/0cca2aca-5260-4bec-bcc3-7aadc345cbe4)
 Configuration for CERT Chain resource.
 
-### [Invoke-ADCGetSslcertchainbinding](ssl/sslcertchain_binding/c44b3add-18d1-497f-a6f0-5573a47441a1)
+### [Invoke-ADCGetSslcertchainbinding](configuration/ssl/sslcertchain_binding/b9c1c535-9868-42e2-bca9-0b3173601881)
 Binding object which returns the resources bound to sslcertchain.
 
-### [Invoke-ADCGetSslcertchainsslcertkeybinding](ssl/sslcertchain_sslcertkey_binding/2b6615d1-1d12-4db5-afca-e961b7d96c34)
+### [Invoke-ADCGetSslcertchainsslcertkeybinding](configuration/ssl/sslcertchain_sslcertkey_binding/b37eea83-80f7-4235-9537-78f30ae6c729)
 Binding object showing the sslcertkey that can be bound to sslcertchain.
 
-### [Invoke-ADCGetSslcertfile](ssl/sslcertfile/97e2bc2d-bc56-4eb5-9ce7-0d43e8940c2d)
+### [Invoke-ADCGetSslcertfile](configuration/ssl/sslcertfile/880e734b-2b5a-4fbb-aa61-396ea580961e)
 Configuration for Imported Certfile resource.
 
-### [Invoke-ADCImportSslcertfile](ssl/sslcertfile/96b7cf03-1e7a-47c9-945e-192520c37e03)
+### [Invoke-ADCDeleteSslcertfile](configuration/ssl/sslcertfile/03f04dc0-92b0-4153-93e0-901d3e09c6a6)
 Configuration for Imported Certfile resource.
 
-### [Invoke-ADCDeleteSslcertfile](ssl/sslcertfile/caf30378-cb09-4b61-a50c-1bbbd59151fd)
+### [Invoke-ADCImportSslcertfile](configuration/ssl/sslcertfile/faa2d4cb-2dcc-4d6a-800e-3533ab2dad1d)
 Configuration for Imported Certfile resource.
 
-### [Invoke-ADCAddSslcertificatechain](ssl/sslcertificatechain/dd6f7748-f0e8-4f4f-9212-6654055c91a8)
+### [Invoke-ADCGetSslcertificatechain](configuration/ssl/sslcertificatechain/343c49a5-f8e9-4fbd-849d-37debb6d668b)
 Configuration for linked certificate resource.
 
-### [Invoke-ADCGetSslcertificatechain](ssl/sslcertificatechain/98306dbb-074b-4b56-8b4d-e11d160e5a05)
+### [Invoke-ADCAddSslcertificatechain](configuration/ssl/sslcertificatechain/db5d821f-fab3-4191-8eab-e77cb855f44d)
 Configuration for linked certificate resource.
 
-### [Invoke-ADCChangeSslcertkey](ssl/sslcertkey/58855626-6184-4374-8ee5-aaf2742efec0)
+### [Invoke-ADCChangeSslcertkey](configuration/ssl/sslcertkey/502b7843-b2f1-4b7a-95e9-8f446d7b5fdf)
 Configuration for certificate key resource.
 
-### [Invoke-ADCUnlinkSslcertkey](ssl/sslcertkey/11cbe1af-e575-43ab-9c96-f1dd402de22a)
+### [Invoke-ADCUnlinkSslcertkey](configuration/ssl/sslcertkey/374941f7-29c3-4b3a-b410-769a8948fb4d)
 Configuration for certificate key resource.
 
-### [Invoke-ADCGetSslcertkey](ssl/sslcertkey/85366736-a415-48b2-85f7-9981542557b1)
+### [Invoke-ADCGetSslcertkey](configuration/ssl/sslcertkey/8cbc6b1e-37ab-4982-863b-28be9c9152d9)
 Configuration for certificate key resource.
 
-### [Invoke-ADCClearSslcertkey](ssl/sslcertkey/b55f811d-253f-4abd-90b2-14753164fc65)
+### [Invoke-ADCClearSslcertkey](configuration/ssl/sslcertkey/aa9b87ff-ffda-4c09-971e-d827d37d9468)
 Configuration for certificate key resource.
 
-### [Invoke-ADCDeleteSslcertkey](ssl/sslcertkey/da692287-22aa-4602-ae24-7d725bb03104)
+### [Invoke-ADCLinkSslcertkey](configuration/ssl/sslcertkey/33fafde7-b31b-43be-acbc-5ab5f1309aa2)
 Configuration for certificate key resource.
 
-### [Invoke-ADCAddSslcertkey](ssl/sslcertkey/941dcac7-e215-4a41-ac80-fa9c8a5d4a85)
+### [Invoke-ADCDeleteSslcertkey](configuration/ssl/sslcertkey/03113b57-5f48-40d1-9fbf-cdbc0e76e214)
 Configuration for certificate key resource.
 
-### [Invoke-ADCUpdateSslcertkey](ssl/sslcertkey/f10d649f-0c96-4bec-811a-37f6f6680475)
+### [Invoke-ADCAddSslcertkey](configuration/ssl/sslcertkey/d0353906-d07f-4d6f-b0a0-ceedb483d41e)
 Configuration for certificate key resource.
 
-### [Invoke-ADCLinkSslcertkey](ssl/sslcertkey/77a79bf5-32dd-4df4-8b40-f94714f187b8)
+### [Invoke-ADCUnsetSslcertkey](configuration/ssl/sslcertkey/1a2e9b5e-0a72-45c7-b54e-d787a4856317)
 Configuration for certificate key resource.
 
-### [Invoke-ADCUnsetSslcertkey](ssl/sslcertkey/1c784904-19eb-4aa8-8d9d-4d29f11edd83)
+### [Invoke-ADCUpdateSslcertkey](configuration/ssl/sslcertkey/61680c8d-cdeb-456f-8757-e193a37b7a9a)
 Configuration for certificate key resource.
 
-### [Invoke-ADCGetSslcertkeybinding](ssl/sslcertkey_binding/454ecf99-4a93-453d-b34d-593881b25a19)
+### [Invoke-ADCGetSslcertkeybinding](configuration/ssl/sslcertkey_binding/0038e75c-c612-4993-adee-38cb6b6f309f)
 Binding object which returns the resources bound to sslcertkey.
 
-### [Invoke-ADCGetSslcertkeycrldistributionbinding](ssl/sslcertkey_crldistribution_binding/cd1dc7cb-e5ea-4f82-8909-3ba925763a4c)
+### [Invoke-ADCGetSslcertkeycrldistributionbinding](configuration/ssl/sslcertkey_crldistribution_binding/d3508947-8bec-4731-a816-19c105af8550)
 Binding object showing the crldistribution that can be bound to sslcertkey.
 
-### [Invoke-ADCGetSslcertkeyservicebinding](ssl/sslcertkey_service_binding/1c71557c-fe85-4857-9cde-e78f3f644e17)
+### [Invoke-ADCGetSslcertkeyservicebinding](configuration/ssl/sslcertkey_service_binding/bd978898-1fb6-4230-83f8-50a1202f9ee1)
 Binding object showing the service that can be bound to sslcertkey.
 
-### [Invoke-ADCAddSslcertkeysslocspresponderbinding](ssl/sslcertkey_sslocspresponder_binding/0e37f0ab-90a4-4c0a-abcb-0b37fd7ea11a)
+### [Invoke-ADCGetSslcertkeysslocspresponderbinding](configuration/ssl/sslcertkey_sslocspresponder_binding/92954cce-2605-4fd5-aaed-73d3032c5394)
 Binding object showing the sslocspresponder that can be bound to sslcertkey.
 
-### [Invoke-ADCGetSslcertkeysslocspresponderbinding](ssl/sslcertkey_sslocspresponder_binding/d0b27964-23c4-41e7-b22d-2e9ea7a29339)
+### [Invoke-ADCDeleteSslcertkeysslocspresponderbinding](configuration/ssl/sslcertkey_sslocspresponder_binding/318e7cef-22d7-480f-b264-68825b1164a0)
 Binding object showing the sslocspresponder that can be bound to sslcertkey.
 
-### [Invoke-ADCDeleteSslcertkeysslocspresponderbinding](ssl/sslcertkey_sslocspresponder_binding/0cec7e58-f4e6-4699-a62f-517ecf69a725)
+### [Invoke-ADCAddSslcertkeysslocspresponderbinding](configuration/ssl/sslcertkey_sslocspresponder_binding/b408b0a3-1f2e-46d6-875b-f283ef3070e3)
 Binding object showing the sslocspresponder that can be bound to sslcertkey.
 
-### [Invoke-ADCGetSslcertkeysslprofilebinding](ssl/sslcertkey_sslprofile_binding/15849a2a-71b2-4ab1-8422-a5d2b049abc9)
+### [Invoke-ADCGetSslcertkeysslprofilebinding](configuration/ssl/sslcertkey_sslprofile_binding/04e7f6e2-f74a-4c45-9e8e-2c83ef52d2fc)
 Binding object showing the sslprofile that can be bound to sslcertkey.
 
-### [Invoke-ADCGetSslcertkeysslvserverbinding](ssl/sslcertkey_sslvserver_binding/da80fee7-3b02-4753-ae7a-4ecf45f3bb1b)
+### [Invoke-ADCGetSslcertkeysslvserverbinding](configuration/ssl/sslcertkey_sslvserver_binding/ddff4086-110b-421b-8812-3552bdc1dafc)
 Binding object showing the sslvserver that can be bound to sslcertkey.
 
-### [Invoke-ADCGetSslcertlink](ssl/sslcertlink/70af1ae6-2985-4f6f-9404-37865d64cb7f)
+### [Invoke-ADCGetSslcertlink](configuration/ssl/sslcertlink/ee2a21e3-86d8-45da-8bb4-a4b3ec41b580)
 Configuration for linked certificate resource.
 
-### [Invoke-ADCCreateSslcertreq](ssl/sslcertreq/bebd37b1-9191-40d5-a5f3-59ec7f61f3df)
+### [Invoke-ADCCreateSslcertreq](configuration/ssl/sslcertreq/a00c3f85-44a0-4899-b739-691e54fc21ca)
 Configuration for certificate request resource.
 
-### [Invoke-ADCDeleteSslcipher](ssl/sslcipher/946510f4-c53c-4412-b174-cfcd591416a1)
+### [Invoke-ADCDeleteSslcipher](configuration/ssl/sslcipher/c260e9f2-aeea-4bb5-ab7d-d8f9a1cdfd5e)
 Configuration for cipher resource.
 
-### [Invoke-ADCGetSslcipher](ssl/sslcipher/47c5e185-cb44-4f47-ba83-245ea3dc7e0a)
+### [Invoke-ADCGetSslcipher](configuration/ssl/sslcipher/f314d8c3-f55b-4ab7-b5cd-8d278d37f5e4)
 Configuration for cipher resource.
 
-### [Invoke-ADCAddSslcipher](ssl/sslcipher/406a910d-8cc9-4acb-84a9-233c41342f5c)
+### [Invoke-ADCUnsetSslcipher](configuration/ssl/sslcipher/6ae09596-0d82-4156-9bd7-384517d584c7)
 Configuration for cipher resource.
 
-### [Invoke-ADCUpdateSslcipher](ssl/sslcipher/28e2852e-6465-4406-9850-24c4ddc97b8e)
+### [Invoke-ADCAddSslcipher](configuration/ssl/sslcipher/a0f172b8-4afc-4544-bfab-3838b914182a)
 Configuration for cipher resource.
 
-### [Invoke-ADCUnsetSslcipher](ssl/sslcipher/fe647c3f-f46b-4b77-b1c8-4dd853ef19be)
+### [Invoke-ADCUpdateSslcipher](configuration/ssl/sslcipher/dfbfa6d0-e942-4271-b51a-3513317fb73d)
 Configuration for cipher resource.
 
-### [Invoke-ADCGetSslcipherbinding](ssl/sslcipher_binding/1b85aaf7-05da-40b1-926c-d54c9951456c)
+### [Invoke-ADCGetSslcipherbinding](configuration/ssl/sslcipher_binding/365e6973-1af9-49be-9162-03c2fda84450)
 Binding object which returns the resources bound to sslcipher.
 
-### [Invoke-ADCGetSslcipherindividualcipherbinding](ssl/sslcipher_individualcipher_binding/0f4b9251-9dc0-41c3-9d7d-dfcc1fc05209)
+### [Invoke-ADCGetSslcipherindividualcipherbinding](configuration/ssl/sslcipher_individualcipher_binding/ccc8d10c-46d4-4903-a404-3a76d3b1434e)
 Binding object showing the individualcipher that can be bound to sslcipher.
 
-### [Invoke-ADCGetSslciphersslciphersuitebinding](ssl/sslcipher_sslciphersuite_binding/f3b5746b-6877-4ab4-ba5e-e746f618805d)
+### [Invoke-ADCDeleteSslciphersslciphersuitebinding](configuration/ssl/sslcipher_sslciphersuite_binding/0f09c272-2450-48d0-86ae-08d0a1ed9baf)
 Binding object showing the sslciphersuite that can be bound to sslcipher.
 
-### [Invoke-ADCDeleteSslciphersslciphersuitebinding](ssl/sslcipher_sslciphersuite_binding/b72e82a4-9d8e-46c5-bbfb-1e2e37b2a24e)
+### [Invoke-ADCGetSslciphersslciphersuitebinding](configuration/ssl/sslcipher_sslciphersuite_binding/65491b58-9dbd-4810-8a0f-7103af3311ad)
 Binding object showing the sslciphersuite that can be bound to sslcipher.
 
-### [Invoke-ADCAddSslciphersslciphersuitebinding](ssl/sslcipher_sslciphersuite_binding/8ffc76b2-858e-4c67-9be0-2cf44c2928c2)
+### [Invoke-ADCAddSslciphersslciphersuitebinding](configuration/ssl/sslcipher_sslciphersuite_binding/af6a9739-0175-4510-ba7b-56827e40507c)
 Binding object showing the sslciphersuite that can be bound to sslcipher.
 
-### [Invoke-ADCGetSslciphersslprofilebinding](ssl/sslcipher_sslprofile_binding/bfe20cc8-6326-40d0-b610-5ed0da1bd059)
+### [Invoke-ADCGetSslciphersslprofilebinding](configuration/ssl/sslcipher_sslprofile_binding/e77ffeda-b762-4e0d-8ae8-294002db0e75)
 Binding object showing the sslprofile that can be bound to sslcipher.
 
-### [Invoke-ADCGetSslciphersuite](ssl/sslciphersuite/a96670da-cf1b-4735-9ef1-74202c624a0a)
+### [Invoke-ADCGetSslciphersuite](configuration/ssl/sslciphersuite/04510563-fc3f-48dd-a835-d807aacd64dd)
 Configuration for ciphersuite resource.
 
-### [Invoke-ADCUnsetSslcrl](ssl/sslcrl/48a9def9-d383-45f9-8d03-4fab9d04b4dd)
+### [Invoke-ADCUpdateSslcrl](configuration/ssl/sslcrl/a7ceebdb-2500-4f0f-81d9-46bb68062269)
 Configuration for Certificate Revocation List resource.
 
-### [Invoke-ADCGetSslcrl](ssl/sslcrl/1f87cc39-ffe0-415b-a0dc-962a04804a5e)
+### [Invoke-ADCUnsetSslcrl](configuration/ssl/sslcrl/f522f8e4-9f00-4375-8ccf-6db76e861154)
 Configuration for Certificate Revocation List resource.
 
-### [Invoke-ADCUpdateSslcrl](ssl/sslcrl/ebe8a6e4-13be-4ab0-879c-181db7c79622)
+### [Invoke-ADCGetSslcrl](configuration/ssl/sslcrl/94209111-03cb-4e8f-a550-ff6bf691634e)
 Configuration for Certificate Revocation List resource.
 
-### [Invoke-ADCAddSslcrl](ssl/sslcrl/5ee47595-a9d3-4dd2-a7b7-cb5793f8171e)
+### [Invoke-ADCAddSslcrl](configuration/ssl/sslcrl/e65ecdd5-93aa-40ce-bcbe-41b453d24429)
 Configuration for Certificate Revocation List resource.
 
-### [Invoke-ADCCreateSslcrl](ssl/sslcrl/208e7194-7170-4cce-90be-bdc6946ab7db)
+### [Invoke-ADCCreateSslcrl](configuration/ssl/sslcrl/a6a31fec-9c69-4332-ae03-f0dd046f6fdd)
 Configuration for Certificate Revocation List resource.
 
-### [Invoke-ADCDeleteSslcrl](ssl/sslcrl/68fc7dcc-a3e2-4759-a369-4015fa42c86e)
+### [Invoke-ADCDeleteSslcrl](configuration/ssl/sslcrl/90323eb4-72ff-49f4-b796-1e1e11c060e0)
 Configuration for Certificate Revocation List resource.
 
-### [Invoke-ADCGetSslcrlbinding](ssl/sslcrl_binding/8dd33193-02f0-490b-8a52-b28e5c1f203e)
+### [Invoke-ADCGetSslcrlbinding](configuration/ssl/sslcrl_binding/f89f3a0d-074d-4cf2-8b0b-5cc3baf14872)
 Binding object which returns the resources bound to sslcrl.
 
-### [Invoke-ADCGetSslcrlserialnumberbinding](ssl/sslcrl_serialnumber_binding/9a54bbd5-d19e-44ba-a27b-8ec0d0aaff68)
+### [Invoke-ADCGetSslcrlserialnumberbinding](configuration/ssl/sslcrl_serialnumber_binding/526f2a1f-dd7a-4a18-8a37-8a8ac5cddedf)
 Binding object showing the serialnumber that can be bound to sslcrl.
 
-### [Invoke-ADCImportSslcrlfile](ssl/sslcrlfile/bdd34394-4358-4dd9-9dc2-c6259a0b13b8)
+### [Invoke-ADCImportSslcrlfile](configuration/ssl/sslcrlfile/55b4a832-0d81-4367-9f9f-53acf45028f2)
 Configuration for Imported crl files resource.
 
-### [Invoke-ADCDeleteSslcrlfile](ssl/sslcrlfile/aab410b5-3e92-42ec-b73f-63a0d985a413)
+### [Invoke-ADCDeleteSslcrlfile](configuration/ssl/sslcrlfile/fcfde3fa-754d-49e0-812d-38a25542ebc7)
 Configuration for Imported crl files resource.
 
-### [Invoke-ADCGetSslcrlfile](ssl/sslcrlfile/972a966f-ffa8-48e5-ae98-4bbfda4a0cc1)
+### [Invoke-ADCGetSslcrlfile](configuration/ssl/sslcrlfile/b536a3c4-7c63-43ae-8d70-aceb91ea8971)
 Configuration for Imported crl files resource.
 
-### [Invoke-ADCGetSsldhfile](ssl/ssldhfile/e7e49128-6911-4133-bf0c-31f71f470a67)
+### [Invoke-ADCGetSsldhfile](configuration/ssl/ssldhfile/bd9e7a38-ca3d-45a9-8e08-454b74c4c7c8)
 Configuration for dh imported file resource.
 
-### [Invoke-ADCImportSsldhfile](ssl/ssldhfile/7db7631f-450d-49ae-a96a-b299662b1e58)
+### [Invoke-ADCDeleteSsldhfile](configuration/ssl/ssldhfile/97e6877c-e731-431f-8bb3-24485a8381e8)
 Configuration for dh imported file resource.
 
-### [Invoke-ADCDeleteSsldhfile](ssl/ssldhfile/b3aac8ff-fb9d-43ae-9f69-02760ade1125)
+### [Invoke-ADCImportSsldhfile](configuration/ssl/ssldhfile/4605e098-6c32-4e7f-8870-b35f8ee92427)
 Configuration for dh imported file resource.
 
-### [Invoke-ADCCreateSsldhparam](ssl/ssldhparam/0a24710b-3b9c-4010-8389-576bef6b817d)
+### [Invoke-ADCCreateSsldhparam](configuration/ssl/ssldhparam/68752d74-3ead-4f5c-92a5-6a7ef7409671)
 Configuration for dh Parameter resource.
 
-### [Invoke-ADCCreateSsldsakey](ssl/ssldsakey/5d9cef91-b612-4232-a184-d7a0c1b86fea)
+### [Invoke-ADCCreateSsldsakey](configuration/ssl/ssldsakey/c4e3e85e-78a0-4762-bc07-c3441f0cee09)
 Configuration for dsa key resource.
 
-### [Invoke-ADCUnsetSsldtlsprofile](ssl/ssldtlsprofile/92616a14-8de8-44a5-9165-5307d6b710d8)
+### [Invoke-ADCUnsetSsldtlsprofile](configuration/ssl/ssldtlsprofile/36eae02a-b590-4acb-9790-4dda72b529df)
 Configuration for DTLS profile resource.
 
-### [Invoke-ADCGetSsldtlsprofile](ssl/ssldtlsprofile/aa6ae6df-5b33-4f1a-afcb-565d736b661a)
+### [Invoke-ADCGetSsldtlsprofile](configuration/ssl/ssldtlsprofile/0b098ba2-5de3-4f04-ba1a-ca852e129e34)
 Configuration for DTLS profile resource.
 
-### [Invoke-ADCAddSsldtlsprofile](ssl/ssldtlsprofile/ad1ef0bc-fe1e-488e-864c-615f07d38de5)
+### [Invoke-ADCUpdateSsldtlsprofile](configuration/ssl/ssldtlsprofile/e203fb13-40e1-45bd-a2cd-70b9eadc3baf)
 Configuration for DTLS profile resource.
 
-### [Invoke-ADCDeleteSsldtlsprofile](ssl/ssldtlsprofile/420710ee-c95e-4485-8781-47e02942933b)
+### [Invoke-ADCAddSsldtlsprofile](configuration/ssl/ssldtlsprofile/74740614-36bf-410f-b903-7e28883ad5b9)
 Configuration for DTLS profile resource.
 
-### [Invoke-ADCUpdateSsldtlsprofile](ssl/ssldtlsprofile/b426af97-12c6-46e1-a14c-90bf5ea0ce88)
+### [Invoke-ADCDeleteSsldtlsprofile](configuration/ssl/ssldtlsprofile/68ae13b4-0476-48fc-9813-b948d610208c)
 Configuration for DTLS profile resource.
 
-### [Invoke-ADCCreateSslecdsakey](ssl/sslecdsakey/08f05e3b-f2bc-4304-a96c-64ba9025c1d0)
+### [Invoke-ADCCreateSslecdsakey](configuration/ssl/sslecdsakey/203b8f6b-a2c4-40e5-8501-b91f8cbcc64a)
 Configuration for ecdsa key resource.
 
-### [Invoke-ADCChangeSslfips](ssl/sslfips/07633711-e741-49e0-9b86-52220f3c1a49)
+### [Invoke-ADCChangeSslfips](configuration/ssl/sslfips/f0d3712b-34e3-4299-acc2-58eae8bea0df)
 Configuration for fips resource.
 
-### [Invoke-ADCGetSslfips](ssl/sslfips/c9c7e83e-4810-4a8b-8a7f-2ae89797d6dc)
+### [Invoke-ADCGetSslfips](configuration/ssl/sslfips/bec59272-30b5-499f-a3e4-9183be73915b)
 Configuration for fips resource.
 
-### [Invoke-ADCUpdateSslfips](ssl/sslfips/3777dfa0-1b80-4d5c-be44-92eb7d4807a5)
+### [Invoke-ADCResetSslfips](configuration/ssl/sslfips/648ec8f5-17fe-4852-8633-6052b3836d05)
 Configuration for fips resource.
 
-### [Invoke-ADCUnsetSslfips](ssl/sslfips/b7104549-c2b0-415c-b0f1-38f01899d425)
+### [Invoke-ADCUpdateSslfips](configuration/ssl/sslfips/5b5bb7f4-3f3a-4e5e-add1-79f32a885cdb)
 Configuration for fips resource.
 
-### [Invoke-ADCResetSslfips](ssl/sslfips/a846a818-1bd6-4b11-82e0-8fcf856a1b56)
+### [Invoke-ADCUnsetSslfips](configuration/ssl/sslfips/d855086e-a465-457b-9c79-67384eb66f8b)
 Configuration for fips resource.
 
-### [Invoke-ADCExportSslfipskey](ssl/sslfipskey/353fabcb-35ad-40bf-be9e-656638a1fe19)
+### [Invoke-ADCExportSslfipskey](configuration/ssl/sslfipskey/e606910f-7e9c-4a83-a5e5-439c4f17cba5)
 Configuration for FIPS key resource.
 
-### [Invoke-ADCGetSslfipskey](ssl/sslfipskey/8c0dfe94-ef73-4e8c-87eb-eebf2ec4f3d3)
+### [Invoke-ADCGetSslfipskey](configuration/ssl/sslfipskey/55f8daa1-109d-43f9-8abb-c0c7a4cf95c9)
 Configuration for FIPS key resource.
 
-### [Invoke-ADCCreateSslfipskey](ssl/sslfipskey/49b698d5-93cc-4dfd-bf95-5fed03f0729f)
+### [Invoke-ADCImportSslfipskey](configuration/ssl/sslfipskey/57cdd26b-d14b-4933-99a5-205a979fa967)
 Configuration for FIPS key resource.
 
-### [Invoke-ADCDeleteSslfipskey](ssl/sslfipskey/2445974b-dba4-4147-bdd5-4c8f40caa0b1)
+### [Invoke-ADCCreateSslfipskey](configuration/ssl/sslfipskey/eaa07b5c-f679-4cc2-b789-7e63ed5471e4)
 Configuration for FIPS key resource.
 
-### [Invoke-ADCImportSslfipskey](ssl/sslfipskey/df2a88cb-8188-4ab1-822e-8a391237c432)
+### [Invoke-ADCDeleteSslfipskey](configuration/ssl/sslfipskey/67c3a2e0-8776-4945-aaee-1a9cfe37c2d4)
 Configuration for FIPS key resource.
 
-### [Invoke-ADCEnableSslfipssimsource](ssl/sslfipssimsource/1777baf7-b05e-461c-8014-09e95863e6ff)
+### [Invoke-ADCInitSslfipssimsource](configuration/ssl/sslfipssimsource/99eb7aaf-12a9-4c57-9d72-00b26c227d2c)
 Configuration for FIPsSIM source resource.
 
-### [Invoke-ADCInitSslfipssimsource](ssl/sslfipssimsource/1e0869e2-d453-4c71-b3f8-9a4873731237)
+### [Invoke-ADCEnableSslfipssimsource](configuration/ssl/sslfipssimsource/75f4d073-94ed-4eaf-a128-a65341ca7a83)
 Configuration for FIPsSIM source resource.
 
-### [Invoke-ADCInitSslfipssimtarget](ssl/sslfipssimtarget/777a8d0e-a6f9-4649-a186-c2f29f9c6fd8)
+### [Invoke-ADCInitSslfipssimtarget](configuration/ssl/sslfipssimtarget/8921a4b5-613b-452f-8dc8-5e904e418643)
 Configuration for FIPS SIM Target resource.
 
-### [Invoke-ADCEnableSslfipssimtarget](ssl/sslfipssimtarget/ce33009b-927b-4a01-b5ab-7d0505050aef)
+### [Invoke-ADCEnableSslfipssimtarget](configuration/ssl/sslfipssimtarget/3809cfc1-1df0-40a8-99d1-1927028c224a)
 Configuration for FIPS SIM Target resource.
 
-### [Invoke-ADCGetSslglobalbinding](ssl/sslglobal_binding/f6a39dd6-ee0b-4a95-839f-451a5149833d)
+### [Invoke-ADCGetSslglobalbinding](configuration/ssl/sslglobal_binding/6a8fdcd8-3d2f-4c70-aef3-07be712fdbfd)
 Binding object which returns the resources bound to sslglobal.
 
-### [Invoke-ADCGetSslglobalsslpolicybinding](ssl/sslglobal_sslpolicy_binding/19330012-5f8a-48e9-88e2-d9d012f63216)
+### [Invoke-ADCGetSslglobalsslpolicybinding](configuration/ssl/sslglobal_sslpolicy_binding/801a7722-2997-44e3-8b1d-ba9f3725965e)
 Binding object showing the sslpolicy that can be bound to sslglobal.
 
-### [Invoke-ADCAddSslglobalsslpolicybinding](ssl/sslglobal_sslpolicy_binding/40aec31b-f5ca-4b2b-852d-673205979f75)
+### [Invoke-ADCDeleteSslglobalsslpolicybinding](configuration/ssl/sslglobal_sslpolicy_binding/982eec41-d88d-4db7-a9e3-591c7a7f5058)
 Binding object showing the sslpolicy that can be bound to sslglobal.
 
-### [Invoke-ADCDeleteSslglobalsslpolicybinding](ssl/sslglobal_sslpolicy_binding/ad5f0f70-a0e6-42a2-bb6e-b3c56ae0ba1f)
+### [Invoke-ADCAddSslglobalsslpolicybinding](configuration/ssl/sslglobal_sslpolicy_binding/67559eaf-57e8-40bb-8ea0-79745865b59f)
 Binding object showing the sslpolicy that can be bound to sslglobal.
 
-### [Invoke-ADCGetSslhsmkey](ssl/sslhsmkey/bc093b1f-3e67-4d47-9b48-4b45d36d21a6)
+### [Invoke-ADCGetSslhsmkey](configuration/ssl/sslhsmkey/1029cf66-d776-416c-bb0d-7c4b507a1a86)
 Configuration for HSM key resource.
 
-### [Invoke-ADCAddSslhsmkey](ssl/sslhsmkey/b2c18484-bfbd-455b-ba3c-3d8f0c15ec64)
+### [Invoke-ADCDeleteSslhsmkey](configuration/ssl/sslhsmkey/be7f5aff-3270-4e2f-a0f6-22cef7eb6916)
 Configuration for HSM key resource.
 
-### [Invoke-ADCDeleteSslhsmkey](ssl/sslhsmkey/dd254d35-fa52-4934-ba9c-6dd0e7cf9791)
+### [Invoke-ADCAddSslhsmkey](configuration/ssl/sslhsmkey/a5523660-feba-45d4-b934-c2be9dc0382f)
 Configuration for HSM key resource.
 
-### [Invoke-ADCGetSslkeyfile](ssl/sslkeyfile/cd94984d-b8d4-4f71-bd71-b6ebff413296)
+### [Invoke-ADCGetSslkeyfile](configuration/ssl/sslkeyfile/cb5f503e-87ff-4a4d-b28c-280f682a62ff)
 Configuration for Imported ssl key files resource.
 
-### [Invoke-ADCImportSslkeyfile](ssl/sslkeyfile/2c3416df-84f5-4527-b905-a516dff27f47)
+### [Invoke-ADCDeleteSslkeyfile](configuration/ssl/sslkeyfile/5e0aec44-82e0-4b54-8d6c-872c4739170a)
 Configuration for Imported ssl key files resource.
 
-### [Invoke-ADCDeleteSslkeyfile](ssl/sslkeyfile/83057795-144c-4d2d-ba75-97a8e9c19679)
+### [Invoke-ADCImportSslkeyfile](configuration/ssl/sslkeyfile/30b5baf4-979b-4f71-bbf6-f87c8d2fb1c5)
 Configuration for Imported ssl key files resource.
 
-### [Invoke-ADCDeleteSsllogprofile](ssl/ssllogprofile/3104cf8b-57ed-442a-ba38-048354d996fd)
+### [Invoke-ADCDeleteSsllogprofile](configuration/ssl/ssllogprofile/25daf927-6bcb-46e2-83f9-29bd2134b33d)
 Configuration for SSL logging Profile resource.
 
-### [Invoke-ADCGetSsllogprofile](ssl/ssllogprofile/0e1ed68b-9b22-4416-9f35-101fc83fde6d)
+### [Invoke-ADCGetSsllogprofile](configuration/ssl/ssllogprofile/9b06f4d9-2ab0-4006-8d92-7fa38cad3912)
 Configuration for SSL logging Profile resource.
 
-### [Invoke-ADCAddSsllogprofile](ssl/ssllogprofile/2edc0729-fed8-4ffe-b535-0019819f9604)
+### [Invoke-ADCUnsetSsllogprofile](configuration/ssl/ssllogprofile/f6561ba6-0345-4108-9070-eb410941d7a4)
 Configuration for SSL logging Profile resource.
 
-### [Invoke-ADCUpdateSsllogprofile](ssl/ssllogprofile/529d2094-79cb-4e24-856a-efe839e3a9af)
+### [Invoke-ADCAddSsllogprofile](configuration/ssl/ssllogprofile/ef8cbf77-4d4d-421e-9a62-4ddbebd85fb1)
 Configuration for SSL logging Profile resource.
 
-### [Invoke-ADCUnsetSsllogprofile](ssl/ssllogprofile/3aa32281-3709-4d39-a7d4-7865f1451bf4)
+### [Invoke-ADCUpdateSsllogprofile](configuration/ssl/ssllogprofile/b9320d57-2ccc-48fc-a085-8d8f6f66f23e)
 Configuration for SSL logging Profile resource.
 
-### [Invoke-ADCUnsetSslocspresponder](ssl/sslocspresponder/696c6cb0-fc1c-4045-ad3e-4fa00e808b28)
+### [Invoke-ADCUnsetSslocspresponder](configuration/ssl/sslocspresponder/f419d850-ec07-4461-a7a5-8793b1c5a61a)
 Configuration for OCSP responser resource.
 
-### [Invoke-ADCGetSslocspresponder](ssl/sslocspresponder/1c004f48-13a6-4a5c-a435-3ee96d0a4764)
+### [Invoke-ADCGetSslocspresponder](configuration/ssl/sslocspresponder/9e339bde-8f9f-4c32-a8fe-b3cd9b89f52e)
 Configuration for OCSP responser resource.
 
-### [Invoke-ADCAddSslocspresponder](ssl/sslocspresponder/862e95b9-3cf2-4a18-98be-10264ccb2f0d)
+### [Invoke-ADCUpdateSslocspresponder](configuration/ssl/sslocspresponder/2196bfd8-8148-4488-b0d8-c83444ab0f5e)
 Configuration for OCSP responser resource.
 
-### [Invoke-ADCDeleteSslocspresponder](ssl/sslocspresponder/5e8452af-6e4f-4f82-aac6-668df9690e0d)
+### [Invoke-ADCAddSslocspresponder](configuration/ssl/sslocspresponder/6b0fbf4f-e125-4561-9b42-f93b05868bae)
 Configuration for OCSP responser resource.
 
-### [Invoke-ADCUpdateSslocspresponder](ssl/sslocspresponder/5aff3a0c-cf8f-42b5-98bc-0e77c2536bf9)
+### [Invoke-ADCDeleteSslocspresponder](configuration/ssl/sslocspresponder/d3f20553-d520-4e62-942b-30834373cbd2)
 Configuration for OCSP responser resource.
 
-### [Invoke-ADCGetSslparameter](ssl/sslparameter/7e14ef3c-708e-4eb5-a174-ea9348056a4f)
+### [Invoke-ADCGetSslparameter](configuration/ssl/sslparameter/8604277e-28b5-405b-a926-b54ae390b1ab)
 Configuration for SSL parameter resource.
 
-### [Invoke-ADCUpdateSslparameter](ssl/sslparameter/9012b56d-38ba-458a-abc4-c0c3625e46b7)
+### [Invoke-ADCUnsetSslparameter](configuration/ssl/sslparameter/9007c64d-0b3a-4ecb-8336-037fcbf9d8de)
 Configuration for SSL parameter resource.
 
-### [Invoke-ADCUnsetSslparameter](ssl/sslparameter/2fccbd07-1c60-4300-b8b5-245eeaa48658)
+### [Invoke-ADCUpdateSslparameter](configuration/ssl/sslparameter/529bc866-651c-4a65-a67f-2f3f9220b90c)
 Configuration for SSL parameter resource.
 
-### [Invoke-ADCConvertSslpkcs12](ssl/sslpkcs12/36557839-dea5-4c5e-92fa-26f85e2aa0b5)
+### [Invoke-ADCConvertSslpkcs12](configuration/ssl/sslpkcs12/2a1668bb-148c-4832-9840-697718ba604c)
 Configuration for pkcs12 resource.
 
-### [Invoke-ADCConvertSslpkcs8](ssl/sslpkcs8/a7be3e86-702b-48a9-948b-fcd004e93a54)
+### [Invoke-ADCConvertSslpkcs8](configuration/ssl/sslpkcs8/39bd8d66-f07e-4a6b-90a9-2271729f98b7)
 Configuration for pkcs8 resource.
 
-### [Invoke-ADCUnsetSslpolicy](ssl/sslpolicy/b6121787-1857-4854-906c-395b98669df6)
+### [Invoke-ADCUnsetSslpolicy](configuration/ssl/sslpolicy/dda83c3e-4a04-4ff2-9639-208d59bffcb5)
 Configuration for SSL policy resource.
 
-### [Invoke-ADCGetSslpolicy](ssl/sslpolicy/8bc7cb53-7516-4521-8ee8-e9c53d34a045)
+### [Invoke-ADCGetSslpolicy](configuration/ssl/sslpolicy/67db11e4-e97e-4bc6-9a91-680d9d7185b9)
 Configuration for SSL policy resource.
 
-### [Invoke-ADCAddSslpolicy](ssl/sslpolicy/221fe942-4fc5-4c54-a887-510fd7dbf83a)
+### [Invoke-ADCUpdateSslpolicy](configuration/ssl/sslpolicy/f39b0115-56e4-4f16-8272-3acc4ca9414e)
 Configuration for SSL policy resource.
 
-### [Invoke-ADCDeleteSslpolicy](ssl/sslpolicy/cd83d67b-81d5-47c4-8f88-8989a36a6dda)
+### [Invoke-ADCAddSslpolicy](configuration/ssl/sslpolicy/3cac3d2e-60ba-4f4b-985c-1cba6d8f9ee2)
 Configuration for SSL policy resource.
 
-### [Invoke-ADCUpdateSslpolicy](ssl/sslpolicy/50e5877c-ed91-4edc-b55c-822167e76e99)
+### [Invoke-ADCDeleteSslpolicy](configuration/ssl/sslpolicy/d5164077-64db-4fd9-bbed-8f85c498858a)
 Configuration for SSL policy resource.
 
-### [Invoke-ADCGetSslpolicybinding](ssl/sslpolicy_binding/e458570b-a6b9-4564-a29f-9caa93df94b0)
+### [Invoke-ADCGetSslpolicybinding](configuration/ssl/sslpolicy_binding/a2e8c8bd-31ac-40f2-8ad7-4b66c62b083d)
 Binding object which returns the resources bound to sslpolicy.
 
-### [Invoke-ADCGetSslpolicycsvserverbinding](ssl/sslpolicy_csvserver_binding/a301ec29-67d0-4156-a7f1-019b8d2e34d7)
+### [Invoke-ADCGetSslpolicycsvserverbinding](configuration/ssl/sslpolicy_csvserver_binding/75e2b09f-be6d-4118-a5a6-502c34c027d0)
 Binding object showing the csvserver that can be bound to sslpolicy.
 
-### [Invoke-ADCGetSslpolicylbvserverbinding](ssl/sslpolicy_lbvserver_binding/2268a0a7-b76c-4e08-91bf-3ce7e1ab1e6f)
+### [Invoke-ADCGetSslpolicylbvserverbinding](configuration/ssl/sslpolicy_lbvserver_binding/fc82495a-561f-41d9-aea9-02fff8eb8055)
 Binding object showing the lbvserver that can be bound to sslpolicy.
 
-### [Invoke-ADCGetSslpolicysslglobalbinding](ssl/sslpolicy_sslglobal_binding/a33aaf97-0b8e-4ca8-9008-5d7389c98154)
+### [Invoke-ADCGetSslpolicysslglobalbinding](configuration/ssl/sslpolicy_sslglobal_binding/1c035883-6769-4509-807f-95c686425134)
 Binding object showing the sslglobal that can be bound to sslpolicy.
 
-### [Invoke-ADCGetSslpolicysslpolicylabelbinding](ssl/sslpolicy_sslpolicylabel_binding/2d1ec9ef-0325-497c-87d2-49db3d9d5037)
+### [Invoke-ADCGetSslpolicysslpolicylabelbinding](configuration/ssl/sslpolicy_sslpolicylabel_binding/636a1e4a-602b-4701-8900-0ad845c67307)
 Binding object showing the sslpolicylabel that can be bound to sslpolicy.
 
-### [Invoke-ADCGetSslpolicysslservicebinding](ssl/sslpolicy_sslservice_binding/3e62d81b-a904-47cf-9eac-c520e36e4046)
+### [Invoke-ADCGetSslpolicysslservicebinding](configuration/ssl/sslpolicy_sslservice_binding/61806b82-1616-4cd8-95d9-df9e480f772c)
 Binding object showing the sslservice that can be bound to sslpolicy.
 
-### [Invoke-ADCGetSslpolicysslvserverbinding](ssl/sslpolicy_sslvserver_binding/de5ec58c-1cc8-4de3-a50c-5402483e3e80)
+### [Invoke-ADCGetSslpolicysslvserverbinding](configuration/ssl/sslpolicy_sslvserver_binding/5a9a302f-53b4-431d-acd4-be3335a1a85f)
 Binding object showing the sslvserver that can be bound to sslpolicy.
 
-### [Invoke-ADCDeleteSslpolicylabel](ssl/sslpolicylabel/203416c0-0c02-4d06-90ee-31253c55358b)
+### [Invoke-ADCAddSslpolicylabel](configuration/ssl/sslpolicylabel/d9d67a52-2e9c-4231-ae92-c94b345433b2)
 Configuration for SSL policy label resource.
 
-### [Invoke-ADCAddSslpolicylabel](ssl/sslpolicylabel/33957090-fdf0-4e1e-89eb-05ccc799bc1e)
+### [Invoke-ADCGetSslpolicylabel](configuration/ssl/sslpolicylabel/1ab55bb1-fb45-4e01-9e2f-cb7891000d26)
 Configuration for SSL policy label resource.
 
-### [Invoke-ADCGetSslpolicylabel](ssl/sslpolicylabel/a2023948-582c-464f-ae41-9f7420a67f44)
+### [Invoke-ADCDeleteSslpolicylabel](configuration/ssl/sslpolicylabel/a6517b71-6bae-4cda-adbf-a4e37455d7fc)
 Configuration for SSL policy label resource.
 
-### [Invoke-ADCGetSslpolicylabelbinding](ssl/sslpolicylabel_binding/68b507fa-e99a-4e91-86a8-bfcf0caa46b9)
+### [Invoke-ADCGetSslpolicylabelbinding](configuration/ssl/sslpolicylabel_binding/64c464b1-afb8-4886-9f22-44a1a70fdbdd)
 Binding object which returns the resources bound to sslpolicylabel.
 
-### [Invoke-ADCAddSslpolicylabelsslpolicybinding](ssl/sslpolicylabel_sslpolicy_binding/ee089439-d514-42d0-9561-18cf900ad7ea)
+### [Invoke-ADCAddSslpolicylabelsslpolicybinding](configuration/ssl/sslpolicylabel_sslpolicy_binding/3fa1eb15-59bf-469c-a865-ccb31b2c0bf7)
 Binding object showing the sslpolicy that can be bound to sslpolicylabel.
 
-### [Invoke-ADCDeleteSslpolicylabelsslpolicybinding](ssl/sslpolicylabel_sslpolicy_binding/b4bb16a3-fecc-4b47-87ba-0aea11cce70d)
+### [Invoke-ADCGetSslpolicylabelsslpolicybinding](configuration/ssl/sslpolicylabel_sslpolicy_binding/73603c3c-b0c2-4697-afea-c1802cf5c535)
 Binding object showing the sslpolicy that can be bound to sslpolicylabel.
 
-### [Invoke-ADCGetSslpolicylabelsslpolicybinding](ssl/sslpolicylabel_sslpolicy_binding/fa6ac56f-ec2f-4a83-b903-02df0e45f42e)
+### [Invoke-ADCDeleteSslpolicylabelsslpolicybinding](configuration/ssl/sslpolicylabel_sslpolicy_binding/e4ec8ecb-d84c-4ecf-9ba2-fee3b5ebb6a9)
 Binding object showing the sslpolicy that can be bound to sslpolicylabel.
 
-### [Invoke-ADCUnsetSslprofile](ssl/sslprofile/4f0ca91e-5c34-4a22-bf8f-f9277697b8e7)
+### [Invoke-ADCUnsetSslprofile](configuration/ssl/sslprofile/e2e982a9-3e62-45dd-a8c8-5d9dbd14c031)
 Configuration for SSL profile resource.
 
-### [Invoke-ADCGetSslprofile](ssl/sslprofile/315d8eed-9b45-4ec8-a274-068af25454b1)
+### [Invoke-ADCGetSslprofile](configuration/ssl/sslprofile/3bb60971-a242-47a5-b872-c4ef5cc1550a)
 Configuration for SSL profile resource.
 
-### [Invoke-ADCAddSslprofile](ssl/sslprofile/23186113-8501-4b14-96ec-77b82c0e4c9b)
+### [Invoke-ADCUpdateSslprofile](configuration/ssl/sslprofile/bfcd80fd-9c50-42dc-a619-46adc80c06c1)
 Configuration for SSL profile resource.
 
-### [Invoke-ADCDeleteSslprofile](ssl/sslprofile/22a8553a-22f6-47b3-9b38-40e30265ad94)
+### [Invoke-ADCAddSslprofile](configuration/ssl/sslprofile/acf9a48d-5dfb-4dbd-a295-a862422bcb91)
 Configuration for SSL profile resource.
 
-### [Invoke-ADCUpdateSslprofile](ssl/sslprofile/255aecfe-ebaa-477f-8a2c-cb90f8b7bb97)
+### [Invoke-ADCDeleteSslprofile](configuration/ssl/sslprofile/abf6e11e-86b0-4dea-8d5e-1a17ecd74424)
 Configuration for SSL profile resource.
 
-### [Invoke-ADCGetSslprofilebinding](ssl/sslprofile_binding/016fda2f-5096-40dc-89f7-9b7709156d0a)
+### [Invoke-ADCGetSslprofilebinding](configuration/ssl/sslprofile_binding/cabd4972-09fe-4c87-abf9-b6bfa4644c3b)
 Binding object which returns the resources bound to sslprofile.
 
-### [Invoke-ADCGetSslprofileecccurvebinding](ssl/sslprofile_ecccurve_binding/b10e4e4d-7bed-42e2-a07b-602ec5e09e67)
+### [Invoke-ADCGetSslprofileecccurvebinding](configuration/ssl/sslprofile_ecccurve_binding/b833f822-50fb-4d6a-96f5-e10fcafd6640)
 Binding object showing the ecccurve that can be bound to sslprofile.
 
-### [Invoke-ADCAddSslprofileecccurvebinding](ssl/sslprofile_ecccurve_binding/1bb8eaf2-51eb-4621-a69e-f14cc234c416)
+### [Invoke-ADCDeleteSslprofileecccurvebinding](configuration/ssl/sslprofile_ecccurve_binding/cad4ea1e-5f07-41e8-a89f-e2c0e1ac14b7)
 Binding object showing the ecccurve that can be bound to sslprofile.
 
-### [Invoke-ADCDeleteSslprofileecccurvebinding](ssl/sslprofile_ecccurve_binding/62f0e660-0f34-4276-b42e-65894e378b7a)
+### [Invoke-ADCAddSslprofileecccurvebinding](configuration/ssl/sslprofile_ecccurve_binding/f5e90283-b0c3-4ee7-8289-fcd4bbd9aeee)
 Binding object showing the ecccurve that can be bound to sslprofile.
 
-### [Invoke-ADCAddSslprofilesslcertkeybinding](ssl/sslprofile_sslcertkey_binding/760488b2-adc0-4c4a-ac60-e50c3fc6936d)
+### [Invoke-ADCGetSslprofilesslcertkeybinding](configuration/ssl/sslprofile_sslcertkey_binding/0ad1e5f1-05c8-4375-a68c-d9539092fa8f)
 Binding object showing the sslcertkey that can be bound to sslprofile.
 
-### [Invoke-ADCGetSslprofilesslcertkeybinding](ssl/sslprofile_sslcertkey_binding/35c4d117-397c-46ce-80ff-61af3abd9c6a)
+### [Invoke-ADCDeleteSslprofilesslcertkeybinding](configuration/ssl/sslprofile_sslcertkey_binding/11326510-e445-4b61-ba4d-921684c85aa7)
 Binding object showing the sslcertkey that can be bound to sslprofile.
 
-### [Invoke-ADCDeleteSslprofilesslcertkeybinding](ssl/sslprofile_sslcertkey_binding/27466e13-416e-4a67-b2a5-dd4b68cf3d5f)
+### [Invoke-ADCAddSslprofilesslcertkeybinding](configuration/ssl/sslprofile_sslcertkey_binding/68120fa8-6f36-49d9-bbab-bfb6216f987a)
 Binding object showing the sslcertkey that can be bound to sslprofile.
 
-### [Invoke-ADCAddSslprofilesslcipherbinding](ssl/sslprofile_sslcipher_binding/7d5b3180-a066-439b-9ddf-f5b517186096)
+### [Invoke-ADCAddSslprofilesslcipherbinding](configuration/ssl/sslprofile_sslcipher_binding/bb8bffd4-4c8b-4c63-ac2b-e979e287d1e6)
 Binding object showing the sslcipher that can be bound to sslprofile.
 
-### [Invoke-ADCDeleteSslprofilesslcipherbinding](ssl/sslprofile_sslcipher_binding/bdd2316a-2819-4782-8518-7064a57c1568)
+### [Invoke-ADCDeleteSslprofilesslcipherbinding](configuration/ssl/sslprofile_sslcipher_binding/193a8035-756b-4249-8ea8-b8cdc66146ef)
 Binding object showing the sslcipher that can be bound to sslprofile.
 
-### [Invoke-ADCGetSslprofilesslcipherbinding](ssl/sslprofile_sslcipher_binding/b3e21953-6ebf-48dd-b78f-78bdce5ddc1c)
+### [Invoke-ADCGetSslprofilesslcipherbinding](configuration/ssl/sslprofile_sslcipher_binding/8f656850-202e-49b6-870d-13337ee2d957)
 Binding object showing the sslcipher that can be bound to sslprofile.
 
-### [Invoke-ADCAddSslprofilesslciphersuitebinding](ssl/sslprofile_sslciphersuite_binding/60a2a021-8a4e-4a30-a1a5-944208e0068f)
+### [Invoke-ADCAddSslprofilesslciphersuitebinding](configuration/ssl/sslprofile_sslciphersuite_binding/cecdc936-d875-410d-b774-f9eaeecd6afe)
 Binding object showing the sslciphersuite that can be bound to sslprofile.
 
-### [Invoke-ADCDeleteSslprofilesslciphersuitebinding](ssl/sslprofile_sslciphersuite_binding/d0f76367-515c-4331-af5c-e2d80cbaec85)
+### [Invoke-ADCDeleteSslprofilesslciphersuitebinding](configuration/ssl/sslprofile_sslciphersuite_binding/bc13300b-550b-4a2f-b287-1ec72929ea95)
 Binding object showing the sslciphersuite that can be bound to sslprofile.
 
-### [Invoke-ADCGetSslprofilesslciphersuitebinding](ssl/sslprofile_sslciphersuite_binding/bbfc2b2f-3bf4-4ada-83bb-4f9f7a8470bd)
+### [Invoke-ADCGetSslprofilesslciphersuitebinding](configuration/ssl/sslprofile_sslciphersuite_binding/c69f2570-b07c-4845-8773-7dbe1eadac44)
 Binding object showing the sslciphersuite that can be bound to sslprofile.
 
-### [Invoke-ADCGetSslprofilesslvserverbinding](ssl/sslprofile_sslvserver_binding/52282a6d-d0ec-4426-823c-9ee2c02905b9)
+### [Invoke-ADCGetSslprofilesslvserverbinding](configuration/ssl/sslprofile_sslvserver_binding/2876a0b5-fdc3-45b9-9086-7acc9d57e5c5)
 Binding object showing the sslvserver that can be bound to sslprofile.
 
-### [Invoke-ADCCreateSslrsakey](ssl/sslrsakey/b6b68989-ef36-4e82-9748-dc7031bcd231)
+### [Invoke-ADCCreateSslrsakey](configuration/ssl/sslrsakey/2396019f-738c-446c-94a9-9b5adb49d1ee)
 Configuration for RSA key resource.
 
-### [Invoke-ADCUnsetSslservice](ssl/sslservice/9ade99b5-0c99-4b1a-aeb2-88b6ed7e76bb)
+### [Invoke-ADCGetSslservice](configuration/ssl/sslservice/90fcee22-5d7f-4bbd-aac7-68157f806b9c)
 Configuration for SSL service resource.
 
-### [Invoke-ADCGetSslservice](ssl/sslservice/0bfef7f0-d7e3-4062-893c-7dd5f656d24a)
+### [Invoke-ADCUnsetSslservice](configuration/ssl/sslservice/5059f9c2-f22a-4fda-865f-eab15af98706)
 Configuration for SSL service resource.
 
-### [Invoke-ADCUpdateSslservice](ssl/sslservice/2741ef14-fa2c-41db-b118-c62f54407f28)
+### [Invoke-ADCUpdateSslservice](configuration/ssl/sslservice/2d3824d0-96ae-4144-b917-2ee002c2a52e)
 Configuration for SSL service resource.
 
-### [Invoke-ADCGetSslservicebinding](ssl/sslservice_binding/ab8f4450-8a31-4f09-8a6b-e26f2f11f808)
+### [Invoke-ADCGetSslservicebinding](configuration/ssl/sslservice_binding/1e9650a1-50a3-434a-82d4-da31b0bda481)
 Binding object which returns the resources bound to sslservice.
 
-### [Invoke-ADCDeleteSslserviceecccurvebinding](ssl/sslservice_ecccurve_binding/9f1ec703-d4a3-499e-b745-e29d65763d2b)
+### [Invoke-ADCGetSslserviceecccurvebinding](configuration/ssl/sslservice_ecccurve_binding/b30ae14d-a97c-4f54-9750-7f8c8fcba587)
 Binding object showing the ecccurve that can be bound to sslservice.
 
-### [Invoke-ADCAddSslserviceecccurvebinding](ssl/sslservice_ecccurve_binding/86d9d77b-c8df-4071-9a2c-545050ea75ba)
+### [Invoke-ADCDeleteSslserviceecccurvebinding](configuration/ssl/sslservice_ecccurve_binding/27a08f72-08db-4f7f-b19c-4b14b9e5adcd)
 Binding object showing the ecccurve that can be bound to sslservice.
 
-### [Invoke-ADCGetSslserviceecccurvebinding](ssl/sslservice_ecccurve_binding/a729afc3-0515-4ec3-ab56-a1de380adf04)
+### [Invoke-ADCAddSslserviceecccurvebinding](configuration/ssl/sslservice_ecccurve_binding/ea47e8a1-eb6d-49b7-b82e-6c552e1065fb)
 Binding object showing the ecccurve that can be bound to sslservice.
 
-### [Invoke-ADCDeleteSslservicesslcertkeybinding](ssl/sslservice_sslcertkey_binding/6ce8a5ec-762a-4e14-a8e1-ae166ce45be0)
+### [Invoke-ADCDeleteSslservicesslcertkeybinding](configuration/ssl/sslservice_sslcertkey_binding/9bae9fa0-b814-40b1-8e98-5f79d96c7578)
 Binding object showing the sslcertkey that can be bound to sslservice.
 
-### [Invoke-ADCAddSslservicesslcertkeybinding](ssl/sslservice_sslcertkey_binding/302df971-7d62-43e5-8d2f-d5e5aa47a8e4)
+### [Invoke-ADCAddSslservicesslcertkeybinding](configuration/ssl/sslservice_sslcertkey_binding/b57d2e05-84ea-4793-bd75-21d2129c8016)
 Binding object showing the sslcertkey that can be bound to sslservice.
 
-### [Invoke-ADCGetSslservicesslcertkeybinding](ssl/sslservice_sslcertkey_binding/b087e22e-3adf-4037-9c2c-0c4eb9253f8a)
+### [Invoke-ADCGetSslservicesslcertkeybinding](configuration/ssl/sslservice_sslcertkey_binding/c94296d4-de8e-474f-ab58-ac5088ebb62e)
 Binding object showing the sslcertkey that can be bound to sslservice.
 
-### [Invoke-ADCAddSslservicesslcipherbinding](ssl/sslservice_sslcipher_binding/6ea596b3-020b-4869-9a25-3feeb83d3c7b)
+### [Invoke-ADCDeleteSslservicesslcipherbinding](configuration/ssl/sslservice_sslcipher_binding/5f0006c4-b8e2-45a1-a9a0-65d547806c5d)
 Binding object showing the sslcipher that can be bound to sslservice.
 
-### [Invoke-ADCGetSslservicesslcipherbinding](ssl/sslservice_sslcipher_binding/86c541e2-6ddd-4f19-b50d-7d42c4403c83)
+### [Invoke-ADCGetSslservicesslcipherbinding](configuration/ssl/sslservice_sslcipher_binding/1e526c14-b18c-4a57-bfe1-eade4050f37e)
 Binding object showing the sslcipher that can be bound to sslservice.
 
-### [Invoke-ADCDeleteSslservicesslcipherbinding](ssl/sslservice_sslcipher_binding/726361d3-3b91-4e59-95db-1f9e26af470a)
+### [Invoke-ADCAddSslservicesslcipherbinding](configuration/ssl/sslservice_sslcipher_binding/68896855-74d2-490d-9a76-e96981b18d18)
 Binding object showing the sslcipher that can be bound to sslservice.
 
-### [Invoke-ADCDeleteSslservicesslciphersuitebinding](ssl/sslservice_sslciphersuite_binding/f16363ac-4de5-448f-a1c4-dceb78fabe45)
+### [Invoke-ADCAddSslservicesslciphersuitebinding](configuration/ssl/sslservice_sslciphersuite_binding/b4bc29e6-9a29-4ee0-b994-4dfd2818be3c)
 Binding object showing the sslciphersuite that can be bound to sslservice.
 
-### [Invoke-ADCAddSslservicesslciphersuitebinding](ssl/sslservice_sslciphersuite_binding/383fd57b-838e-476d-af5a-20c73431b92e)
+### [Invoke-ADCDeleteSslservicesslciphersuitebinding](configuration/ssl/sslservice_sslciphersuite_binding/b6bee7ca-a688-497f-b35d-d46a9093e61a)
 Binding object showing the sslciphersuite that can be bound to sslservice.
 
-### [Invoke-ADCGetSslservicesslciphersuitebinding](ssl/sslservice_sslciphersuite_binding/8850c922-2193-4373-85f3-79012a984745)
+### [Invoke-ADCGetSslservicesslciphersuitebinding](configuration/ssl/sslservice_sslciphersuite_binding/8d6e6281-e496-4202-a886-738fac4f675e)
 Binding object showing the sslciphersuite that can be bound to sslservice.
 
-### [Invoke-ADCDeleteSslservicesslpolicybinding](ssl/sslservice_sslpolicy_binding/e1f7b3d7-8a40-4092-bd88-b3448b952611)
+### [Invoke-ADCAddSslservicesslpolicybinding](configuration/ssl/sslservice_sslpolicy_binding/d6d15726-06c3-4c7f-abbc-e6c08a66e867)
 Binding object showing the sslpolicy that can be bound to sslservice.
 
-### [Invoke-ADCAddSslservicesslpolicybinding](ssl/sslservice_sslpolicy_binding/56fe1482-eae8-4218-8dd1-2774878ff83a)
+### [Invoke-ADCDeleteSslservicesslpolicybinding](configuration/ssl/sslservice_sslpolicy_binding/d7887711-d3af-4bff-8f40-1d9fc679dc65)
 Binding object showing the sslpolicy that can be bound to sslservice.
 
-### [Invoke-ADCGetSslservicesslpolicybinding](ssl/sslservice_sslpolicy_binding/7336e2e6-3cd3-4802-ba65-a44c60a5a482)
+### [Invoke-ADCGetSslservicesslpolicybinding](configuration/ssl/sslservice_sslpolicy_binding/99b97bb5-c242-4fc3-8172-bb3e456ce8f6)
 Binding object showing the sslpolicy that can be bound to sslservice.
 
-### [Invoke-ADCGetSslservicegroup](ssl/sslservicegroup/c4d35bf2-9eff-4543-b225-27c889ecdade)
+### [Invoke-ADCUpdateSslservicegroup](configuration/ssl/sslservicegroup/86d0c58f-4e6a-4ab5-8473-bb934344a3f2)
 Configuration for SSL service group resource.
 
-### [Invoke-ADCUpdateSslservicegroup](ssl/sslservicegroup/70ec09e4-706a-4e5d-ab4e-1d0573ca1408)
+### [Invoke-ADCUnsetSslservicegroup](configuration/ssl/sslservicegroup/f5735b70-d0f2-42d7-87d7-76767e6c07cd)
 Configuration for SSL service group resource.
 
-### [Invoke-ADCUnsetSslservicegroup](ssl/sslservicegroup/1e5f7b56-9ebf-4778-9f20-89e65b19d026)
+### [Invoke-ADCGetSslservicegroup](configuration/ssl/sslservicegroup/fb8a9966-3bba-4776-998b-59c4f7c17275)
 Configuration for SSL service group resource.
 
-### [Invoke-ADCGetSslservicegroupbinding](ssl/sslservicegroup_binding/e27fc756-d735-4e57-8fb1-5d0b68ddc74f)
+### [Invoke-ADCGetSslservicegroupbinding](configuration/ssl/sslservicegroup_binding/fa16dafe-0ad6-4b82-8a8d-4256dd85cbbf)
 Binding object which returns the resources bound to sslservicegroup.
 
-### [Invoke-ADCGetSslservicegroupecccurvebinding](ssl/sslservicegroup_ecccurve_binding/eb21ed16-16ba-4915-94c8-48aa251bcac1)
+### [Invoke-ADCGetSslservicegroupecccurvebinding](configuration/ssl/sslservicegroup_ecccurve_binding/46ed378c-f9ab-44a4-a704-e0cc209dad42)
 Binding object showing the ecccurve that can be bound to sslservicegroup.
 
-### [Invoke-ADCAddSslservicegroupecccurvebinding](ssl/sslservicegroup_ecccurve_binding/b9705e50-71bb-4b51-b404-1a35da6077cd)
+### [Invoke-ADCAddSslservicegroupecccurvebinding](configuration/ssl/sslservicegroup_ecccurve_binding/65fe70f9-b0d0-420a-87b3-e69b430ce91f)
 Binding object showing the ecccurve that can be bound to sslservicegroup.
 
-### [Invoke-ADCDeleteSslservicegroupecccurvebinding](ssl/sslservicegroup_ecccurve_binding/5a1de34f-aee8-4123-b232-d33957b4f9b8)
+### [Invoke-ADCDeleteSslservicegroupecccurvebinding](configuration/ssl/sslservicegroup_ecccurve_binding/59dc0299-72b6-45eb-8bf4-a4d67cc70509)
 Binding object showing the ecccurve that can be bound to sslservicegroup.
 
-### [Invoke-ADCDeleteSslservicegroupsslcertkeybinding](ssl/sslservicegroup_sslcertkey_binding/6c5e6cef-9ef7-4b82-b7e9-7ff8fa035f03)
+### [Invoke-ADCDeleteSslservicegroupsslcertkeybinding](configuration/ssl/sslservicegroup_sslcertkey_binding/2e70f8f4-1d4b-4d8a-a06d-840613515ff2)
 Binding object showing the sslcertkey that can be bound to sslservicegroup.
 
-### [Invoke-ADCAddSslservicegroupsslcertkeybinding](ssl/sslservicegroup_sslcertkey_binding/43906cdb-4621-416d-af8e-533e7fbbb6f5)
+### [Invoke-ADCGetSslservicegroupsslcertkeybinding](configuration/ssl/sslservicegroup_sslcertkey_binding/3231bdc9-c314-4497-abb6-1bfdb9bb7a20)
 Binding object showing the sslcertkey that can be bound to sslservicegroup.
 
-### [Invoke-ADCGetSslservicegroupsslcertkeybinding](ssl/sslservicegroup_sslcertkey_binding/2f01a8c5-03b0-4b0b-a32b-7be30e864936)
+### [Invoke-ADCAddSslservicegroupsslcertkeybinding](configuration/ssl/sslservicegroup_sslcertkey_binding/ceac4811-bc9a-42a3-96df-d0d0e3320de3)
 Binding object showing the sslcertkey that can be bound to sslservicegroup.
 
-### [Invoke-ADCAddSslservicegroupsslcipherbinding](ssl/sslservicegroup_sslcipher_binding/49772dd8-6edf-4bbf-b490-c2517a6e3a96)
+### [Invoke-ADCAddSslservicegroupsslcipherbinding](configuration/ssl/sslservicegroup_sslcipher_binding/c9490dab-2337-4093-a0ec-28ded853abfe)
 Binding object showing the sslcipher that can be bound to sslservicegroup.
 
-### [Invoke-ADCDeleteSslservicegroupsslcipherbinding](ssl/sslservicegroup_sslcipher_binding/b4a2ea79-160c-41ad-8f7c-04d339089ad4)
+### [Invoke-ADCDeleteSslservicegroupsslcipherbinding](configuration/ssl/sslservicegroup_sslcipher_binding/41f67b70-2462-4fe1-b797-0ce3fa36108a)
 Binding object showing the sslcipher that can be bound to sslservicegroup.
 
-### [Invoke-ADCGetSslservicegroupsslcipherbinding](ssl/sslservicegroup_sslcipher_binding/80b8950b-7dd2-4ae3-99ab-741b89bd4f70)
+### [Invoke-ADCGetSslservicegroupsslcipherbinding](configuration/ssl/sslservicegroup_sslcipher_binding/77b9392a-553a-4bd8-b22a-715710ab9640)
 Binding object showing the sslcipher that can be bound to sslservicegroup.
 
-### [Invoke-ADCGetSslservicegroupsslciphersuitebinding](ssl/sslservicegroup_sslciphersuite_binding/0aabf4dd-6502-4122-8129-448f8b6a7f1b)
+### [Invoke-ADCAddSslservicegroupsslciphersuitebinding](configuration/ssl/sslservicegroup_sslciphersuite_binding/4b86c879-7c29-4708-871e-89ec9ae23e3c)
 Binding object showing the sslciphersuite that can be bound to sslservicegroup.
 
-### [Invoke-ADCAddSslservicegroupsslciphersuitebinding](ssl/sslservicegroup_sslciphersuite_binding/fc152db4-92b3-4692-9a1d-015fc0582f05)
+### [Invoke-ADCDeleteSslservicegroupsslciphersuitebinding](configuration/ssl/sslservicegroup_sslciphersuite_binding/03031971-aa37-4913-a47b-45c12acd19e6)
 Binding object showing the sslciphersuite that can be bound to sslservicegroup.
 
-### [Invoke-ADCDeleteSslservicegroupsslciphersuitebinding](ssl/sslservicegroup_sslciphersuite_binding/e0e9416c-38df-41e5-9711-373ac6ccdc51)
+### [Invoke-ADCGetSslservicegroupsslciphersuitebinding](configuration/ssl/sslservicegroup_sslciphersuite_binding/b1364d21-94ec-48f0-a54a-796d249f0e66)
 Binding object showing the sslciphersuite that can be bound to sslservicegroup.
 
-### [Invoke-ADCGetSslvserverStats](ssl/sslvserver/20006baa-30b6-4ffd-b7bf-f1e7e3c8b777)
-Statistics for SSL virtual server resource.
-
-### [Invoke-ADCGetSslvserver](ssl/sslvserver/84db4280-9e46-46d9-a55f-1f61ccfc662c)
+### [Invoke-ADCGetSslvserver](configuration/ssl/sslvserver/f870efce-e1ef-4e99-8d9b-131297bfe1be)
 Configuration for SSL virtual server resource.
 
-### [Invoke-ADCUnsetSslvserver](ssl/sslvserver/2ae762d8-7ee7-4411-ad58-f6f3dc953eff)
+### [Invoke-ADCUnsetSslvserver](configuration/ssl/sslvserver/023beb85-5e68-4b2c-942c-77f62356e139)
 Configuration for SSL virtual server resource.
 
-### [Invoke-ADCUpdateSslvserver](ssl/sslvserver/054e9a8d-b4f4-4388-be2d-a9dbeefc812a)
+### [Invoke-ADCUpdateSslvserver](configuration/ssl/sslvserver/57364fe4-7c4f-4e05-ad2a-4f87821cdcf5)
 Configuration for SSL virtual server resource.
 
-### [Invoke-ADCGetSslvserverbinding](ssl/sslvserver_binding/8073ec38-3a64-4df5-bddc-0e4bda47e01f)
+### [Invoke-ADCGetSslvserverbinding](configuration/ssl/sslvserver_binding/550a9805-e5b6-4037-b6b0-789096a57748)
 Binding object which returns the resources bound to sslvserver.
 
-### [Invoke-ADCDeleteSslvserverecccurvebinding](ssl/sslvserver_ecccurve_binding/8a4b9088-00c5-46df-800d-e26ac26ca3ba)
+### [Invoke-ADCGetSslvserverecccurvebinding](configuration/ssl/sslvserver_ecccurve_binding/50275a39-c609-404d-a4b5-a1f4d8ccac89)
 Binding object showing the ecccurve that can be bound to sslvserver.
 
-### [Invoke-ADCAddSslvserverecccurvebinding](ssl/sslvserver_ecccurve_binding/085b9d91-9973-46d4-ae3f-e4e0144d6698)
+### [Invoke-ADCDeleteSslvserverecccurvebinding](configuration/ssl/sslvserver_ecccurve_binding/f57962f7-787b-42a9-8aa7-cf8c725135a2)
 Binding object showing the ecccurve that can be bound to sslvserver.
 
-### [Invoke-ADCGetSslvserverecccurvebinding](ssl/sslvserver_ecccurve_binding/f03149dc-6e9a-465c-82fa-7c84308f0b10)
+### [Invoke-ADCAddSslvserverecccurvebinding](configuration/ssl/sslvserver_ecccurve_binding/0ae6d755-fbfd-4879-ae0b-09621ca23940)
 Binding object showing the ecccurve that can be bound to sslvserver.
 
-### [Invoke-ADCAddSslvserversslcertkeybinding](ssl/sslvserver_sslcertkey_binding/65f444a2-30a0-4821-b570-6d677522a41d)
+### [Invoke-ADCGetSslvserversslcertkeybinding](configuration/ssl/sslvserver_sslcertkey_binding/8eda576c-5e74-4862-aabb-19d03b5e7c6e)
 Binding object showing the sslcertkey that can be bound to sslvserver.
 
-### [Invoke-ADCDeleteSslvserversslcertkeybinding](ssl/sslvserver_sslcertkey_binding/1eee2344-f38b-4026-a78f-519a322f216b)
+### [Invoke-ADCDeleteSslvserversslcertkeybinding](configuration/ssl/sslvserver_sslcertkey_binding/9f2f2e1a-44a0-4f0a-875f-485aab12e55a)
 Binding object showing the sslcertkey that can be bound to sslvserver.
 
-### [Invoke-ADCGetSslvserversslcertkeybinding](ssl/sslvserver_sslcertkey_binding/da263993-99a0-4cf6-9bd4-1b898822ecf1)
+### [Invoke-ADCAddSslvserversslcertkeybinding](configuration/ssl/sslvserver_sslcertkey_binding/0e343d12-f754-4be2-9c1b-922661108131)
 Binding object showing the sslcertkey that can be bound to sslvserver.
 
-### [Invoke-ADCAddSslvserversslcipherbinding](ssl/sslvserver_sslcipher_binding/ecf5c62d-f905-4ae5-b82f-da29c790a1e7)
+### [Invoke-ADCAddSslvserversslcipherbinding](configuration/ssl/sslvserver_sslcipher_binding/2570cc94-216a-404a-b1f0-d8ace8db30c8)
 Binding object showing the sslcipher that can be bound to sslvserver.
 
-### [Invoke-ADCGetSslvserversslcipherbinding](ssl/sslvserver_sslcipher_binding/50669daf-70a2-457e-888b-ec241b2fdeb8)
+### [Invoke-ADCDeleteSslvserversslcipherbinding](configuration/ssl/sslvserver_sslcipher_binding/04366990-1ce0-49a1-a215-14683fa9c41a)
 Binding object showing the sslcipher that can be bound to sslvserver.
 
-### [Invoke-ADCDeleteSslvserversslcipherbinding](ssl/sslvserver_sslcipher_binding/dd2f00db-c540-4e66-85ce-46217b493606)
+### [Invoke-ADCGetSslvserversslcipherbinding](configuration/ssl/sslvserver_sslcipher_binding/1ab9130a-b863-43ea-89b2-c8b95396dffb)
 Binding object showing the sslcipher that can be bound to sslvserver.
 
-### [Invoke-ADCAddSslvserversslciphersuitebinding](ssl/sslvserver_sslciphersuite_binding/8460438e-880a-44fa-a34f-05568145d39c)
+### [Invoke-ADCAddSslvserversslciphersuitebinding](configuration/ssl/sslvserver_sslciphersuite_binding/dc82c303-e3d1-461a-af87-0a1de52bdc66)
 Binding object showing the sslciphersuite that can be bound to sslvserver.
 
-### [Invoke-ADCDeleteSslvserversslciphersuitebinding](ssl/sslvserver_sslciphersuite_binding/21387a6b-9192-418c-86c0-881f55e6f144)
+### [Invoke-ADCDeleteSslvserversslciphersuitebinding](configuration/ssl/sslvserver_sslciphersuite_binding/7d513505-38af-4552-ac58-0e94abce1fc8)
 Binding object showing the sslciphersuite that can be bound to sslvserver.
 
-### [Invoke-ADCGetSslvserversslciphersuitebinding](ssl/sslvserver_sslciphersuite_binding/88c35d67-4208-48e0-ba2b-db382ed6e3f1)
+### [Invoke-ADCGetSslvserversslciphersuitebinding](configuration/ssl/sslvserver_sslciphersuite_binding/d0f7790b-fa1c-4247-b034-7fa717c83985)
 Binding object showing the sslciphersuite that can be bound to sslvserver.
 
-### [Invoke-ADCDeleteSslvserversslpolicybinding](ssl/sslvserver_sslpolicy_binding/7a54e828-4feb-4ec1-96d7-48492dd3ece8)
+### [Invoke-ADCGetSslvserversslpolicybinding](configuration/ssl/sslvserver_sslpolicy_binding/39ed66c1-2335-49ec-ae1d-3078af526e5d)
 Binding object showing the sslpolicy that can be bound to sslvserver.
 
-### [Invoke-ADCAddSslvserversslpolicybinding](ssl/sslvserver_sslpolicy_binding/8edc1d0d-0daf-4605-8451-1dd4a1f92f03)
+### [Invoke-ADCDeleteSslvserversslpolicybinding](configuration/ssl/sslvserver_sslpolicy_binding/9bf94164-78f5-4b8f-9f2a-2f2a0205cacf)
 Binding object showing the sslpolicy that can be bound to sslvserver.
 
-### [Invoke-ADCGetSslvserversslpolicybinding](ssl/sslvserver_sslpolicy_binding/f09abe4b-6eec-4538-b894-7634b94f2a84)
+### [Invoke-ADCAddSslvserversslpolicybinding](configuration/ssl/sslvserver_sslpolicy_binding/a5c371fc-c419-4c24-ad1c-ac2ef274d5b6)
 Binding object showing the sslpolicy that can be bound to sslvserver.
 
-### [Invoke-ADCCreateSslwrapkey](ssl/sslwrapkey/f17e667d-7e8c-434f-98d6-2276a5c7a277)
+### [Invoke-ADCGetSslwrapkey](configuration/ssl/sslwrapkey/1575f8c3-296b-4949-8c8c-455167f3677b)
 Configuration for WRAP key resource.
 
-### [Invoke-ADCDeleteSslwrapkey](ssl/sslwrapkey/826342b8-0ba1-48e7-8aa7-d3ea373fe144)
+### [Invoke-ADCDeleteSslwrapkey](configuration/ssl/sslwrapkey/53d876be-9de7-434e-ab90-5b09612b366e)
 Configuration for WRAP key resource.
 
-### [Invoke-ADCGetSslwrapkey](ssl/sslwrapkey/f514097e-3361-4c64-9af5-c81c704ae1ca)
+### [Invoke-ADCCreateSslwrapkey](configuration/ssl/sslwrapkey/da8f9dbf-7a1c-428e-bc86-39c162237df1)
 Configuration for WRAP key resource.
 
 

@@ -2,139 +2,130 @@
 ## Description
 Content Inspection
 
-### [Invoke-ADCGetContentinspectionStats](ci/contentinspection/e60e9806-e381-481e-a58d-8fc97b6d6d55)
-Statistics for contentinspection.
-
-### [Invoke-ADCGetContentinspectionaction](ci/contentinspectionaction/b727ff69-ea98-4912-a95b-3234f765ee10)
+### [Invoke-ADCDeleteContentinspectionaction](configuration/ci/contentinspectionaction/70c850ff-4fb0-497c-bdc7-a5670a121236)
 Configuration for Content Inspection action resource.
 
-### [Invoke-ADCAddContentinspectionaction](ci/contentinspectionaction/e411ad66-4798-4a2a-a14c-47b1e1a882b9)
+### [Invoke-ADCGetContentinspectionaction](configuration/ci/contentinspectionaction/b43e04f5-d8b8-4b53-8c0e-eb6a50a85991)
 Configuration for Content Inspection action resource.
 
-### [Invoke-ADCDeleteContentinspectionaction](ci/contentinspectionaction/c803e7fd-eea2-475c-8fe5-049823c3bab2)
+### [Invoke-ADCUnsetContentinspectionaction](configuration/ci/contentinspectionaction/ac53d768-ff83-42fb-ac28-c07f40070c1e)
 Configuration for Content Inspection action resource.
 
-### [Invoke-ADCUpdateContentinspectionaction](ci/contentinspectionaction/a9ff2ba3-2e59-4425-b8e2-89840f6fb546)
+### [Invoke-ADCAddContentinspectionaction](configuration/ci/contentinspectionaction/852cdbdb-b685-49e4-8c78-4d963ed87161)
 Configuration for Content Inspection action resource.
 
-### [Invoke-ADCUnsetContentinspectionaction](ci/contentinspectionaction/a92a6340-9be8-49a6-a7b4-cc4acbb28514)
+### [Invoke-ADCUpdateContentinspectionaction](configuration/ci/contentinspectionaction/270083ed-777e-4980-86bd-4424dad772d7)
 Configuration for Content Inspection action resource.
 
-### [Invoke-ADCGetContentinspectioncallout](ci/contentinspectioncallout/d7c58c8e-4cdb-4486-b73c-3b9095cf7af7)
+### [Invoke-ADCUnsetContentinspectioncallout](configuration/ci/contentinspectioncallout/7a72cfe6-08e4-4116-a5a1-a2bb375dd00b)
 Configuration for Content Inspection callout resource.
 
-### [Invoke-ADCAddContentinspectioncallout](ci/contentinspectioncallout/c1e2ca36-78ee-459a-b000-9c75ee221797)
+### [Invoke-ADCGetContentinspectioncallout](configuration/ci/contentinspectioncallout/f237deb8-5aee-4c65-a38f-ff8dc1e6fc9f)
 Configuration for Content Inspection callout resource.
 
-### [Invoke-ADCUnsetContentinspectioncallout](ci/contentinspectioncallout/c118b630-f491-4de8-831e-fd3c541a87b6)
+### [Invoke-ADCUpdateContentinspectioncallout](configuration/ci/contentinspectioncallout/d39df754-cb06-4e9f-bd7b-37621164f891)
 Configuration for Content Inspection callout resource.
 
-### [Invoke-ADCDeleteContentinspectioncallout](ci/contentinspectioncallout/b4894ca2-849e-42ee-9fcf-2ae1bd3d9d9d)
+### [Invoke-ADCAddContentinspectioncallout](configuration/ci/contentinspectioncallout/3919664e-5ee7-410e-939b-20dc296f13e1)
 Configuration for Content Inspection callout resource.
 
-### [Invoke-ADCUpdateContentinspectioncallout](ci/contentinspectioncallout/6919f264-e175-4400-8373-65f355d1c5c8)
+### [Invoke-ADCDeleteContentinspectioncallout](configuration/ci/contentinspectioncallout/04281cc7-a008-47be-9463-a2bd889baada)
 Configuration for Content Inspection callout resource.
 
-### [Invoke-ADCGetContentinspectionglobalbinding](ci/contentinspectionglobal_binding/02163983-0c94-42fc-8a83-b96e840ffbfd)
+### [Invoke-ADCGetContentinspectionglobalbinding](configuration/ci/contentinspectionglobal_binding/fe20e8f2-8919-4f25-8e78-6798caec3fe3)
 Binding object which returns the resources bound to contentinspectionglobal.
 
-### [Invoke-ADCGetContentinspectionglobalcontentinspectionpolicybinding](ci/contentinspectionglobal_contentinspectionpolicy_binding/7450216a-7445-45b8-b640-c231101b1e85)
+### [Invoke-ADCGetContentinspectionglobalcontentinspectionpolicybinding](configuration/ci/contentinspectionglobal_contentinspectionpolicy_binding/6c6c1761-478d-4631-ab75-47a778698e2f)
 Binding object showing the contentinspectionpolicy that can be bound to contentinspectionglobal.
 
-### [Invoke-ADCAddContentinspectionglobalcontentinspectionpolicybinding](ci/contentinspectionglobal_contentinspectionpolicy_binding/b4070b8a-0f4e-401d-ae67-9d0fc16fa767)
+### [Invoke-ADCDeleteContentinspectionglobalcontentinspectionpolicybinding](configuration/ci/contentinspectionglobal_contentinspectionpolicy_binding/0f5cb7eb-14f6-4608-93a1-ab7918beb85a)
 Binding object showing the contentinspectionpolicy that can be bound to contentinspectionglobal.
 
-### [Invoke-ADCDeleteContentinspectionglobalcontentinspectionpolicybinding](ci/contentinspectionglobal_contentinspectionpolicy_binding/9ae8774f-b664-46d9-b462-62bef7785672)
+### [Invoke-ADCAddContentinspectionglobalcontentinspectionpolicybinding](configuration/ci/contentinspectionglobal_contentinspectionpolicy_binding/aa04fff0-1e00-4be7-b064-21b0071e52f9)
 Binding object showing the contentinspectionpolicy that can be bound to contentinspectionglobal.
 
-### [Invoke-ADCGetContentinspectionparameter](ci/contentinspectionparameter/d5f10688-43c6-4e52-8e76-79993af4f141)
+### [Invoke-ADCGetContentinspectionparameter](configuration/ci/contentinspectionparameter/622494a2-480a-47e4-b29c-9f88488f10e3)
 Configuration for Contentinspection parameter resource.
 
-### [Invoke-ADCUpdateContentinspectionparameter](ci/contentinspectionparameter/c192fded-a468-4b79-8763-8f3ed14436cd)
+### [Invoke-ADCUnsetContentinspectionparameter](configuration/ci/contentinspectionparameter/e6190a63-8a0d-4332-8a07-83e3be10fa35)
 Configuration for Contentinspection parameter resource.
 
-### [Invoke-ADCUnsetContentinspectionparameter](ci/contentinspectionparameter/4d3c36f6-4e6b-46e2-9ec0-b0cb61e05349)
+### [Invoke-ADCUpdateContentinspectionparameter](configuration/ci/contentinspectionparameter/d0457c02-3ff7-4fc9-993b-5ce65d5f963f)
 Configuration for Contentinspection parameter resource.
 
-### [Invoke-ADCRenameContentinspectionpolicy](ci/contentinspectionpolicy/fbf3deb3-d02f-4e38-a4a9-fea3bdfc9b86)
+### [Invoke-ADCUnsetContentinspectionpolicy](configuration/ci/contentinspectionpolicy/53ac614e-0a1b-43ef-b1e4-38e3d68db324)
 Configuration for ContentInspection policy resource.
 
-### [Invoke-ADCGetContentinspectionpolicy](ci/contentinspectionpolicy/7246f39b-5bfa-47c1-9678-a7388c1e6358)
+### [Invoke-ADCRenameContentinspectionpolicy](configuration/ci/contentinspectionpolicy/3a09fd8e-2a4c-4753-89e2-f3abfbc13cad)
 Configuration for ContentInspection policy resource.
 
-### [Invoke-ADCGetContentinspectionpolicyStats](ci/contentinspectionpolicy/77091de3-6ebd-4b96-8934-fb058b8ef6cc)
-Statistics for ContentInspection policy resource.
-
-### [Invoke-ADCAddContentinspectionpolicy](ci/contentinspectionpolicy/d32479c1-94e6-40bc-8369-fca76bb7200d)
+### [Invoke-ADCGetContentinspectionpolicy](configuration/ci/contentinspectionpolicy/61564806-7946-4a4f-8040-910bbd2c6bfe)
 Configuration for ContentInspection policy resource.
 
-### [Invoke-ADCDeleteContentinspectionpolicy](ci/contentinspectionpolicy/fb638e51-47be-4a4a-b6f6-5f6ab46ec594)
+### [Invoke-ADCAddContentinspectionpolicy](configuration/ci/contentinspectionpolicy/37b7433d-230d-495b-ab45-49c04fc019d4)
 Configuration for ContentInspection policy resource.
 
-### [Invoke-ADCUnsetContentinspectionpolicy](ci/contentinspectionpolicy/306e1f91-a099-4f5d-9aec-2a895bcb662d)
+### [Invoke-ADCDeleteContentinspectionpolicy](configuration/ci/contentinspectionpolicy/7fb02a3e-d0ac-4499-8ad4-78235e559d5b)
 Configuration for ContentInspection policy resource.
 
-### [Invoke-ADCUpdateContentinspectionpolicy](ci/contentinspectionpolicy/45352193-11d2-44d3-9380-bf0c3f149061)
+### [Invoke-ADCUpdateContentinspectionpolicy](configuration/ci/contentinspectionpolicy/9aeb971c-1575-41c9-9acc-48c621ed468d)
 Configuration for ContentInspection policy resource.
 
-### [Invoke-ADCGetContentinspectionpolicybinding](ci/contentinspectionpolicy_binding/29aa1787-80c0-481a-800e-d190112cab3a)
+### [Invoke-ADCGetContentinspectionpolicybinding](configuration/ci/contentinspectionpolicy_binding/a5233a11-579f-42cb-b44f-4172a2c55f09)
 Binding object which returns the resources bound to contentinspectionpolicy.
 
-### [Invoke-ADCGetContentinspectionpolicycontentinspectionglobalbinding](ci/contentinspectionpolicy_contentinspectionglobal_binding/4794b81f-430e-4a58-a286-585176a9e15c)
+### [Invoke-ADCGetContentinspectionpolicycontentinspectionglobalbinding](configuration/ci/contentinspectionpolicy_contentinspectionglobal_binding/8f470ac6-e35c-42f4-8b11-91948b3f4fd5)
 Binding object showing the contentinspectionglobal that can be bound to contentinspectionpolicy.
 
-### [Invoke-ADCGetContentinspectionpolicycontentinspectionpolicylabelbinding](ci/contentinspectionpolicy_contentinspectionpolicylabel_binding/f0e344ca-ac6b-4133-b5a3-f2da298bf758)
+### [Invoke-ADCGetContentinspectionpolicycontentinspectionpolicylabelbinding](configuration/ci/contentinspectionpolicy_contentinspectionpolicylabel_binding/2195a13d-c020-4ff6-a880-63a58de85faa)
 Binding object showing the contentinspectionpolicylabel that can be bound to contentinspectionpolicy.
 
-### [Invoke-ADCGetContentinspectionpolicycsvserverbinding](ci/contentinspectionpolicy_csvserver_binding/40fbacd0-c11f-4ddd-acab-447185dd5538)
+### [Invoke-ADCGetContentinspectionpolicycsvserverbinding](configuration/ci/contentinspectionpolicy_csvserver_binding/f602e40e-43fc-42e6-9c47-917af585f295)
 Binding object showing the csvserver that can be bound to contentinspectionpolicy.
 
-### [Invoke-ADCGetContentinspectionpolicylbvserverbinding](ci/contentinspectionpolicy_lbvserver_binding/92275bf9-e434-41ba-a971-bf13364cb2b7)
+### [Invoke-ADCGetContentinspectionpolicylbvserverbinding](configuration/ci/contentinspectionpolicy_lbvserver_binding/9952e8ad-a80b-42cc-b7bf-6be048af6957)
 Binding object showing the lbvserver that can be bound to contentinspectionpolicy.
 
-### [Invoke-ADCGetContentinspectionpolicylabelStats](ci/contentinspectionpolicylabel/3a15eb79-dc5c-40db-ae86-ed79ebef8fff)
-Statistics for ContentInspection policy label resource.
-
-### [Invoke-ADCDeleteContentinspectionpolicylabel](ci/contentinspectionpolicylabel/906d89f4-68a7-4154-aea9-c2f82d9b725b)
+### [Invoke-ADCGetContentinspectionpolicylabel](configuration/ci/contentinspectionpolicylabel/7fa6b316-f3f7-404a-8076-9c4c049fc89b)
 Configuration for ContentInspection policy label resource.
 
-### [Invoke-ADCAddContentinspectionpolicylabel](ci/contentinspectionpolicylabel/e79a8053-a002-40d3-b478-6d475a23f22f)
+### [Invoke-ADCAddContentinspectionpolicylabel](configuration/ci/contentinspectionpolicylabel/3fb5d9a8-5789-4763-9f1a-f0f6e3676992)
 Configuration for ContentInspection policy label resource.
 
-### [Invoke-ADCGetContentinspectionpolicylabel](ci/contentinspectionpolicylabel/96a8e2aa-3d41-4bfc-96db-85189b980f08)
+### [Invoke-ADCRenameContentinspectionpolicylabel](configuration/ci/contentinspectionpolicylabel/e713601b-7a07-44ef-971b-577a9d75f38d)
 Configuration for ContentInspection policy label resource.
 
-### [Invoke-ADCRenameContentinspectionpolicylabel](ci/contentinspectionpolicylabel/321e9602-ad17-4477-a9c8-2b442eff1ae5)
+### [Invoke-ADCDeleteContentinspectionpolicylabel](configuration/ci/contentinspectionpolicylabel/a3c083d4-e99d-47ef-918f-44fb7a3756b4)
 Configuration for ContentInspection policy label resource.
 
-### [Invoke-ADCGetContentinspectionpolicylabelbinding](ci/contentinspectionpolicylabel_binding/595b377c-2a40-430b-9b03-0bca5280e0e4)
+### [Invoke-ADCGetContentinspectionpolicylabelbinding](configuration/ci/contentinspectionpolicylabel_binding/bf37090c-68db-4c14-b3d6-42eb1daa2c79)
 Binding object which returns the resources bound to contentinspectionpolicylabel.
 
-### [Invoke-ADCAddContentinspectionpolicylabelcontentinspectionpolicybinding](ci/contentinspectionpolicylabel_contentinspectionpolicy_binding/d5682f4c-c080-4ee9-a8bd-2aaa61401f3a)
+### [Invoke-ADCAddContentinspectionpolicylabelcontentinspectionpolicybinding](configuration/ci/contentinspectionpolicylabel_contentinspectionpolicy_binding/65ecc8f3-b39e-4fa1-a403-9aeab36f495f)
 Binding object showing the contentinspectionpolicy that can be bound to contentinspectionpolicylabel.
 
-### [Invoke-ADCDeleteContentinspectionpolicylabelcontentinspectionpolicybinding](ci/contentinspectionpolicylabel_contentinspectionpolicy_binding/a10529cc-cf66-4258-9607-29709c5684db)
+### [Invoke-ADCGetContentinspectionpolicylabelcontentinspectionpolicybinding](configuration/ci/contentinspectionpolicylabel_contentinspectionpolicy_binding/ec03ae35-ff16-4f71-ae69-9e74621f501e)
 Binding object showing the contentinspectionpolicy that can be bound to contentinspectionpolicylabel.
 
-### [Invoke-ADCGetContentinspectionpolicylabelcontentinspectionpolicybinding](ci/contentinspectionpolicylabel_contentinspectionpolicy_binding/eef128c6-8af8-47b6-b3b5-6049593528be)
+### [Invoke-ADCDeleteContentinspectionpolicylabelcontentinspectionpolicybinding](configuration/ci/contentinspectionpolicylabel_contentinspectionpolicy_binding/4f61177e-96e5-40e1-bff1-6ca5fd0124c8)
 Binding object showing the contentinspectionpolicy that can be bound to contentinspectionpolicylabel.
 
-### [Invoke-ADCGetContentinspectionpolicylabelpolicybindingbinding](ci/contentinspectionpolicylabel_policybinding_binding/fb3d77c6-383c-42fe-9417-487f70a53061)
+### [Invoke-ADCGetContentinspectionpolicylabelpolicybindingbinding](configuration/ci/contentinspectionpolicylabel_policybinding_binding/cfcd027c-5c0e-4472-9382-6ea45abe8d03)
 Binding object showing the policybinding that can be bound to contentinspectionpolicylabel.
 
-### [Invoke-ADCUpdateContentinspectionprofile](ci/contentinspectionprofile/3622760e-71a9-45b5-b19b-feadfdcb0069)
+### [Invoke-ADCUnsetContentinspectionprofile](configuration/ci/contentinspectionprofile/7fd790c3-54f5-4a31-ad54-4b7220596031)
 Configuration for ContentInspection profile resource.
 
-### [Invoke-ADCGetContentinspectionprofile](ci/contentinspectionprofile/205d45ae-0318-40f7-9788-4e682a368d42)
+### [Invoke-ADCGetContentinspectionprofile](configuration/ci/contentinspectionprofile/861d5b61-0dba-4256-a520-75b15da6f875)
 Configuration for ContentInspection profile resource.
 
-### [Invoke-ADCAddContentinspectionprofile](ci/contentinspectionprofile/270a0014-e87b-4f5f-9b20-4d406fb6269a)
+### [Invoke-ADCUpdateContentinspectionprofile](configuration/ci/contentinspectionprofile/176a8bb8-0ac3-409b-b29f-2a589fd2f316)
 Configuration for ContentInspection profile resource.
 
-### [Invoke-ADCDeleteContentinspectionprofile](ci/contentinspectionprofile/6bf762cc-06ff-404e-8cbb-0c2dff0c2ce5)
+### [Invoke-ADCAddContentinspectionprofile](configuration/ci/contentinspectionprofile/b3f8fcb1-3900-4960-aa43-137969e76e33)
 Configuration for ContentInspection profile resource.
 
-### [Invoke-ADCUnsetContentinspectionprofile](ci/contentinspectionprofile/f92842d4-2cbe-4054-a8d0-8f8d2556b06d)
+### [Invoke-ADCDeleteContentinspectionprofile](configuration/ci/contentinspectionprofile/211e49c4-158d-4bea-9e9e-9aa2bd6c660c)
 Configuration for ContentInspection profile resource.
 
 

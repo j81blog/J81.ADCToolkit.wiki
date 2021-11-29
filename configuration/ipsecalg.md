@@ -2,28 +2,25 @@
 ## Description
 IPSECALG configuration.
 
-### [Invoke-ADCGetIpsecalgcountersStats](ipsecalg/ipsecalgcounters/819cfb52-f475-489a-8056-0001496c39cb)
-Statistics for counters resource.
-
-### [Invoke-ADCGetIpsecalgprofile](ipsecalg/ipsecalgprofile/0164ebfb-e19a-4dc8-965f-1896963753d7)
+### [Invoke-ADCDeleteIpsecalgprofile](configuration/ipsecalg/ipsecalgprofile/4e544a5f-9021-4274-adbb-909083effb31)
 Configuration for IPSEC ALG profile resource.
 
-### [Invoke-ADCAddIpsecalgprofile](ipsecalg/ipsecalgprofile/79b81563-12b2-45e6-a96c-aa66dce47e0e)
+### [Invoke-ADCGetIpsecalgprofile](configuration/ipsecalg/ipsecalgprofile/d209fd42-48f4-45cc-b593-cb666c95846a)
 Configuration for IPSEC ALG profile resource.
 
-### [Invoke-ADCDeleteIpsecalgprofile](ipsecalg/ipsecalgprofile/ff8d1989-a104-4da9-8abc-de0bb8d8393d)
+### [Invoke-ADCUnsetIpsecalgprofile](configuration/ipsecalg/ipsecalgprofile/29b4bbae-2c10-4858-9182-02ec8d3eac68)
 Configuration for IPSEC ALG profile resource.
 
-### [Invoke-ADCUpdateIpsecalgprofile](ipsecalg/ipsecalgprofile/09170881-11c0-4580-88b2-0463a845a597)
+### [Invoke-ADCAddIpsecalgprofile](configuration/ipsecalg/ipsecalgprofile/99fb5696-bdf5-4263-bc8c-43843b4c5d7e)
 Configuration for IPSEC ALG profile resource.
 
-### [Invoke-ADCUnsetIpsecalgprofile](ipsecalg/ipsecalgprofile/cc1f6637-f018-4139-bfb9-caf672363ab5)
+### [Invoke-ADCUpdateIpsecalgprofile](configuration/ipsecalg/ipsecalgprofile/54af1353-eac7-4440-aa7c-bf7b1c399f41)
 Configuration for IPSEC ALG profile resource.
 
-### [Invoke-ADCFlushIpsecalgsession](ipsecalg/ipsecalgsession/137408a6-4bb1-4cd0-bfea-b11bb2ba5e16)
+### [Invoke-ADCGetIpsecalgsession](configuration/ipsecalg/ipsecalgsession/8d9e3676-fcfe-4d9b-9f30-273928616fdc)
 Configuration for IPSEC ALG session resource.
 
-### [Invoke-ADCGetIpsecalgsession](ipsecalg/ipsecalgsession/3bd33051-0ba0-4fcd-a5be-caf2444b0c47)
+### [Invoke-ADCFlushIpsecalgsession](configuration/ipsecalg/ipsecalgsession/460c9447-ffe7-4379-b9c6-a07bf7683a19)
 Configuration for IPSEC ALG session resource.
 
 

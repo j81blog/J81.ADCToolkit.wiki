@@ -2,22 +2,19 @@
 ## Description
 Link Layer Discovery Protocol.
 
-### [Invoke-ADCGetLldpStats](lldp/lldp/3e9e3669-e4cc-44a7-8c59-08093ff07c75)
-Statistics for lldp.
-
-### [Invoke-ADCClearLldpneighbors](lldp/lldpneighbors/83bd6fa9-39cf-4ea5-bc75-8efac5b1e950)
+### [Invoke-ADCGetLldpneighbors](configuration/lldp/lldpneighbors/0b1ed6b1-16ec-47bf-964f-74b8d34e71c3)
 Configuration for lldp neighbors resource.
 
-### [Invoke-ADCGetLldpneighbors](lldp/lldpneighbors/249c3fb0-36fb-4635-8e07-254e1147337b)
+### [Invoke-ADCClearLldpneighbors](configuration/lldp/lldpneighbors/6b14a738-10af-449c-89b7-bc304323b65d)
 Configuration for lldp neighbors resource.
 
-### [Invoke-ADCUpdateLldpparam](lldp/lldpparam/4f92bf94-0a21-49af-9ffd-8a8e72959097)
+### [Invoke-ADCGetLldpparam](configuration/lldp/lldpparam/5e59389d-760d-4198-8025-7877d766a291)
 Configuration for lldp params resource.
 
-### [Invoke-ADCGetLldpparam](lldp/lldpparam/530e71c5-9fdc-415c-89c0-4fd654d82a96)
+### [Invoke-ADCUnsetLldpparam](configuration/lldp/lldpparam/12f2be15-5b4f-4f38-b9e5-476e5698b800)
 Configuration for lldp params resource.
 
-### [Invoke-ADCUnsetLldpparam](lldp/lldpparam/c1013988-a214-403c-87ff-86619ba60361)
+### [Invoke-ADCUpdateLldpparam](configuration/lldp/lldpparam/8ecb6b1f-22d2-4a03-a8bf-64de1cf7f87d)
 Configuration for lldp params resource.
 
 

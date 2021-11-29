@@ -2,112 +2,106 @@
 ## Description
 Rewrite configuration.
 
-### [Invoke-ADCUnsetRewriteaction](rewrite/rewriteaction/33d205b5-7d6c-4624-92e6-a6e44301b022)
+### [Invoke-ADCUnsetRewriteaction](configuration/rewrite/rewriteaction/68ca8d2e-cef9-4e29-85d6-f1f9216e9980)
 Configuration for rewrite action resource.
 
-### [Invoke-ADCRenameRewriteaction](rewrite/rewriteaction/1bb098c2-ab74-462e-b664-cdb0a4a91ca5)
+### [Invoke-ADCRenameRewriteaction](configuration/rewrite/rewriteaction/85d80f5f-fc0d-4c98-94d7-dfd10c39cf87)
 Configuration for rewrite action resource.
 
-### [Invoke-ADCGetRewriteaction](rewrite/rewriteaction/4926bb7f-9714-480a-a41c-e325c086ce8c)
+### [Invoke-ADCGetRewriteaction](configuration/rewrite/rewriteaction/d7207c86-8156-4c9f-8a59-e25832eec916)
 Configuration for rewrite action resource.
 
-### [Invoke-ADCAddRewriteaction](rewrite/rewriteaction/82e6264b-3e15-45d5-9431-238fa50529d0)
+### [Invoke-ADCAddRewriteaction](configuration/rewrite/rewriteaction/216c801a-3bae-419f-9b8f-2f53761cae48)
 Configuration for rewrite action resource.
 
-### [Invoke-ADCDeleteRewriteaction](rewrite/rewriteaction/663952ba-c9f6-4d20-b301-2c7e2d5cdd38)
+### [Invoke-ADCDeleteRewriteaction](configuration/rewrite/rewriteaction/3cc63df9-f046-45b4-92f5-bb9b3af41744)
 Configuration for rewrite action resource.
 
-### [Invoke-ADCUpdateRewriteaction](rewrite/rewriteaction/ad9b3b61-c47e-4c58-a518-21f50b99b6e1)
+### [Invoke-ADCUpdateRewriteaction](configuration/rewrite/rewriteaction/70a4c016-c47b-47a9-b440-1ed727d28f8b)
 Configuration for rewrite action resource.
 
-### [Invoke-ADCGetRewriteglobalbinding](rewrite/rewriteglobal_binding/4c64b8ec-6a52-4b0e-8bde-f386e3217a90)
+### [Invoke-ADCGetRewriteglobalbinding](configuration/rewrite/rewriteglobal_binding/f79cbe46-bef6-4efe-8d20-7f3bcc5305d4)
 Binding object which returns the resources bound to rewriteglobal.
 
-### [Invoke-ADCGetRewriteglobalrewritepolicybinding](rewrite/rewriteglobal_rewritepolicy_binding/e701f754-b79c-421a-be3e-5d2f8b870568)
+### [Invoke-ADCGetRewriteglobalrewritepolicybinding](configuration/rewrite/rewriteglobal_rewritepolicy_binding/b69f0e77-440b-4c91-8f85-c443b0ffa5fd)
 Binding object showing the rewritepolicy that can be bound to rewriteglobal.
 
-### [Invoke-ADCDeleteRewriteglobalrewritepolicybinding](rewrite/rewriteglobal_rewritepolicy_binding/0de644a6-5d48-4dc1-a93c-aaf1d462d45d)
+### [Invoke-ADCDeleteRewriteglobalrewritepolicybinding](configuration/rewrite/rewriteglobal_rewritepolicy_binding/df8e1736-b2d8-473b-8d20-258fc50d1d5f)
 Binding object showing the rewritepolicy that can be bound to rewriteglobal.
 
-### [Invoke-ADCAddRewriteglobalrewritepolicybinding](rewrite/rewriteglobal_rewritepolicy_binding/cd426b22-823e-4c0a-9e81-0084744202e0)
+### [Invoke-ADCAddRewriteglobalrewritepolicybinding](configuration/rewrite/rewriteglobal_rewritepolicy_binding/c7ecb738-1690-4f95-bfe9-309a709f4893)
 Binding object showing the rewritepolicy that can be bound to rewriteglobal.
 
-### [Invoke-ADCGetRewriteparam](rewrite/rewriteparam/061281b0-c511-4039-9e70-581d10d7d170)
+### [Invoke-ADCGetRewriteparam](configuration/rewrite/rewriteparam/6dd06825-1ce7-4f4b-a720-e9792132e04a)
 Configuration for rewrite parameter resource.
 
-### [Invoke-ADCUnsetRewriteparam](rewrite/rewriteparam/ad7e3c48-dcc2-4453-97a3-e13d6b87044c)
+### [Invoke-ADCUnsetRewriteparam](configuration/rewrite/rewriteparam/d84ce1aa-d889-4858-b70d-7abb3b013ac0)
 Configuration for rewrite parameter resource.
 
-### [Invoke-ADCUpdateRewriteparam](rewrite/rewriteparam/2c419b74-5a6f-4781-87d3-a1a1fe0f0611)
+### [Invoke-ADCUpdateRewriteparam](configuration/rewrite/rewriteparam/f18d1c02-ab43-4fe3-887f-484035d36478)
 Configuration for rewrite parameter resource.
 
-### [Invoke-ADCRenameRewritepolicy](rewrite/rewritepolicy/298cfde8-a625-4406-af4d-11bcfc489d3f)
+### [Invoke-ADCUnsetRewritepolicy](configuration/rewrite/rewritepolicy/e18e617a-5e49-4328-bf6f-7de1a9400b5f)
 Configuration for rewrite policy resource.
 
-### [Invoke-ADCGetRewritepolicy](rewrite/rewritepolicy/d1d7bc13-5c4e-46ce-9b04-86416d588345)
+### [Invoke-ADCRenameRewritepolicy](configuration/rewrite/rewritepolicy/c4c363ca-0c00-439b-b4a2-02b1b7fcbde1)
 Configuration for rewrite policy resource.
 
-### [Invoke-ADCGetRewritepolicyStats](rewrite/rewritepolicy/b8b97207-6efc-47e7-8b09-a23dbe113dc5)
-Statistics for rewrite policy resource.
-
-### [Invoke-ADCUnsetRewritepolicy](rewrite/rewritepolicy/b14181c2-a082-45ae-bfea-b7034a7bab53)
+### [Invoke-ADCGetRewritepolicy](configuration/rewrite/rewritepolicy/14c25096-17fb-45d9-abb5-fb5839b85d3f)
 Configuration for rewrite policy resource.
 
-### [Invoke-ADCAddRewritepolicy](rewrite/rewritepolicy/ead542e8-1427-43cd-abdd-dbaeed5b6be7)
+### [Invoke-ADCAddRewritepolicy](configuration/rewrite/rewritepolicy/b1594550-cf1d-4e1c-9a38-13179dc653c7)
 Configuration for rewrite policy resource.
 
-### [Invoke-ADCDeleteRewritepolicy](rewrite/rewritepolicy/1bc353fb-e8fa-4035-b9ce-b129a8ba14da)
+### [Invoke-ADCDeleteRewritepolicy](configuration/rewrite/rewritepolicy/973813db-0696-4e92-9547-1108f9697899)
 Configuration for rewrite policy resource.
 
-### [Invoke-ADCUpdateRewritepolicy](rewrite/rewritepolicy/cf412510-1a45-48e9-ad78-67730b1c9c72)
+### [Invoke-ADCUpdateRewritepolicy](configuration/rewrite/rewritepolicy/e3ecb591-15c5-4769-85af-a8c59a1f2f73)
 Configuration for rewrite policy resource.
 
-### [Invoke-ADCGetRewritepolicybinding](rewrite/rewritepolicy_binding/f316e377-d5ec-4da7-bec0-b329fdd7f0a9)
+### [Invoke-ADCGetRewritepolicybinding](configuration/rewrite/rewritepolicy_binding/41cac690-f293-469c-9693-021eb5d561e5)
 Binding object which returns the resources bound to rewritepolicy.
 
-### [Invoke-ADCGetRewritepolicycsvserverbinding](rewrite/rewritepolicy_csvserver_binding/49627e9b-2394-4e12-bfd9-71bbfbb9b2fa)
+### [Invoke-ADCGetRewritepolicycsvserverbinding](configuration/rewrite/rewritepolicy_csvserver_binding/8a092e10-3e20-4c6a-b1de-add9cd1bcedd)
 Binding object showing the csvserver that can be bound to rewritepolicy.
 
-### [Invoke-ADCGetRewritepolicylbvserverbinding](rewrite/rewritepolicy_lbvserver_binding/654a9fc7-187f-4232-9a4e-b83ff3286991)
+### [Invoke-ADCGetRewritepolicylbvserverbinding](configuration/rewrite/rewritepolicy_lbvserver_binding/9e5135f2-a668-42fc-8aa1-292cca44e416)
 Binding object showing the lbvserver that can be bound to rewritepolicy.
 
-### [Invoke-ADCGetRewritepolicyrewriteglobalbinding](rewrite/rewritepolicy_rewriteglobal_binding/6eb6e684-1783-4c67-aecd-a5e917fa4042)
+### [Invoke-ADCGetRewritepolicyrewriteglobalbinding](configuration/rewrite/rewritepolicy_rewriteglobal_binding/4031464f-7277-487e-9f51-a6982f0646ef)
 Binding object showing the rewriteglobal that can be bound to rewritepolicy.
 
-### [Invoke-ADCGetRewritepolicyrewritepolicylabelbinding](rewrite/rewritepolicy_rewritepolicylabel_binding/eefd327e-99ed-48c7-94a4-5e8050432e9c)
+### [Invoke-ADCGetRewritepolicyrewritepolicylabelbinding](configuration/rewrite/rewritepolicy_rewritepolicylabel_binding/5582d46e-bc07-4af7-bfc7-ff42bdfe6c87)
 Binding object showing the rewritepolicylabel that can be bound to rewritepolicy.
 
-### [Invoke-ADCGetRewritepolicyvpnvserverbinding](rewrite/rewritepolicy_vpnvserver_binding/b1445744-cd60-4d7e-9344-56d6b80c61bc)
+### [Invoke-ADCGetRewritepolicyvpnvserverbinding](configuration/rewrite/rewritepolicy_vpnvserver_binding/bc7f8ee2-68e5-475d-8406-e15868c6c300)
 Binding object showing the vpnvserver that can be bound to rewritepolicy.
 
-### [Invoke-ADCGetRewritepolicylabelStats](rewrite/rewritepolicylabel/8343a271-881b-479d-b81f-2773b4ff7baa)
-Statistics for rewrite policy label resource.
-
-### [Invoke-ADCDeleteRewritepolicylabel](rewrite/rewritepolicylabel/a1cdaeaf-4a34-4a86-97d1-af56af5f9371)
+### [Invoke-ADCDeleteRewritepolicylabel](configuration/rewrite/rewritepolicylabel/b7e8244a-ace1-4776-9a80-681d53ec9f42)
 Configuration for rewrite policy label resource.
 
-### [Invoke-ADCAddRewritepolicylabel](rewrite/rewritepolicylabel/42216655-88d8-497f-a474-444497bce1a1)
+### [Invoke-ADCRenameRewritepolicylabel](configuration/rewrite/rewritepolicylabel/7b2215f8-4e9a-4e57-8923-86087a834b58)
 Configuration for rewrite policy label resource.
 
-### [Invoke-ADCRenameRewritepolicylabel](rewrite/rewritepolicylabel/64b24b94-1835-48e1-969f-ec1632885ddd)
+### [Invoke-ADCGetRewritepolicylabel](configuration/rewrite/rewritepolicylabel/a37df076-7aa9-4e0c-b30a-f1ce7257c61d)
 Configuration for rewrite policy label resource.
 
-### [Invoke-ADCGetRewritepolicylabel](rewrite/rewritepolicylabel/2b31ee05-f4e4-4902-99de-38b094aba26c)
+### [Invoke-ADCAddRewritepolicylabel](configuration/rewrite/rewritepolicylabel/49a86867-b939-4001-982b-d9880ff9093d)
 Configuration for rewrite policy label resource.
 
-### [Invoke-ADCGetRewritepolicylabelbinding](rewrite/rewritepolicylabel_binding/7fa9c874-feab-4666-a670-ac134f2befb7)
+### [Invoke-ADCGetRewritepolicylabelbinding](configuration/rewrite/rewritepolicylabel_binding/c42b8d4d-ad02-48ec-9b6e-26e876ede47e)
 Binding object which returns the resources bound to rewritepolicylabel.
 
-### [Invoke-ADCGetRewritepolicylabelpolicybindingbinding](rewrite/rewritepolicylabel_policybinding_binding/b2db1ab6-5b04-4adf-9af4-95e5ef4782e8)
+### [Invoke-ADCGetRewritepolicylabelpolicybindingbinding](configuration/rewrite/rewritepolicylabel_policybinding_binding/3fffdb62-e998-4668-b3ab-a207707686c3)
 Binding object showing the policybinding that can be bound to rewritepolicylabel.
 
-### [Invoke-ADCDeleteRewritepolicylabelrewritepolicybinding](rewrite/rewritepolicylabel_rewritepolicy_binding/9927a3ad-dadd-45cc-9058-4f718e348975)
+### [Invoke-ADCAddRewritepolicylabelrewritepolicybinding](configuration/rewrite/rewritepolicylabel_rewritepolicy_binding/2d775ea4-7459-4f22-8bae-5427ba921927)
 Binding object showing the rewritepolicy that can be bound to rewritepolicylabel.
 
-### [Invoke-ADCAddRewritepolicylabelrewritepolicybinding](rewrite/rewritepolicylabel_rewritepolicy_binding/a5234b18-3245-47ad-8dc5-0878ffce816a)
+### [Invoke-ADCDeleteRewritepolicylabelrewritepolicybinding](configuration/rewrite/rewritepolicylabel_rewritepolicy_binding/05c10464-8a0f-48b0-b992-be43f2a8c924)
 Binding object showing the rewritepolicy that can be bound to rewritepolicylabel.
 
-### [Invoke-ADCGetRewritepolicylabelrewritepolicybinding](rewrite/rewritepolicylabel_rewritepolicy_binding/4db55cda-baee-4eb7-9289-6a294b66270d)
+### [Invoke-ADCGetRewritepolicylabelrewritepolicybinding](configuration/rewrite/rewritepolicylabel_rewritepolicy_binding/f68d30c8-d4a6-4e37-bcf3-3793cd3a1ad6)
 Binding object showing the rewritepolicy that can be bound to rewritepolicylabel.
 
 

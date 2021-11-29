@@ -2,58 +2,55 @@
 ## Description
 AutoScale configuration.
 
-### [Invoke-ADCUnsetAutoscaleaction](autoscale/autoscaleaction/bb8ae792-9e21-4b06-a3f9-a4de72539fab)
+### [Invoke-ADCUnsetAutoscaleaction](configuration/autoscale/autoscaleaction/ad0cd144-5d11-4b19-a314-f7107a557806)
 Configuration for autoscale action resource.
 
-### [Invoke-ADCGetAutoscaleaction](autoscale/autoscaleaction/edc66a7b-14a3-4456-907b-8034432c9796)
+### [Invoke-ADCGetAutoscaleaction](configuration/autoscale/autoscaleaction/68cd28e3-c4b6-4fb6-85f4-ee6b619312db)
 Configuration for autoscale action resource.
 
-### [Invoke-ADCUpdateAutoscaleaction](autoscale/autoscaleaction/46a50310-2776-4929-bc7d-957147f332b3)
+### [Invoke-ADCUpdateAutoscaleaction](configuration/autoscale/autoscaleaction/49a01197-7d99-4373-b4c5-ab29681c0501)
 Configuration for autoscale action resource.
 
-### [Invoke-ADCAddAutoscaleaction](autoscale/autoscaleaction/42af95fd-3e89-4c0b-8af2-3b8581477938)
+### [Invoke-ADCAddAutoscaleaction](configuration/autoscale/autoscaleaction/d4f8850d-780e-4749-8b57-342f9e5eba0b)
 Configuration for autoscale action resource.
 
-### [Invoke-ADCDeleteAutoscaleaction](autoscale/autoscaleaction/a1566e4b-5c5e-4b1f-8f71-7764fa09c555)
+### [Invoke-ADCDeleteAutoscaleaction](configuration/autoscale/autoscaleaction/498a7f9c-906f-4afd-bc76-0f1947d3981e)
 Configuration for autoscale action resource.
 
-### [Invoke-ADCRenameAutoscalepolicy](autoscale/autoscalepolicy/afda9744-24c3-4be1-8701-c7aa2057cb23)
+### [Invoke-ADCUnsetAutoscalepolicy](configuration/autoscale/autoscalepolicy/6e037605-147d-4d82-9708-e94758ed8359)
 Configuration for Autoscale policy resource.
 
-### [Invoke-ADCGetAutoscalepolicy](autoscale/autoscalepolicy/ce4c2ef5-78c1-4366-a24e-e73e3d1827be)
+### [Invoke-ADCRenameAutoscalepolicy](configuration/autoscale/autoscalepolicy/4bca0cd6-65bb-4270-bbab-ed0ba571acf0)
 Configuration for Autoscale policy resource.
 
-### [Invoke-ADCGetAutoscalepolicyStats](autoscale/autoscalepolicy/640fd8d0-84d1-465b-8962-679eb069654c)
-Statistics for Autoscale policy resource.
-
-### [Invoke-ADCUnsetAutoscalepolicy](autoscale/autoscalepolicy/45148d86-18be-4c11-8aa4-46b860719b6b)
+### [Invoke-ADCGetAutoscalepolicy](configuration/autoscale/autoscalepolicy/736b4292-4e28-4b72-83a7-6dd62e44dee8)
 Configuration for Autoscale policy resource.
 
-### [Invoke-ADCAddAutoscalepolicy](autoscale/autoscalepolicy/df82e094-d01a-47bf-852b-abe01e08d954)
+### [Invoke-ADCAddAutoscalepolicy](configuration/autoscale/autoscalepolicy/f08f0d56-ff90-4edc-a6e0-9975df6da54a)
 Configuration for Autoscale policy resource.
 
-### [Invoke-ADCDeleteAutoscalepolicy](autoscale/autoscalepolicy/5c2d7db3-b0de-442a-abdc-69af987a2be6)
+### [Invoke-ADCDeleteAutoscalepolicy](configuration/autoscale/autoscalepolicy/6cc6acf2-747e-4438-b923-051def78fc5f)
 Configuration for Autoscale policy resource.
 
-### [Invoke-ADCUpdateAutoscalepolicy](autoscale/autoscalepolicy/d182fadc-19c4-453f-b87a-0da4b8b2412d)
+### [Invoke-ADCUpdateAutoscalepolicy](configuration/autoscale/autoscalepolicy/0dd2bd4d-80c8-4985-9e01-f64b7c726ba7)
 Configuration for Autoscale policy resource.
 
-### [Invoke-ADCGetAutoscalepolicybinding](autoscale/autoscalepolicy_binding/97add7cf-3af7-4e72-98d4-b6d44f9ffa4d)
+### [Invoke-ADCGetAutoscalepolicybinding](configuration/autoscale/autoscalepolicy_binding/71e5dd87-5c11-47c7-9480-02ca2a40f8ef)
 Binding object which returns the resources bound to autoscalepolicy.
 
-### [Invoke-ADCGetAutoscalepolicynstimerbinding](autoscale/autoscalepolicy_nstimer_binding/ab412eb8-11cb-4e76-8a98-4e1163c1d5ef)
+### [Invoke-ADCGetAutoscalepolicynstimerbinding](configuration/autoscale/autoscalepolicy_nstimer_binding/4e03f5f6-eb07-4fed-b12b-a328660cdc69)
 Binding object showing the nstimer that can be bound to autoscalepolicy.
 
-### [Invoke-ADCGetAutoscaleprofile](autoscale/autoscaleprofile/2515ed3b-9e31-4d64-b3ca-4c4d50bc7d39)
+### [Invoke-ADCUpdateAutoscaleprofile](configuration/autoscale/autoscaleprofile/c24292cb-7cb5-4a6f-ac16-adb111ac9fab)
 Configuration for autoscale profile resource.
 
-### [Invoke-ADCAddAutoscaleprofile](autoscale/autoscaleprofile/27615cc9-e122-4071-bdcc-4eee27ab56e0)
+### [Invoke-ADCGetAutoscaleprofile](configuration/autoscale/autoscaleprofile/266b63bf-5ec4-4b90-8a76-d47e0ed267e9)
 Configuration for autoscale profile resource.
 
-### [Invoke-ADCDeleteAutoscaleprofile](autoscale/autoscaleprofile/241048be-083c-4059-8a14-6d5b6153d0a6)
+### [Invoke-ADCAddAutoscaleprofile](configuration/autoscale/autoscaleprofile/c4db9217-2355-4d7e-8c88-3371cb8f40cb)
 Configuration for autoscale profile resource.
 
-### [Invoke-ADCUpdateAutoscaleprofile](autoscale/autoscaleprofile/24915f2e-1b43-4275-ae47-9d70d25924e1)
+### [Invoke-ADCDeleteAutoscaleprofile](configuration/autoscale/autoscaleprofile/6743cf0d-76ce-442a-8e15-33f2a445db71)
 Configuration for autoscale profile resource.
 
 

@@ -2,250 +2,232 @@
 ## Description
 Global Server Load Balancing (GSLB) configuration. GSLB feature ensures that client requests are directed to a best performing site available in a global enterprise and distributed Internet environment.
 
-### [Invoke-ADCSyncGslbconfig](global-server-load-balancing/gslbconfig/0b324a40-1865-4bd4-8bf6-98814b66e3df)
+### [Invoke-ADCSyncGslbconfig](configuration/global-server-load-balancing/gslbconfig/0652ba6c-2f4e-4540-8eb6-5d292cafe5c6)
 Configuration for gslb config resource.
 
-### [Invoke-ADCGetGslbdomainStats](global-server-load-balancing/gslbdomain/49a0f97e-240e-4132-b8ff-86f2cb2b4a4a)
-Statistics for GSLB domain resource.
-
-### [Invoke-ADCGetGslbdomain](global-server-load-balancing/gslbdomain/38c5b7a4-a9eb-4530-92ff-de02d1d68d5b)
+### [Invoke-ADCGetGslbdomain](configuration/global-server-load-balancing/gslbdomain/e3b79a62-37dc-4227-bfc8-278538869030)
 Configuration for GSLB domain resource.
 
-### [Invoke-ADCGetGslbdomainbinding](global-server-load-balancing/gslbdomain_binding/f0c64f39-566a-493c-afbb-22fc34878803)
+### [Invoke-ADCGetGslbdomainbinding](configuration/global-server-load-balancing/gslbdomain_binding/09170059-bb2f-4a9f-8302-17a6cdbd0c73)
 Binding object which returns the resources bound to gslbdomain.
 
-### [Invoke-ADCGetGslbdomaingslbservicebinding](global-server-load-balancing/gslbdomain_gslbservice_binding/41c366da-e117-4580-8cf6-92d7cd98eb28)
+### [Invoke-ADCGetGslbdomaingslbservicebinding](configuration/global-server-load-balancing/gslbdomain_gslbservice_binding/0e1e02ad-2cf6-44a7-9853-fe51c37f30d3)
 Binding object showing the gslbservice that can be bound to gslbdomain.
 
-### [Invoke-ADCGetGslbdomaingslbservicegroupbinding](global-server-load-balancing/gslbdomain_gslbservicegroup_binding/a60cd8e8-5173-4e93-9e41-05db0898f521)
+### [Invoke-ADCGetGslbdomaingslbservicegroupbinding](configuration/global-server-load-balancing/gslbdomain_gslbservicegroup_binding/4658cd0b-8614-4fdc-a1ed-746b997dd508)
 Binding object showing the gslbservicegroup that can be bound to gslbdomain.
 
-### [Invoke-ADCGetGslbdomaingslbservicegroupmemberbinding](global-server-load-balancing/gslbdomain_gslbservicegroupmember_binding/80523289-cf6c-4c04-b47e-ef48507f56b8)
+### [Invoke-ADCGetGslbdomaingslbservicegroupmemberbinding](configuration/global-server-load-balancing/gslbdomain_gslbservicegroupmember_binding/cb6cd1e4-71f1-4f83-8746-a8598589e27f)
 Binding object showing the gslbservicegroupmember that can be bound to gslbdomain.
 
-### [Invoke-ADCGetGslbdomaingslbvserverbinding](global-server-load-balancing/gslbdomain_gslbvserver_binding/7b4626f1-c0b4-453f-93fe-788f4da088a4)
+### [Invoke-ADCGetGslbdomaingslbvserverbinding](configuration/global-server-load-balancing/gslbdomain_gslbvserver_binding/fdc23aee-0a48-4853-8651-0515fb87ba64)
 Binding object showing the gslbvserver that can be bound to gslbdomain.
 
-### [Invoke-ADCGetGslbdomainlbmonitorbinding](global-server-load-balancing/gslbdomain_lbmonitor_binding/d62956de-f1aa-40b2-a3b3-287482c0a6ac)
+### [Invoke-ADCGetGslbdomainlbmonitorbinding](configuration/global-server-load-balancing/gslbdomain_lbmonitor_binding/db28c48f-63cf-4621-a773-2c70e4250b7c)
 Binding object showing the lbmonitor that can be bound to gslbdomain.
 
-### [Invoke-ADCGetGslbldnsentries](global-server-load-balancing/gslbldnsentries/7702ab9b-85e3-42da-9406-be866b6c8e24)
+### [Invoke-ADCGetGslbldnsentries](configuration/global-server-load-balancing/gslbldnsentries/242eea55-caf3-49cb-a852-dcf1a97a8be7)
 Configuration for LDNS entry resource.
 
-### [Invoke-ADCClearGslbldnsentries](global-server-load-balancing/gslbldnsentries/0a830aff-d7cd-4c60-aa5e-f29a5e95bcef)
+### [Invoke-ADCClearGslbldnsentries](configuration/global-server-load-balancing/gslbldnsentries/a88514b8-ed85-49f3-9b1d-9fa49575df0d)
 Configuration for LDNS entry resource.
 
-### [Invoke-ADCDeleteGslbldnsentry](global-server-load-balancing/gslbldnsentry/85c3b3e1-c20a-4add-97ad-ae53f57a01fc)
+### [Invoke-ADCDeleteGslbldnsentry](configuration/global-server-load-balancing/gslbldnsentry/d3e83d47-520b-44ca-ad79-143321c8504e)
 Configuration for LDNS entry resource.
 
-### [Invoke-ADCGetGslbparameter](global-server-load-balancing/gslbparameter/fc12d510-ac25-4aae-a063-9cba2df67db5)
+### [Invoke-ADCGetGslbparameter](configuration/global-server-load-balancing/gslbparameter/41c279d5-1c50-48d8-bcc3-39ebd58a5b35)
 Configuration for GSLB parameter resource.
 
-### [Invoke-ADCUpdateGslbparameter](global-server-load-balancing/gslbparameter/7b877114-a5a6-48d1-afe7-d3de7aaef7e6)
+### [Invoke-ADCUnsetGslbparameter](configuration/global-server-load-balancing/gslbparameter/96d76fae-fa56-4677-83d9-5b50ac08ab1e)
 Configuration for GSLB parameter resource.
 
-### [Invoke-ADCUnsetGslbparameter](global-server-load-balancing/gslbparameter/22f33ff6-5777-490d-a169-ae1edca3ab91)
+### [Invoke-ADCUpdateGslbparameter](configuration/global-server-load-balancing/gslbparameter/7559211b-4868-481b-8506-58981413af4b)
 Configuration for GSLB parameter resource.
 
-### [Invoke-ADCGetGslbrunningconfig](global-server-load-balancing/gslbrunningconfig/f63d0171-671d-4ab6-83f4-fadaf8f7b82a)
+### [Invoke-ADCGetGslbrunningconfig](configuration/global-server-load-balancing/gslbrunningconfig/849689ec-7bf0-4f1e-89ea-a2b5828cca82)
 Configuration for running GSLB configuration resource.
 
-### [Invoke-ADCRenameGslbservice](global-server-load-balancing/gslbservice/094194dc-053b-499e-86bf-848162bc06f5)
+### [Invoke-ADCUnsetGslbservice](configuration/global-server-load-balancing/gslbservice/cc71c3d7-cd10-4aeb-9d46-318685a011ab)
 Configuration for GSLB service resource.
 
-### [Invoke-ADCGetGslbservice](global-server-load-balancing/gslbservice/b7365cf7-4727-4787-81e5-616eead67980)
+### [Invoke-ADCRenameGslbservice](configuration/global-server-load-balancing/gslbservice/c70f8240-ba8b-40ab-8dfb-7ae4fd205b7c)
 Configuration for GSLB service resource.
 
-### [Invoke-ADCGetGslbserviceStats](global-server-load-balancing/gslbservice/7d3be4ff-f09e-4f69-a3d4-1ba1039b8c7d)
-Statistics for GSLB service resource.
-
-### [Invoke-ADCDeleteGslbservice](global-server-load-balancing/gslbservice/e7506ea2-5248-4d9d-950b-ff1aa7f2fefc)
+### [Invoke-ADCGetGslbservice](configuration/global-server-load-balancing/gslbservice/ddbe511c-7a1b-424c-a71f-1828f4e42dc4)
 Configuration for GSLB service resource.
 
-### [Invoke-ADCAddGslbservice](global-server-load-balancing/gslbservice/592c18b1-eab8-45b4-b733-10430c536618)
+### [Invoke-ADCAddGslbservice](configuration/global-server-load-balancing/gslbservice/8d41fb53-db6c-4c26-b378-4bb661d6220b)
 Configuration for GSLB service resource.
 
-### [Invoke-ADCUnsetGslbservice](global-server-load-balancing/gslbservice/0a7b6ca1-9fb7-4a70-8c84-a5ffa300a490)
+### [Invoke-ADCDeleteGslbservice](configuration/global-server-load-balancing/gslbservice/9fa89877-ea29-45a2-b791-12c20afe3b40)
 Configuration for GSLB service resource.
 
-### [Invoke-ADCUpdateGslbservice](global-server-load-balancing/gslbservice/965d8758-d035-4783-b98d-7e1ce2955fc4)
+### [Invoke-ADCUpdateGslbservice](configuration/global-server-load-balancing/gslbservice/ce000bad-90b4-4167-bee0-8d1bc875953e)
 Configuration for GSLB service resource.
 
-### [Invoke-ADCGetGslbservicebinding](global-server-load-balancing/gslbservice_binding/bbbde362-b9c2-436e-8562-aa1288975e2d)
+### [Invoke-ADCGetGslbservicebinding](configuration/global-server-load-balancing/gslbservice_binding/052907e2-7582-4888-938e-a149647e1f26)
 Binding object which returns the resources bound to gslbservice.
 
-### [Invoke-ADCGetGslbservicednsviewbinding](global-server-load-balancing/gslbservice_dnsview_binding/a4c3268e-3050-4645-8db9-75880453dbee)
+### [Invoke-ADCGetGslbservicednsviewbinding](configuration/global-server-load-balancing/gslbservice_dnsview_binding/2cd52e4f-9118-4f1e-91f2-f0dee72e4557)
 Binding object showing the dnsview that can be bound to gslbservice.
 
-### [Invoke-ADCAddGslbservicednsviewbinding](global-server-load-balancing/gslbservice_dnsview_binding/9d47731f-b73d-41a5-821b-5365271b859b)
+### [Invoke-ADCAddGslbservicednsviewbinding](configuration/global-server-load-balancing/gslbservice_dnsview_binding/7d05b338-f4be-49b2-a78b-894d48734510)
 Binding object showing the dnsview that can be bound to gslbservice.
 
-### [Invoke-ADCDeleteGslbservicednsviewbinding](global-server-load-balancing/gslbservice_dnsview_binding/596a7132-876b-4182-96d5-a374fc4e50ca)
+### [Invoke-ADCDeleteGslbservicednsviewbinding](configuration/global-server-load-balancing/gslbservice_dnsview_binding/0f9df89f-4226-4653-ae94-8dbfc74eed1a)
 Binding object showing the dnsview that can be bound to gslbservice.
 
-### [Invoke-ADCDeleteGslbservicelbmonitorbinding](global-server-load-balancing/gslbservice_lbmonitor_binding/c31122d9-9c1e-42fc-925e-c63e9c4a9af9)
+### [Invoke-ADCDeleteGslbservicelbmonitorbinding](configuration/global-server-load-balancing/gslbservice_lbmonitor_binding/b2b650d0-ccad-4f9b-92ca-cebe527c2e3d)
 Binding object showing the lbmonitor that can be bound to gslbservice.
 
-### [Invoke-ADCAddGslbservicelbmonitorbinding](global-server-load-balancing/gslbservice_lbmonitor_binding/5083b394-95de-481b-a99c-dad115d9ce42)
+### [Invoke-ADCGetGslbservicelbmonitorbinding](configuration/global-server-load-balancing/gslbservice_lbmonitor_binding/1103d8d3-333d-4e7b-a422-5414fe643783)
 Binding object showing the lbmonitor that can be bound to gslbservice.
 
-### [Invoke-ADCGetGslbservicelbmonitorbinding](global-server-load-balancing/gslbservice_lbmonitor_binding/db8b6866-c1bc-4ec8-a7ee-3b8166810119)
+### [Invoke-ADCAddGslbservicelbmonitorbinding](configuration/global-server-load-balancing/gslbservice_lbmonitor_binding/f340614c-1cb9-44c0-aabc-127e2d9849d7)
 Binding object showing the lbmonitor that can be bound to gslbservice.
 
-### [Invoke-ADCUnsetGslbservicegroup](global-server-load-balancing/gslbservicegroup/f3981047-7798-45fe-b20b-c236250541bd)
+### [Invoke-ADCDeleteGslbservicegroup](configuration/global-server-load-balancing/gslbservicegroup/ca2ebfb0-1ae5-470e-86fc-8c239b87b192)
 Configuration for GSLB service group resource.
 
-### [Invoke-ADCEnableGslbservicegroup](global-server-load-balancing/gslbservicegroup/d5c42d70-fa96-46c6-8c64-6c35640a0a17)
+### [Invoke-ADCAddGslbservicegroup](configuration/global-server-load-balancing/gslbservicegroup/2001d482-b6e7-42e0-9f68-69cee87134ca)
 Configuration for GSLB service group resource.
 
-### [Invoke-ADCUpdateGslbservicegroup](global-server-load-balancing/gslbservicegroup/cf3f14d2-34ef-42f5-b443-09f2b90983bd)
+### [Invoke-ADCGetGslbservicegroup](configuration/global-server-load-balancing/gslbservicegroup/d140b571-ac60-4013-b67b-659a69746ede)
 Configuration for GSLB service group resource.
 
-### [Invoke-ADCAddGslbservicegroup](global-server-load-balancing/gslbservicegroup/2b1b743a-1b6c-406a-b6cc-8389187d94e2)
+### [Invoke-ADCEnableGslbservicegroup](configuration/global-server-load-balancing/gslbservicegroup/2f00d3d9-9007-41ef-aa5c-0de087fe1812)
 Configuration for GSLB service group resource.
 
-### [Invoke-ADCDeleteGslbservicegroup](global-server-load-balancing/gslbservicegroup/de3721d3-8461-442b-ad9f-d72b8d50e823)
+### [Invoke-ADCDisableGslbservicegroup](configuration/global-server-load-balancing/gslbservicegroup/78ae0453-a700-4202-88f7-567610675bfe)
 Configuration for GSLB service group resource.
 
-### [Invoke-ADCRenameGslbservicegroup](global-server-load-balancing/gslbservicegroup/34b05a25-418d-4cdc-be40-8af5908baf36)
+### [Invoke-ADCRenameGslbservicegroup](configuration/global-server-load-balancing/gslbservicegroup/d34b72d9-c98d-46bf-aa1f-12c18975747c)
 Configuration for GSLB service group resource.
 
-### [Invoke-ADCGetGslbservicegroupStats](global-server-load-balancing/gslbservicegroup/19161c55-f512-4f4f-8c29-e72c1c459db4)
-Statistics for GSLB service group resource.
-
-### [Invoke-ADCDisableGslbservicegroup](global-server-load-balancing/gslbservicegroup/b7a4bc47-85d2-41d1-bf42-9e831114b8b5)
+### [Invoke-ADCUpdateGslbservicegroup](configuration/global-server-load-balancing/gslbservicegroup/7b287c98-3734-4c9c-a5a0-b42e6b876cf6)
 Configuration for GSLB service group resource.
 
-### [Invoke-ADCGetGslbservicegroup](global-server-load-balancing/gslbservicegroup/d11a2045-3b45-4c17-80c0-9688ba38d846)
+### [Invoke-ADCUnsetGslbservicegroup](configuration/global-server-load-balancing/gslbservicegroup/d82977f1-621c-4e5d-864e-c013b62685df)
 Configuration for GSLB service group resource.
 
-### [Invoke-ADCGetGslbservicegroupbinding](global-server-load-balancing/gslbservicegroup_binding/cfc1ae38-913d-44d2-8038-a6e1dc561a84)
+### [Invoke-ADCGetGslbservicegroupbinding](configuration/global-server-load-balancing/gslbservicegroup_binding/a4acf964-a46c-461e-99dd-92ba6366fcb6)
 Binding object which returns the resources bound to gslbservicegroup.
 
-### [Invoke-ADCDeleteGslbservicegroupgslbservicegroupmemberbinding](global-server-load-balancing/gslbservicegroup_gslbservicegroupmember_binding/3cd8e7a4-c60c-47e2-8019-e7e17c18aa0d)
+### [Invoke-ADCAddGslbservicegroupgslbservicegroupmemberbinding](configuration/global-server-load-balancing/gslbservicegroup_gslbservicegroupmember_binding/8bd02a2a-8714-45f4-95a9-1cf45fecdce1)
 Binding object showing the gslbservicegroupmember that can be bound to gslbservicegroup.
 
-### [Invoke-ADCAddGslbservicegroupgslbservicegroupmemberbinding](global-server-load-balancing/gslbservicegroup_gslbservicegroupmember_binding/a97f8b93-719c-4dc7-bfcc-19b9f26eee51)
+### [Invoke-ADCDeleteGslbservicegroupgslbservicegroupmemberbinding](configuration/global-server-load-balancing/gslbservicegroup_gslbservicegroupmember_binding/b9277155-687a-4fa5-863f-d4cb8ae7043d)
 Binding object showing the gslbservicegroupmember that can be bound to gslbservicegroup.
 
-### [Invoke-ADCGetGslbservicegroupgslbservicegroupmemberbinding](global-server-load-balancing/gslbservicegroup_gslbservicegroupmember_binding/e0c3f435-7fb1-4281-9565-0e9c7cc654e2)
+### [Invoke-ADCGetGslbservicegroupgslbservicegroupmemberbinding](configuration/global-server-load-balancing/gslbservicegroup_gslbservicegroupmember_binding/60dfde81-8919-4ef7-9fcc-510b3ad0e5b6)
 Binding object showing the gslbservicegroupmember that can be bound to gslbservicegroup.
 
-### [Invoke-ADCDeleteGslbservicegrouplbmonitorbinding](global-server-load-balancing/gslbservicegroup_lbmonitor_binding/5d2876df-e4a9-4c58-bd87-4cb5e03ba93d)
+### [Invoke-ADCAddGslbservicegrouplbmonitorbinding](configuration/global-server-load-balancing/gslbservicegroup_lbmonitor_binding/d07b2762-dc11-4c12-89b5-f2e20fefaa7f)
 Binding object showing the lbmonitor that can be bound to gslbservicegroup.
 
-### [Invoke-ADCGetGslbservicegrouplbmonitorbinding](global-server-load-balancing/gslbservicegroup_lbmonitor_binding/a97ac67d-3b6d-48f4-a5a9-05fba7862bd2)
+### [Invoke-ADCGetGslbservicegrouplbmonitorbinding](configuration/global-server-load-balancing/gslbservicegroup_lbmonitor_binding/61564b14-0566-4a30-a4de-db7b114030a6)
 Binding object showing the lbmonitor that can be bound to gslbservicegroup.
 
-### [Invoke-ADCAddGslbservicegrouplbmonitorbinding](global-server-load-balancing/gslbservicegroup_lbmonitor_binding/9a4d9226-d841-4f77-bde5-9d385a556264)
+### [Invoke-ADCDeleteGslbservicegrouplbmonitorbinding](configuration/global-server-load-balancing/gslbservicegroup_lbmonitor_binding/3c745181-75dc-4472-ba8a-13e3409c8ce3)
 Binding object showing the lbmonitor that can be bound to gslbservicegroup.
 
-### [Invoke-ADCGetGslbservicegroupservicegroupentitymonbindingsbinding](global-server-load-balancing/gslbservicegroup_servicegroupentitymonbindings_binding/150b3cf7-213f-4d8e-94f0-d0118c090220)
+### [Invoke-ADCGetGslbservicegroupservicegroupentitymonbindingsbinding](configuration/global-server-load-balancing/gslbservicegroup_servicegroupentitymonbindings_binding/bf5d941b-5597-4ef3-8a66-a831725b9769)
 Binding object showing the servicegroupentitymonbindings that can be bound to gslbservicegroup.
 
-### [Invoke-ADCGetGslbservicegroupmemberStats](global-server-load-balancing/gslbservicegroupmember/78afd466-59ab-4dae-85f8-f18e79dcbaab)
-Statistics for GSLB service group entity resource.
-
-### [Invoke-ADCGetGslbsiteStats](global-server-load-balancing/gslbsite/c1bb48d6-6f27-4f0d-b7e6-ddedb9785bc7)
-Statistics for GSLB site resource.
-
-### [Invoke-ADCDeleteGslbsite](global-server-load-balancing/gslbsite/02b79432-7771-4de7-9264-d22ddbf8f441)
+### [Invoke-ADCUnsetGslbsite](configuration/global-server-load-balancing/gslbsite/0ad67faf-838a-4354-87d7-27cbc5bc4d45)
 Configuration for GSLB site resource.
 
-### [Invoke-ADCAddGslbsite](global-server-load-balancing/gslbsite/438087cd-193c-454e-86f8-c1882d33cc4c)
+### [Invoke-ADCGetGslbsite](configuration/global-server-load-balancing/gslbsite/40e1f0d1-80b1-4036-a392-918cd1268ea0)
 Configuration for GSLB site resource.
 
-### [Invoke-ADCUpdateGslbsite](global-server-load-balancing/gslbsite/117dc8fc-9c5a-4347-8aba-29f30b9363da)
+### [Invoke-ADCUpdateGslbsite](configuration/global-server-load-balancing/gslbsite/36233095-6616-4c18-951d-3da20c42b050)
 Configuration for GSLB site resource.
 
-### [Invoke-ADCGetGslbsite](global-server-load-balancing/gslbsite/74e86e57-092b-437c-8072-626a4f6aabbc)
+### [Invoke-ADCAddGslbsite](configuration/global-server-load-balancing/gslbsite/d7927032-fb59-45e4-a4d7-b5bbb5f98edb)
 Configuration for GSLB site resource.
 
-### [Invoke-ADCUnsetGslbsite](global-server-load-balancing/gslbsite/cf9f7b72-32f1-4a12-ba75-8362eadfbde0)
+### [Invoke-ADCDeleteGslbsite](configuration/global-server-load-balancing/gslbsite/f7f8949b-c4e5-498e-b6e6-a428d1648f8e)
 Configuration for GSLB site resource.
 
-### [Invoke-ADCGetGslbsitebinding](global-server-load-balancing/gslbsite_binding/54844397-e125-4b93-9181-7ba5fff37419)
+### [Invoke-ADCGetGslbsitebinding](configuration/global-server-load-balancing/gslbsite_binding/60d58f29-1c79-45dc-a072-bb36d20c418d)
 Binding object which returns the resources bound to gslbsite.
 
-### [Invoke-ADCGetGslbsitegslbservicebinding](global-server-load-balancing/gslbsite_gslbservice_binding/76d76b0c-bb23-494e-9148-b04833ede30b)
+### [Invoke-ADCGetGslbsitegslbservicebinding](configuration/global-server-load-balancing/gslbsite_gslbservice_binding/d4139e32-98d0-4897-8090-cd58e900b7c0)
 Binding object showing the gslbservice that can be bound to gslbsite.
 
-### [Invoke-ADCGetGslbsitegslbservicegroupbinding](global-server-load-balancing/gslbsite_gslbservicegroup_binding/da181650-0a78-4b63-9647-ab47f5a96623)
+### [Invoke-ADCGetGslbsitegslbservicegroupbinding](configuration/global-server-load-balancing/gslbsite_gslbservicegroup_binding/cf99e0eb-784a-4d47-8b86-9d4921b55c78)
 Binding object showing the gslbservicegroup that can be bound to gslbsite.
 
-### [Invoke-ADCGetGslbsitegslbservicegroupmemberbinding](global-server-load-balancing/gslbsite_gslbservicegroupmember_binding/007f7a09-4124-4dad-85cb-ef69bb83c66f)
+### [Invoke-ADCGetGslbsitegslbservicegroupmemberbinding](configuration/global-server-load-balancing/gslbsite_gslbservicegroupmember_binding/a3a8a95a-8d1a-45b0-9a63-e1c6fc6c2300)
 Binding object showing the gslbservicegroupmember that can be bound to gslbsite.
 
-### [Invoke-ADCGetGslbsyncstatus](global-server-load-balancing/gslbsyncstatus/fd742c96-68ab-49c4-a921-06d913045da6)
+### [Invoke-ADCGetGslbsyncstatus](configuration/global-server-load-balancing/gslbsyncstatus/91d3c7f4-815c-4334-a743-178f0ad5f080)
 Configuration for sync status resource.
 
-### [Invoke-ADCGetGslbvserver](global-server-load-balancing/gslbvserver/0e5b5e45-b376-4434-9f70-7ce382c4dbee)
+### [Invoke-ADCDisableGslbvserver](configuration/global-server-load-balancing/gslbvserver/caa51bb3-ecc5-4c3d-93b7-8ae642ae370f)
 Configuration for Global Server Load Balancing Virtual Server resource.
 
-### [Invoke-ADCGetGslbvserverStats](global-server-load-balancing/gslbvserver/a1bdc206-17e4-4ca5-bfb9-4e3ad9902485)
-Statistics for Global Server Load Balancing Virtual Server resource.
-
-### [Invoke-ADCEnableGslbvserver](global-server-load-balancing/gslbvserver/8b37abd6-f013-42ba-a774-2dcba83d6f36)
+### [Invoke-ADCEnableGslbvserver](configuration/global-server-load-balancing/gslbvserver/60221ce1-59aa-4a8c-85e0-b431c2ae5f9e)
 Configuration for Global Server Load Balancing Virtual Server resource.
 
-### [Invoke-ADCDisableGslbvserver](global-server-load-balancing/gslbvserver/17988837-38cc-4874-9f17-93f62bb00598)
+### [Invoke-ADCGetGslbvserver](configuration/global-server-load-balancing/gslbvserver/9472e0c9-a973-4d6a-ad6b-5aedb9714943)
 Configuration for Global Server Load Balancing Virtual Server resource.
 
-### [Invoke-ADCAddGslbvserver](global-server-load-balancing/gslbvserver/4fae39f9-43e3-48d9-ab8b-53f3d2a949fe)
+### [Invoke-ADCRenameGslbvserver](configuration/global-server-load-balancing/gslbvserver/fcc19bd3-bc9c-4b35-8a57-beadd02d9d84)
 Configuration for Global Server Load Balancing Virtual Server resource.
 
-### [Invoke-ADCDeleteGslbvserver](global-server-load-balancing/gslbvserver/cb2eae3b-fdcb-4a9e-98c5-c3469c9aceee)
+### [Invoke-ADCDeleteGslbvserver](configuration/global-server-load-balancing/gslbvserver/8e64a607-6759-4f33-b883-dae4765e591f)
 Configuration for Global Server Load Balancing Virtual Server resource.
 
-### [Invoke-ADCUpdateGslbvserver](global-server-load-balancing/gslbvserver/5801ff3a-4972-459d-8044-a446d5b6cbb3)
+### [Invoke-ADCAddGslbvserver](configuration/global-server-load-balancing/gslbvserver/34221fa5-73d0-4685-a3db-b797232e323a)
 Configuration for Global Server Load Balancing Virtual Server resource.
 
-### [Invoke-ADCUnsetGslbvserver](global-server-load-balancing/gslbvserver/e90ef894-97a0-4731-b07b-1ae6eeeac4d0)
+### [Invoke-ADCUnsetGslbvserver](configuration/global-server-load-balancing/gslbvserver/bc5cc8ec-4af4-4414-b37a-456cbe7e8b48)
 Configuration for Global Server Load Balancing Virtual Server resource.
 
-### [Invoke-ADCRenameGslbvserver](global-server-load-balancing/gslbvserver/a0981183-0654-4b71-b8e2-f318afc63919)
+### [Invoke-ADCUpdateGslbvserver](configuration/global-server-load-balancing/gslbvserver/4816f57f-915e-4223-a440-a715fdc2bcd1)
 Configuration for Global Server Load Balancing Virtual Server resource.
 
-### [Invoke-ADCGetGslbvserverbinding](global-server-load-balancing/gslbvserver_binding/2ff7c5e8-fd27-4297-823d-7220766a9d54)
+### [Invoke-ADCGetGslbvserverbinding](configuration/global-server-load-balancing/gslbvserver_binding/818aa6e4-62f9-4f7e-8fad-42bf65414bb9)
 Binding object which returns the resources bound to gslbvserver.
 
-### [Invoke-ADCAddGslbvserverdomainbinding](global-server-load-balancing/gslbvserver_domain_binding/4ed5e5a3-2155-41dc-bbb2-153562c3cfae)
+### [Invoke-ADCGetGslbvserverdomainbinding](configuration/global-server-load-balancing/gslbvserver_domain_binding/49f60efd-eacd-4663-9df8-17d106a07d68)
 Binding object showing the domain that can be bound to gslbvserver.
 
-### [Invoke-ADCDeleteGslbvserverdomainbinding](global-server-load-balancing/gslbvserver_domain_binding/9952ba92-dc22-4f1d-9047-f1fef98a396a)
+### [Invoke-ADCDeleteGslbvserverdomainbinding](configuration/global-server-load-balancing/gslbvserver_domain_binding/38b0ac61-0e39-4691-afc8-22c9b2602701)
 Binding object showing the domain that can be bound to gslbvserver.
 
-### [Invoke-ADCGetGslbvserverdomainbinding](global-server-load-balancing/gslbvserver_domain_binding/601d289a-255e-4c62-aa7f-437b2ae06a63)
+### [Invoke-ADCAddGslbvserverdomainbinding](configuration/global-server-load-balancing/gslbvserver_domain_binding/93fdcfbc-7b9d-4979-b569-3e08de9a1400)
 Binding object showing the domain that can be bound to gslbvserver.
 
-### [Invoke-ADCDeleteGslbvservergslbservicebinding](global-server-load-balancing/gslbvserver_gslbservice_binding/2636507e-18d8-4895-bef9-dc441029a449)
+### [Invoke-ADCDeleteGslbvservergslbservicebinding](configuration/global-server-load-balancing/gslbvserver_gslbservice_binding/cf59d158-ce63-4978-a070-4084e28edbc2)
 Binding object showing the gslbservice that can be bound to gslbvserver.
 
-### [Invoke-ADCAddGslbvservergslbservicebinding](global-server-load-balancing/gslbvserver_gslbservice_binding/9ac92546-946f-4f19-968e-7dfba36bae3c)
+### [Invoke-ADCAddGslbvservergslbservicebinding](configuration/global-server-load-balancing/gslbvserver_gslbservice_binding/d0cda318-9a6b-46d3-bdbe-8bc9a5d07e53)
 Binding object showing the gslbservice that can be bound to gslbvserver.
 
-### [Invoke-ADCGetGslbvservergslbservicebinding](global-server-load-balancing/gslbvserver_gslbservice_binding/7f372ba1-e615-4f1f-a52f-d8b460718a66)
+### [Invoke-ADCGetGslbvservergslbservicebinding](configuration/global-server-load-balancing/gslbvserver_gslbservice_binding/d4f6711b-5f4e-4ad0-9c3c-acc00108e733)
 Binding object showing the gslbservice that can be bound to gslbvserver.
 
-### [Invoke-ADCDeleteGslbvservergslbservicegroupbinding](global-server-load-balancing/gslbvserver_gslbservicegroup_binding/6d24d8a0-6686-4eaa-918c-4c987461aff8)
+### [Invoke-ADCDeleteGslbvservergslbservicegroupbinding](configuration/global-server-load-balancing/gslbvserver_gslbservicegroup_binding/0bb2a6d7-4d3d-441f-91c7-6e6ea2580b04)
 Binding object showing the gslbservicegroup that can be bound to gslbvserver.
 
-### [Invoke-ADCAddGslbvservergslbservicegroupbinding](global-server-load-balancing/gslbvserver_gslbservicegroup_binding/418f4841-be82-4ec8-852a-35bc1e765d39)
+### [Invoke-ADCAddGslbvservergslbservicegroupbinding](configuration/global-server-load-balancing/gslbvserver_gslbservicegroup_binding/fd88f7a3-1554-4a33-8bca-066ff2ecfada)
 Binding object showing the gslbservicegroup that can be bound to gslbvserver.
 
-### [Invoke-ADCGetGslbvservergslbservicegroupbinding](global-server-load-balancing/gslbvserver_gslbservicegroup_binding/6610e02b-04ed-4b71-aa68-5bfbd7fb6b4b)
+### [Invoke-ADCGetGslbvservergslbservicegroupbinding](configuration/global-server-load-balancing/gslbvserver_gslbservicegroup_binding/39e2e969-545d-494a-88f9-4fa04ca8f87b)
 Binding object showing the gslbservicegroup that can be bound to gslbvserver.
 
-### [Invoke-ADCGetGslbvservergslbservicegroupmemberbinding](global-server-load-balancing/gslbvserver_gslbservicegroupmember_binding/394a9dcc-80cd-4e32-bdf4-9319bb79a8df)
+### [Invoke-ADCGetGslbvservergslbservicegroupmemberbinding](configuration/global-server-load-balancing/gslbvserver_gslbservicegroupmember_binding/0a5fcf8f-3a4d-4e11-a345-87937c72d43c)
 Binding object showing the gslbservicegroupmember that can be bound to gslbvserver.
 
-### [Invoke-ADCDeleteGslbvserverspilloverpolicybinding](global-server-load-balancing/gslbvserver_spilloverpolicy_binding/021b655f-d7ca-456e-9590-36138e8232f5)
+### [Invoke-ADCGetGslbvserverspilloverpolicybinding](configuration/global-server-load-balancing/gslbvserver_spilloverpolicy_binding/9b4eb244-e1eb-466d-96a2-28e09600d90d)
 Binding object showing the spilloverpolicy that can be bound to gslbvserver.
 
-### [Invoke-ADCAddGslbvserverspilloverpolicybinding](global-server-load-balancing/gslbvserver_spilloverpolicy_binding/5becb25d-4506-49a6-82f9-d7f75a3d3828)
+### [Invoke-ADCDeleteGslbvserverspilloverpolicybinding](configuration/global-server-load-balancing/gslbvserver_spilloverpolicy_binding/1bb891d3-92cb-4410-988b-7c82194b5143)
 Binding object showing the spilloverpolicy that can be bound to gslbvserver.
 
-### [Invoke-ADCGetGslbvserverspilloverpolicybinding](global-server-load-balancing/gslbvserver_spilloverpolicy_binding/aa7d48e8-3e05-4755-a614-280c47d2aef7)
+### [Invoke-ADCAddGslbvserverspilloverpolicybinding](configuration/global-server-load-balancing/gslbvserver_spilloverpolicy_binding/542822d1-347e-4a5c-aea2-e96f20c0061e)
 Binding object showing the spilloverpolicy that can be bound to gslbvserver.
 
 

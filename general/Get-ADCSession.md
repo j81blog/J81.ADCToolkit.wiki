@@ -19,6 +19,8 @@ Verify and retrieve an active session variable
 Get-ADCSession
 ```
 
+Get the active session and if not found, try to connect
+
 ## PARAMETERS
 
 ### -ADCSession
@@ -45,7 +47,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## NOTES
 File Name : Get-ADCSession
-Version   : v2111.1816
+Version   : v2111.2607
 Author    : John Billekens
 Requires  : PowerShell v5.1 and up
             ADC 11.x and up

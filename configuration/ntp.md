@@ -2,40 +2,40 @@
 ## Description
 NTP configuration.
 
-### [Invoke-ADCGetNtpparam](ntp/ntpparam/eac77b07-05bf-4ceb-852c-741ed30b738a)
+### [Invoke-ADCGetNtpparam](configuration/ntp/ntpparam/66864bc8-22cc-4158-8230-11f3a6e7ce07)
 Configuration for NTP parameter resource.
 
-### [Invoke-ADCUnsetNtpparam](ntp/ntpparam/d9a122dc-79ad-4803-b401-fd87c6025bbc)
+### [Invoke-ADCUnsetNtpparam](configuration/ntp/ntpparam/cdd6b70d-876f-47e0-a2af-ed06ee29629a)
 Configuration for NTP parameter resource.
 
-### [Invoke-ADCUpdateNtpparam](ntp/ntpparam/db701f38-b525-4792-9744-0efa434975cf)
+### [Invoke-ADCUpdateNtpparam](configuration/ntp/ntpparam/b550382f-6aa1-4d71-8a00-769ddc570352)
 Configuration for NTP parameter resource.
 
-### [Invoke-ADCUnsetNtpserver](ntp/ntpserver/dece29ef-8363-462b-b2e6-2a5b72b6fa5e)
+### [Invoke-ADCUnsetNtpserver](configuration/ntp/ntpserver/ff5e5816-ab71-482c-a9f6-70c565b3a315)
 Configuration for NTP server resource.
 
-### [Invoke-ADCGetNtpserver](ntp/ntpserver/ee32d5c5-b52a-42bf-83ac-9f054f0073a6)
+### [Invoke-ADCGetNtpserver](configuration/ntp/ntpserver/4eb55e2e-7a72-4f3b-bca8-c2606e5cbf20)
 Configuration for NTP server resource.
 
-### [Invoke-ADCUpdateNtpserver](ntp/ntpserver/666dbe5a-730b-44d5-9698-745a34396401)
+### [Invoke-ADCUpdateNtpserver](configuration/ntp/ntpserver/76e27245-e74c-4f53-a8f0-9cc81a462831)
 Configuration for NTP server resource.
 
-### [Invoke-ADCAddNtpserver](ntp/ntpserver/5b1ef653-8472-404a-8cb7-37b251dfecee)
+### [Invoke-ADCAddNtpserver](configuration/ntp/ntpserver/8eb6a79b-ddd1-425f-a9a1-cf010b07d394)
 Configuration for NTP server resource.
 
-### [Invoke-ADCDeleteNtpserver](ntp/ntpserver/d2ba6471-3599-4420-9f0a-517852d15164)
+### [Invoke-ADCDeleteNtpserver](configuration/ntp/ntpserver/8e169019-5ada-49ae-aa0c-6f5cc5a9ceaf)
 Configuration for NTP server resource.
 
-### [Invoke-ADCGetNtpstatus](ntp/ntpstatus/204e82cf-4ca4-46af-92da-efb3b26d6ea7)
+### [Invoke-ADCGetNtpstatus](configuration/ntp/ntpstatus/cf8bd997-8aa9-4a5e-9cba-4f0bd31809ab)
 Configuration for ntp status resource.
 
-### [Invoke-ADCGetNtpsync](ntp/ntpsync/b5f6e579-4a65-4d1b-84dc-542160a9c2c9)
+### [Invoke-ADCGetNtpsync](configuration/ntp/ntpsync/076749e3-99a5-4fb8-8827-ba169c6ed390)
 Configuration for NTP sync resource.
 
-### [Invoke-ADCDisableNtpsync](ntp/ntpsync/0c3b6600-c78b-492f-afd3-b0c7c74f6741)
+### [Invoke-ADCDisableNtpsync](configuration/ntp/ntpsync/8c4ef303-3d18-447b-81a5-9e8f367bb589)
 Configuration for NTP sync resource.
 
-### [Invoke-ADCEnableNtpsync](ntp/ntpsync/b4650d9c-f653-414d-a42b-bd2b48a7d4af)
+### [Invoke-ADCEnableNtpsync](configuration/ntp/ntpsync/7d1e07f8-ae48-480f-9714-ce0977305efc)
 Configuration for NTP sync resource.
 
 

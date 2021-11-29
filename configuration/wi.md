@@ -2,55 +2,55 @@
 ## Description
 Web Interface configuration.
 
-### [Invoke-ADCGetWipackage](webinterface/wipackage/3f4f7eff-9ad1-4003-ab16-683a33509e14)
+### [Invoke-ADCGetWipackage](configuration/webinterface/wipackage/2c4d5d94-34d2-4c62-b56a-50c6a618bbe7)
 Configuration for Web Interface resource.
 
-### [Invoke-ADCInstallWipackage](webinterface/wipackage/ead5686e-06c5-43af-a1e3-2f8074ff68b1)
+### [Invoke-ADCInstallWipackage](configuration/webinterface/wipackage/53838567-5fca-4482-8b65-fe3798675a95)
 Configuration for Web Interface resource.
 
-### [Invoke-ADCUnsetWisite](webinterface/wisite/e189e706-d6f3-4f60-a3db-2e15e842f71e)
+### [Invoke-ADCUnsetWisite](configuration/webinterface/wisite/d87900c2-ab37-4a3c-8f04-5ca340549e30)
 Configuration for WI site resource.
 
-### [Invoke-ADCGetWisite](webinterface/wisite/938a7b25-d46f-4a9d-bfa4-109b0578cad0)
+### [Invoke-ADCGetWisite](configuration/webinterface/wisite/2d0fa550-d4f8-41fb-a172-4795b882273b)
 Configuration for WI site resource.
 
-### [Invoke-ADCUpdateWisite](webinterface/wisite/1b7ef3b3-5ab6-46fd-80b8-efcc8204706a)
+### [Invoke-ADCUpdateWisite](configuration/webinterface/wisite/819dc2b3-14dc-499e-b575-95204367eecd)
 Configuration for WI site resource.
 
-### [Invoke-ADCAddWisite](webinterface/wisite/0f6ccd38-ea63-4c0b-852d-001d6c2c4e2b)
+### [Invoke-ADCAddWisite](configuration/webinterface/wisite/c5ef9386-805f-4a81-bacb-0caf603e9776)
 Configuration for WI site resource.
 
-### [Invoke-ADCDeleteWisite](webinterface/wisite/10c22488-2195-47fc-aea3-4a2620a841b6)
+### [Invoke-ADCDeleteWisite](configuration/webinterface/wisite/bf54e432-2932-444e-a11c-bff36be8ae8f)
 Configuration for WI site resource.
 
-### [Invoke-ADCGetWisiteaccessmethodbinding](webinterface/wisite_accessmethod_binding/f86f39e9-4e3e-42fd-8380-d9c2502b848d)
+### [Invoke-ADCGetWisiteaccessmethodbinding](configuration/webinterface/wisite_accessmethod_binding/bd4ee7c2-589b-4bdb-b961-42b9f3c48453)
 Binding object showing the accessmethod that can be bound to wisite.
 
-### [Invoke-ADCDeleteWisiteaccessmethodbinding](webinterface/wisite_accessmethod_binding/4d7c1ea9-c5fc-4661-aa44-3bdc3138ee0f)
+### [Invoke-ADCDeleteWisiteaccessmethodbinding](configuration/webinterface/wisite_accessmethod_binding/2ee0ea4b-038d-4b54-abd9-aa1392baeaf3)
 Binding object showing the accessmethod that can be bound to wisite.
 
-### [Invoke-ADCAddWisiteaccessmethodbinding](webinterface/wisite_accessmethod_binding/022cc1af-1298-4bbe-a9f5-3a5a93f031ce)
+### [Invoke-ADCAddWisiteaccessmethodbinding](configuration/webinterface/wisite_accessmethod_binding/9177aafe-8eea-4128-9419-53b282e93cf2)
 Binding object showing the accessmethod that can be bound to wisite.
 
-### [Invoke-ADCGetWisitebinding](webinterface/wisite_binding/e1126026-62bb-4b76-9e98-5d933ddb6570)
+### [Invoke-ADCGetWisitebinding](configuration/webinterface/wisite_binding/b21ddc3b-35aa-4c49-a352-ed9ce2b47c07)
 Binding object which returns the resources bound to wisite.
 
-### [Invoke-ADCGetWisitefarmnamebinding](webinterface/wisite_farmname_binding/252bd0ab-9f8b-4819-838c-5b4060191470)
+### [Invoke-ADCGetWisitefarmnamebinding](configuration/webinterface/wisite_farmname_binding/5b522e18-fa7d-41c0-bf20-5a1697c674ec)
 Binding object showing the farmname that can be bound to wisite.
 
-### [Invoke-ADCDeleteWisitefarmnamebinding](webinterface/wisite_farmname_binding/936fb94d-40fb-40bb-b6ef-8b44c663416c)
+### [Invoke-ADCDeleteWisitefarmnamebinding](configuration/webinterface/wisite_farmname_binding/c2b48eb1-b2c4-424b-9545-320ac8c0afdb)
 Binding object showing the farmname that can be bound to wisite.
 
-### [Invoke-ADCAddWisitefarmnamebinding](webinterface/wisite_farmname_binding/60dc16a9-d924-4833-9435-f4ef56fd7bcf)
+### [Invoke-ADCAddWisitefarmnamebinding](configuration/webinterface/wisite_farmname_binding/83d2ff08-7288-45b2-b0ba-eac72bdfa44c)
 Binding object showing the farmname that can be bound to wisite.
 
-### [Invoke-ADCGetWisitetranslationinternalipbinding](webinterface/wisite_translationinternalip_binding/cc4ccaea-d7cf-4c41-b0ce-bd891d1dd182)
+### [Invoke-ADCGetWisitetranslationinternalipbinding](configuration/webinterface/wisite_translationinternalip_binding/fbaf692b-83c3-4fdd-944a-2a2585eeae9a)
 Binding object showing the translationinternalip that can be bound to wisite.
 
-### [Invoke-ADCDeleteWisitetranslationinternalipbinding](webinterface/wisite_translationinternalip_binding/66f20eb7-42c1-4ebc-b989-74065ecb61ee)
+### [Invoke-ADCDeleteWisitetranslationinternalipbinding](configuration/webinterface/wisite_translationinternalip_binding/2f7cee81-f525-4347-982c-0038f7393ce5)
 Binding object showing the translationinternalip that can be bound to wisite.
 
-### [Invoke-ADCAddWisitetranslationinternalipbinding](webinterface/wisite_translationinternalip_binding/5d99a35a-69f7-46a4-8b97-d7cfa8e82ac0)
+### [Invoke-ADCAddWisitetranslationinternalipbinding](configuration/webinterface/wisite_translationinternalip_binding/f0ac2e1d-8f16-424a-bdd3-626d3d513eed)
 Binding object showing the translationinternalip that can be bound to wisite.
 
 

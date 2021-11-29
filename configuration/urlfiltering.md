@@ -2,28 +2,28 @@
 ## Description
 URL Filtering feature is used control access to webpages based on category.
 
-### [Invoke-ADCGetUrlfilteringcategories](urlfiltering/urlfilteringcategories/05af2cab-d7c7-4a54-a881-2c92133c5b3d)
+### [Invoke-ADCGetUrlfilteringcategories](configuration/urlfiltering/urlfilteringcategories/fd9a97f0-d14d-4389-ae29-6de2729c0384)
 Configuration for Categories resource.
 
-### [Invoke-ADCGetUrlfilteringcategorization](urlfiltering/urlfilteringcategorization/7209ef67-4635-461c-96d8-c5c2fdb51c1d)
+### [Invoke-ADCGetUrlfilteringcategorization](configuration/urlfiltering/urlfilteringcategorization/2d84fe74-ee27-4c91-9c96-498fcda4ccb5)
 Configuration for Categorization resource.
 
-### [Invoke-ADCClearUrlfilteringcategorization](urlfiltering/urlfilteringcategorization/222da0b2-fddc-4387-937b-19b8faa9e83e)
+### [Invoke-ADCClearUrlfilteringcategorization](configuration/urlfiltering/urlfilteringcategorization/21694d24-08ba-464d-a1f8-aa4ec49e91a4)
 Configuration for Categorization resource.
 
-### [Invoke-ADCAddUrlfilteringcategorization](urlfiltering/urlfilteringcategorization/044e0e63-b278-492e-ac5e-f7676e5a6420)
+### [Invoke-ADCAddUrlfilteringcategorization](configuration/urlfiltering/urlfilteringcategorization/d28044a7-6238-4d25-bd21-9e657bcbad2c)
 Configuration for Categorization resource.
 
-### [Invoke-ADCGetUrlfilteringcategorygroups](urlfiltering/urlfilteringcategorygroups/8695a3e3-6fee-4791-8fa2-3a41859e31a6)
+### [Invoke-ADCGetUrlfilteringcategorygroups](configuration/urlfiltering/urlfilteringcategorygroups/91ccba19-1265-4e24-9700-62743e3b6522)
 Configuration for Category Groups resource.
 
-### [Invoke-ADCGetUrlfilteringparameter](urlfiltering/urlfilteringparameter/726acd10-1f74-4bc4-ac7e-2c3096ad51e1)
+### [Invoke-ADCGetUrlfilteringparameter](configuration/urlfiltering/urlfilteringparameter/85ddc5f9-ccf5-44c7-beb9-395d97888e32)
 Configuration for URLFILTERING paramter resource.
 
-### [Invoke-ADCUnsetUrlfilteringparameter](urlfiltering/urlfilteringparameter/ab165c97-de93-4e52-9861-4d29675f741d)
+### [Invoke-ADCUnsetUrlfilteringparameter](configuration/urlfiltering/urlfilteringparameter/0a5e390b-0f84-4e15-bdf0-ae62d9379fa6)
 Configuration for URLFILTERING paramter resource.
 
-### [Invoke-ADCUpdateUrlfilteringparameter](urlfiltering/urlfilteringparameter/6ab5da5b-47f9-422a-b5d5-5af38212a0b2)
+### [Invoke-ADCUpdateUrlfilteringparameter](configuration/urlfiltering/urlfilteringparameter/157c1f57-b241-4e95-a44c-946be3a60b98)
 Configuration for URLFILTERING paramter resource.
 
 

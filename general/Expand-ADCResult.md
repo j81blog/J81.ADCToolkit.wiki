@@ -19,6 +19,8 @@ Cleans the result from an ADC function to return only the values
 Invoke-ADCGetLBvServer | Expand-ADCResult
 ```
 
+Expand the returned results from all ADC Cmdlets
+
 ## PARAMETERS
 
 ### -Result
@@ -45,7 +47,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## NOTES
 File Name : Expand-ADCResult
-Version   : v2101.0322
+Version   : v2111.2522
 Author    : John Billekens
 Requires  : PowerShell v5.1 and up
             ADC 11.x and up

@@ -2,118 +2,112 @@
 ## Description
 URL Transformation configuration.
 
-### [Invoke-ADCUnsetTransformaction](transform/transformaction/2b1a6951-f2bb-4be4-89d1-5636fa5f9c93)
+### [Invoke-ADCUnsetTransformaction](configuration/transform/transformaction/a82fd7c1-454b-4a1d-99a1-a0f0ea919e8e)
 Configuration for transform action resource.
 
-### [Invoke-ADCGetTransformaction](transform/transformaction/cd3dfac2-2537-4b38-8567-7ad4e8b36ad6)
+### [Invoke-ADCGetTransformaction](configuration/transform/transformaction/76f86182-9ffd-407e-af06-19afb7cc7aef)
 Configuration for transform action resource.
 
-### [Invoke-ADCUpdateTransformaction](transform/transformaction/e9a99db8-55bf-46d2-bbbc-113ec54de0e9)
+### [Invoke-ADCUpdateTransformaction](configuration/transform/transformaction/d547e5a7-86cc-4d9d-9176-d5351555a535)
 Configuration for transform action resource.
 
-### [Invoke-ADCAddTransformaction](transform/transformaction/bea0a6f9-65d2-4358-8841-d4efcdec2ee2)
+### [Invoke-ADCAddTransformaction](configuration/transform/transformaction/0728333a-006a-4efa-a686-ed33825a7f92)
 Configuration for transform action resource.
 
-### [Invoke-ADCDeleteTransformaction](transform/transformaction/23fc8667-eaee-44dc-9257-834ab5b92629)
+### [Invoke-ADCDeleteTransformaction](configuration/transform/transformaction/be7dacd1-e35c-4c01-9221-f60290a26586)
 Configuration for transform action resource.
 
-### [Invoke-ADCGetTransformglobalbinding](transform/transformglobal_binding/668e21c8-8bf0-49a5-883d-658f47ddbed1)
+### [Invoke-ADCGetTransformglobalbinding](configuration/transform/transformglobal_binding/d2b9cad6-9b5c-4105-974a-1cb78c31eedf)
 Binding object which returns the resources bound to transformglobal.
 
-### [Invoke-ADCGetTransformglobaltransformpolicybinding](transform/transformglobal_transformpolicy_binding/1740a78d-4ca7-4ee1-b48b-c72938f74bdc)
+### [Invoke-ADCGetTransformglobaltransformpolicybinding](configuration/transform/transformglobal_transformpolicy_binding/e115fa8e-3a63-42af-b2e8-ec791d07d215)
 Binding object showing the transformpolicy that can be bound to transformglobal.
 
-### [Invoke-ADCDeleteTransformglobaltransformpolicybinding](transform/transformglobal_transformpolicy_binding/810991af-823b-4433-a624-f9af79907576)
+### [Invoke-ADCDeleteTransformglobaltransformpolicybinding](configuration/transform/transformglobal_transformpolicy_binding/a18d023e-d206-4537-affa-1004935ee7ea)
 Binding object showing the transformpolicy that can be bound to transformglobal.
 
-### [Invoke-ADCAddTransformglobaltransformpolicybinding](transform/transformglobal_transformpolicy_binding/9386e1e5-7add-434b-9005-4e0c4428f9ed)
+### [Invoke-ADCAddTransformglobaltransformpolicybinding](configuration/transform/transformglobal_transformpolicy_binding/92180a34-0545-4730-bbe1-23aed2e63e21)
 Binding object showing the transformpolicy that can be bound to transformglobal.
 
-### [Invoke-ADCRenameTransformpolicy](transform/transformpolicy/30048833-e5de-4596-a5be-9fd3e1094883)
+### [Invoke-ADCUnsetTransformpolicy](configuration/transform/transformpolicy/ef2f5f7e-49fe-42ac-a289-dd18f24d6cdc)
 Configuration for URL Transformation policy resource.
 
-### [Invoke-ADCGetTransformpolicy](transform/transformpolicy/cc0006a2-3647-4ede-b87c-61b8250a8a75)
+### [Invoke-ADCRenameTransformpolicy](configuration/transform/transformpolicy/713c9fe5-bda3-46d5-9b84-89a135d7f982)
 Configuration for URL Transformation policy resource.
 
-### [Invoke-ADCGetTransformpolicyStats](transform/transformpolicy/ecac893e-9350-4bdc-862f-b8adb5dc5050)
-Statistics for URL Transformation policy resource.
-
-### [Invoke-ADCUnsetTransformpolicy](transform/transformpolicy/97d4a04d-dff0-4d7a-8a8d-874ae2dd0c2e)
+### [Invoke-ADCGetTransformpolicy](configuration/transform/transformpolicy/f1320e59-b806-47f2-be72-ab5db9626e7c)
 Configuration for URL Transformation policy resource.
 
-### [Invoke-ADCAddTransformpolicy](transform/transformpolicy/c52a1c3f-627b-482c-a053-2ea03b2186fa)
+### [Invoke-ADCAddTransformpolicy](configuration/transform/transformpolicy/98d74f22-7c90-4d70-b5c0-24ad803b07c7)
 Configuration for URL Transformation policy resource.
 
-### [Invoke-ADCDeleteTransformpolicy](transform/transformpolicy/0b64da6c-5849-482f-abbc-d1057124240c)
+### [Invoke-ADCDeleteTransformpolicy](configuration/transform/transformpolicy/32220e70-45e1-49b5-b169-a3391fc67356)
 Configuration for URL Transformation policy resource.
 
-### [Invoke-ADCUpdateTransformpolicy](transform/transformpolicy/cc0463bf-0ed8-4679-a1f9-ec1ef12a6e8f)
+### [Invoke-ADCUpdateTransformpolicy](configuration/transform/transformpolicy/90e53191-2e91-446c-a737-8050b4d2412e)
 Configuration for URL Transformation policy resource.
 
-### [Invoke-ADCGetTransformpolicybinding](transform/transformpolicy_binding/14dfa7ef-00bc-4ff4-9781-a232626e31aa)
+### [Invoke-ADCGetTransformpolicybinding](configuration/transform/transformpolicy_binding/0d69fdfc-cdf7-4ae7-8df3-d641afc1e763)
 Binding object which returns the resources bound to transformpolicy.
 
-### [Invoke-ADCGetTransformpolicycsvserverbinding](transform/transformpolicy_csvserver_binding/7b2c7da0-7fb1-43d3-881e-a9e51471bdde)
+### [Invoke-ADCGetTransformpolicycsvserverbinding](configuration/transform/transformpolicy_csvserver_binding/effaac22-d49d-4222-a525-cfccfb08d6a2)
 Binding object showing the csvserver that can be bound to transformpolicy.
 
-### [Invoke-ADCGetTransformpolicylbvserverbinding](transform/transformpolicy_lbvserver_binding/bfcb4b91-34c2-4576-8c76-6f8123e9ee14)
+### [Invoke-ADCGetTransformpolicylbvserverbinding](configuration/transform/transformpolicy_lbvserver_binding/068a2157-d452-4d4d-a5f0-0895d6d0b29d)
 Binding object showing the lbvserver that can be bound to transformpolicy.
 
-### [Invoke-ADCGetTransformpolicytransformglobalbinding](transform/transformpolicy_transformglobal_binding/09714ea6-dfa0-4753-8bf7-60e292c683ee)
+### [Invoke-ADCGetTransformpolicytransformglobalbinding](configuration/transform/transformpolicy_transformglobal_binding/d60f26b4-f8a9-4978-8b7a-eae74446b1bc)
 Binding object showing the transformglobal that can be bound to transformpolicy.
 
-### [Invoke-ADCGetTransformpolicytransformpolicylabelbinding](transform/transformpolicy_transformpolicylabel_binding/6a70f34f-f6ad-4420-b4eb-b50540261ed6)
+### [Invoke-ADCGetTransformpolicytransformpolicylabelbinding](configuration/transform/transformpolicy_transformpolicylabel_binding/9c2faa9c-7bb6-4a73-89a6-28a630ed3b46)
 Binding object showing the transformpolicylabel that can be bound to transformpolicy.
 
-### [Invoke-ADCGetTransformpolicylabelStats](transform/transformpolicylabel/fdaada6e-b397-43ff-ab3a-b40f7e7d928f)
-Statistics for transform policy label resource.
-
-### [Invoke-ADCRenameTransformpolicylabel](transform/transformpolicylabel/548def9a-6397-4531-8741-26de3bfa76a7)
+### [Invoke-ADCGetTransformpolicylabel](configuration/transform/transformpolicylabel/75fb2072-b089-415b-8211-231c4031fac2)
 Configuration for transform policy label resource.
 
-### [Invoke-ADCGetTransformpolicylabel](transform/transformpolicylabel/5ceb9690-69f1-424c-b631-5d5325b020f8)
+### [Invoke-ADCRenameTransformpolicylabel](configuration/transform/transformpolicylabel/2dad28b3-48a6-4f37-afe3-d5c680b4ca7b)
 Configuration for transform policy label resource.
 
-### [Invoke-ADCAddTransformpolicylabel](transform/transformpolicylabel/644528f4-1ce0-423e-8740-f8bdb215ec84)
+### [Invoke-ADCDeleteTransformpolicylabel](configuration/transform/transformpolicylabel/41e4d3ec-e03f-43b4-9b91-b498b2a01098)
 Configuration for transform policy label resource.
 
-### [Invoke-ADCDeleteTransformpolicylabel](transform/transformpolicylabel/51cf78b7-0672-4f77-a28d-ba41c275675e)
+### [Invoke-ADCAddTransformpolicylabel](configuration/transform/transformpolicylabel/5299113d-5cee-4abf-8be3-13366c4994c7)
 Configuration for transform policy label resource.
 
-### [Invoke-ADCGetTransformpolicylabelbinding](transform/transformpolicylabel_binding/5251dde9-bb39-4cae-88a9-0f10b7a05531)
+### [Invoke-ADCGetTransformpolicylabelbinding](configuration/transform/transformpolicylabel_binding/9803c183-299a-4eef-96a2-e171ef2999ef)
 Binding object which returns the resources bound to transformpolicylabel.
 
-### [Invoke-ADCGetTransformpolicylabelpolicybindingbinding](transform/transformpolicylabel_policybinding_binding/4598c6bd-6917-4d7d-bc1d-1274f1216bc8)
+### [Invoke-ADCGetTransformpolicylabelpolicybindingbinding](configuration/transform/transformpolicylabel_policybinding_binding/387a755c-a763-43e6-a9f5-824105a4b9ab)
 Binding object showing the policybinding that can be bound to transformpolicylabel.
 
-### [Invoke-ADCDeleteTransformpolicylabeltransformpolicybinding](transform/transformpolicylabel_transformpolicy_binding/fbcda7fd-0709-4564-a007-22a207f8b9e6)
+### [Invoke-ADCAddTransformpolicylabeltransformpolicybinding](configuration/transform/transformpolicylabel_transformpolicy_binding/d6674270-dec8-4f77-9b93-6e1b3069356e)
 Binding object showing the transformpolicy that can be bound to transformpolicylabel.
 
-### [Invoke-ADCGetTransformpolicylabeltransformpolicybinding](transform/transformpolicylabel_transformpolicy_binding/1690cf26-912e-48a8-bac8-5330b4dd0a56)
+### [Invoke-ADCDeleteTransformpolicylabeltransformpolicybinding](configuration/transform/transformpolicylabel_transformpolicy_binding/45cea495-2feb-4266-b295-300a309327fa)
 Binding object showing the transformpolicy that can be bound to transformpolicylabel.
 
-### [Invoke-ADCAddTransformpolicylabeltransformpolicybinding](transform/transformpolicylabel_transformpolicy_binding/3dbd7701-0327-4684-a4a8-eae71f87e409)
+### [Invoke-ADCGetTransformpolicylabeltransformpolicybinding](configuration/transform/transformpolicylabel_transformpolicy_binding/e5933e9a-7b81-4b5b-a119-c1d46868e482)
 Binding object showing the transformpolicy that can be bound to transformpolicylabel.
 
-### [Invoke-ADCGetTransformprofile](transform/transformprofile/355fab1a-b905-453d-8b8c-12bb691dd839)
+### [Invoke-ADCUnsetTransformprofile](configuration/transform/transformprofile/6f3ccc8b-1dfc-4439-af58-153ee61f1908)
 Configuration for URL Transformation profile resource.
 
-### [Invoke-ADCAddTransformprofile](transform/transformprofile/73a643c8-043e-4c9e-a520-b007c6f7b136)
+### [Invoke-ADCGetTransformprofile](configuration/transform/transformprofile/c3ad8170-26fc-4b96-a5a8-8ee0038f9baa)
 Configuration for URL Transformation profile resource.
 
-### [Invoke-ADCDeleteTransformprofile](transform/transformprofile/61a9973f-9221-4a43-92d9-8c8453d47a93)
+### [Invoke-ADCUpdateTransformprofile](configuration/transform/transformprofile/e5443539-f5a3-4255-87d3-7d9ec2dd4cfd)
 Configuration for URL Transformation profile resource.
 
-### [Invoke-ADCUpdateTransformprofile](transform/transformprofile/02a11fe6-5b86-4294-be48-227a4c113055)
+### [Invoke-ADCAddTransformprofile](configuration/transform/transformprofile/8a4a2315-a461-4264-9fc7-85434de63dd5)
 Configuration for URL Transformation profile resource.
 
-### [Invoke-ADCUnsetTransformprofile](transform/transformprofile/638dd3a6-a192-4288-a0fa-c0f49919b05c)
+### [Invoke-ADCDeleteTransformprofile](configuration/transform/transformprofile/6f6e4e71-fe68-4036-9bac-754c6ab90e7b)
 Configuration for URL Transformation profile resource.
 
-### [Invoke-ADCGetTransformprofilebinding](transform/transformprofile_binding/d87cb802-d297-4178-be56-c0ff5466d6c9)
+### [Invoke-ADCGetTransformprofilebinding](configuration/transform/transformprofile_binding/902f889a-12e3-4a75-82cf-d3c1bbb26525)
 Binding object which returns the resources bound to transformprofile.
 
-### [Invoke-ADCGetTransformprofiletransformactionbinding](transform/transformprofile_transformaction_binding/31a5baf8-3b6c-42ad-b58c-0126d18b6f0c)
+### [Invoke-ADCGetTransformprofiletransformactionbinding](configuration/transform/transformprofile_transformaction_binding/857c6678-1955-4803-8988-ab4db082b3f0)
 Binding object showing the transformaction that can be bound to transformprofile.
 
 

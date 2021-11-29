@@ -2,43 +2,40 @@
 ## Description
 User protocol configuration.
 
-### [Invoke-ADCUnsetUserprotocol](user/userprotocol/615a2d71-3be0-4116-ac16-cfe47150d02c)
+### [Invoke-ADCUnsetUserprotocol](configuration/user/userprotocol/67023f85-a4c5-4283-9e06-7be1b81fdfe1)
 Configuration for user protocol resource.
 
-### [Invoke-ADCGetUserprotocol](user/userprotocol/b3d75973-fee5-4003-9db7-e2765e7d4869)
+### [Invoke-ADCGetUserprotocol](configuration/user/userprotocol/b0716319-b2fe-490e-9456-5499677ff9ce)
 Configuration for user protocol resource.
 
-### [Invoke-ADCUpdateUserprotocol](user/userprotocol/7fc88b99-36a4-4709-b73e-b2f40c3bc241)
+### [Invoke-ADCUpdateUserprotocol](configuration/user/userprotocol/b77360a2-4b29-4c0c-a95b-79cb0b6f2ca2)
 Configuration for user protocol resource.
 
-### [Invoke-ADCAddUserprotocol](user/userprotocol/d4ad0e9f-76b6-4aac-b7df-991da1b24f48)
+### [Invoke-ADCAddUserprotocol](configuration/user/userprotocol/755130df-bc91-470a-a159-8feb6c16e1cc)
 Configuration for user protocol resource.
 
-### [Invoke-ADCDeleteUserprotocol](user/userprotocol/fbb69632-79a4-43fb-84ac-553054b7f598)
+### [Invoke-ADCDeleteUserprotocol](configuration/user/userprotocol/5983b092-1a8b-4dd0-ada2-6876f46b11e6)
 Configuration for user protocol resource.
 
-### [Invoke-ADCDisableUservserver](user/uservserver/6e464dab-5325-4bd6-9383-8868b39206bd)
+### [Invoke-ADCEnableUservserver](configuration/user/uservserver/a54212a0-7057-4a96-a255-e298c00409a4)
 Configuration for virtual server resource.
 
-### [Invoke-ADCEnableUservserver](user/uservserver/fa11a255-ca71-4359-86a0-fc915bc463b4)
+### [Invoke-ADCDisableUservserver](configuration/user/uservserver/1e1b02be-c766-4eed-b934-c2323f6ae762)
 Configuration for virtual server resource.
 
-### [Invoke-ADCGetUservserverStats](user/uservserver/904eda84-1a0b-42b9-ae0e-75ad73f4d7fb)
-Statistics for virtual server resource.
-
-### [Invoke-ADCGetUservserver](user/uservserver/0adab55e-f9fb-4a3d-8d4b-1d25abad21d1)
+### [Invoke-ADCGetUservserver](configuration/user/uservserver/2ad79a91-2902-48a8-949b-22e88e6df11f)
 Configuration for virtual server resource.
 
-### [Invoke-ADCDeleteUservserver](user/uservserver/43bb8408-dfcd-483b-9c9f-a42259c20173)
+### [Invoke-ADCUnsetUservserver](configuration/user/uservserver/28a678bd-1ecd-422c-9cad-e23629f0bfdb)
 Configuration for virtual server resource.
 
-### [Invoke-ADCAddUservserver](user/uservserver/c09ab839-0620-479c-bf3d-86dca7a3a5be)
+### [Invoke-ADCAddUservserver](configuration/user/uservserver/2e9aa131-aee4-4f5c-9945-4a0138beacc7)
 Configuration for virtual server resource.
 
-### [Invoke-ADCUnsetUservserver](user/uservserver/005e246c-486b-4eb8-bf4b-8e98150f60d3)
+### [Invoke-ADCDeleteUservserver](configuration/user/uservserver/f56661c8-85de-404d-9176-e8442d5091be)
 Configuration for virtual server resource.
 
-### [Invoke-ADCUpdateUservserver](user/uservserver/f6e1808b-bf08-4c26-8f34-68c0347173d6)
+### [Invoke-ADCUpdateUservserver](configuration/user/uservserver/4165ce05-6624-4fba-b2b9-7b15ef80af86)
 Configuration for virtual server resource.
 
 

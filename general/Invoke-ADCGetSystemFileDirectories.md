@@ -19,6 +19,8 @@ Return all (unique) directories within a given directory
 Invoke-ADCGetSystemFileDirectories -FileLocation "/nsconfig/ssl"
 ```
 
+Get the systemfile directories
+
 ## PARAMETERS
 
 ### -FileLocation
@@ -46,7 +48,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## NOTES
 File Name : Invoke-ADCGetSystemFileDirectories
-Version   : v2101.0322
+Version   : v2111.2522
 Author    : John Billekens
 Requires  : PowerShell v5.1 and up
             ADC 11.x and up

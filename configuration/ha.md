@@ -2,64 +2,61 @@
 ## Description
 High-availability commands.
 
-### [Invoke-ADCForceHafailover](high-availability/hafailover/83bc7312-ade0-4f67-8c6d-7b45b819af99)
+### [Invoke-ADCForceHafailover](configuration/high-availability/hafailover/9048f75d-d2ae-4383-9cf9-8a83eaf297b0)
 Configuration for failover resource.
 
-### [Invoke-ADCSyncHafiles](high-availability/hafiles/0dab343e-6871-4975-81d1-2a1c6126993e)
+### [Invoke-ADCSyncHafiles](configuration/high-availability/hafiles/f280ec2d-8e4b-4361-a600-113c0f6d5d56)
 Configuration for files resource.
 
-### [Invoke-ADCUnsetHanode](high-availability/hanode/43953922-f656-4fa2-bd1d-750175f71bfd)
+### [Invoke-ADCUnsetHanode](configuration/high-availability/hanode/499348f0-1d10-4fe6-8136-eaa43a29af59)
 Configuration for node resource.
 
-### [Invoke-ADCGetHanode](high-availability/hanode/ce165ced-3756-4b62-b8f4-2c970308ae9e)
+### [Invoke-ADCGetHanode](configuration/high-availability/hanode/e18e8d91-fd54-4283-ae99-5d443b305f25)
 Configuration for node resource.
 
-### [Invoke-ADCGetHanodeStats](high-availability/hanode/ba7914af-a5d0-4179-b46a-18ff40f6f9dc)
-Statistics for node resource.
-
-### [Invoke-ADCAddHanode](high-availability/hanode/800cb86c-1c80-46e1-b641-4fe023ebd562)
+### [Invoke-ADCUpdateHanode](configuration/high-availability/hanode/de911d4d-037e-46b8-a238-5320f27b9cdf)
 Configuration for node resource.
 
-### [Invoke-ADCDeleteHanode](high-availability/hanode/a24576ae-ac96-4b94-a610-1e26f7743bf7)
+### [Invoke-ADCAddHanode](configuration/high-availability/hanode/448ab3d3-7edf-4013-b917-e68f8a538133)
 Configuration for node resource.
 
-### [Invoke-ADCUpdateHanode](high-availability/hanode/3e888c6f-d33d-46ea-a605-f07138503984)
+### [Invoke-ADCDeleteHanode](configuration/high-availability/hanode/b8526b99-5e3c-4f7d-9c27-8eb35a68a13c)
 Configuration for node resource.
 
-### [Invoke-ADCGetHanodebinding](high-availability/hanode_binding/59627d5f-e90b-44f5-95b9-c6677d65cd5e)
+### [Invoke-ADCGetHanodebinding](configuration/high-availability/hanode_binding/55e88a05-0eca-4462-84ac-72d11d9272ab)
 Binding object which returns the resources bound to hanode.
 
-### [Invoke-ADCGetHanodecibinding](high-availability/hanode_ci_binding/2d8aa5f3-3b8a-4057-b09e-c0ff1e470b35)
+### [Invoke-ADCGetHanodecibinding](configuration/high-availability/hanode_ci_binding/974b73d9-5dda-401c-b2ca-3044fc0ab78e)
 Binding object showing the ci that can be bound to hanode.
 
-### [Invoke-ADCGetHanodefisbinding](high-availability/hanode_fis_binding/348dc1e8-f206-4631-a238-fb7b32a7ac93)
+### [Invoke-ADCGetHanodefisbinding](configuration/high-availability/hanode_fis_binding/b91dbd31-ff57-4d06-9c5f-d0d148e00df4)
 Binding object showing the fis that can be bound to hanode.
 
-### [Invoke-ADCGetHanodepartialfailureinterfacesbinding](high-availability/hanode_partialfailureinterfaces_binding/b4b4b04b-baa1-46ab-8055-245d95136e57)
+### [Invoke-ADCGetHanodepartialfailureinterfacesbinding](configuration/high-availability/hanode_partialfailureinterfaces_binding/8d5b0cb4-62e3-4c59-8887-09a6af4590d1)
 Binding object showing the partialfailureinterfaces that can be bound to hanode.
 
-### [Invoke-ADCAddHanoderoutemonitorbinding](high-availability/hanode_routemonitor_binding/575e8067-d6e9-457b-92b8-558b96b1e73e)
+### [Invoke-ADCAddHanoderoutemonitorbinding](configuration/high-availability/hanode_routemonitor_binding/098e72fb-fcc1-4c10-b9cf-c25c6a497f14)
 Binding object showing the routemonitor that can be bound to hanode.
 
-### [Invoke-ADCGetHanoderoutemonitorbinding](high-availability/hanode_routemonitor_binding/5c2401cc-6356-48fe-b9da-359c879486dc)
+### [Invoke-ADCDeleteHanoderoutemonitorbinding](configuration/high-availability/hanode_routemonitor_binding/1142b158-b44b-4e20-b1ed-18024b0b654b)
 Binding object showing the routemonitor that can be bound to hanode.
 
-### [Invoke-ADCDeleteHanoderoutemonitorbinding](high-availability/hanode_routemonitor_binding/54ff68a5-d996-4de1-a767-137b2b8b64d3)
+### [Invoke-ADCGetHanoderoutemonitorbinding](configuration/high-availability/hanode_routemonitor_binding/3f0ca43a-b461-4b93-a60d-be8826f8b74a)
 Binding object showing the routemonitor that can be bound to hanode.
 
-### [Invoke-ADCDeleteHanoderoutemonitor6binding](high-availability/hanode_routemonitor6_binding/98491a37-051c-4135-9cad-aa4afa8d708b)
+### [Invoke-ADCAddHanoderoutemonitor6binding](configuration/high-availability/hanode_routemonitor6_binding/d32e1d89-292b-4d65-beb2-cf0922b2d561)
 Binding object showing the routemonitor6 that can be bound to hanode.
 
-### [Invoke-ADCGetHanoderoutemonitor6binding](high-availability/hanode_routemonitor6_binding/bed92fcc-a58d-4ea8-891a-0e868229e94b)
+### [Invoke-ADCDeleteHanoderoutemonitor6binding](configuration/high-availability/hanode_routemonitor6_binding/5ed34b6f-89fb-4cc6-b551-07c297c2dadd)
 Binding object showing the routemonitor6 that can be bound to hanode.
 
-### [Invoke-ADCAddHanoderoutemonitor6binding](high-availability/hanode_routemonitor6_binding/ff25c458-5097-40ef-bbb5-55ceb4b42c2c)
+### [Invoke-ADCGetHanoderoutemonitor6binding](configuration/high-availability/hanode_routemonitor6_binding/0d10c8c7-4cd5-4342-8de3-dc6e37775466)
 Binding object showing the routemonitor6 that can be bound to hanode.
 
-### [Invoke-ADCForceHasync](high-availability/hasync/639a7917-d582-4c3f-b607-370fc0de5ace)
+### [Invoke-ADCForceHasync](configuration/high-availability/hasync/57d50361-3c5a-4280-8b79-62f6694f3451)
 Configuration for sync resource.
 
-### [Invoke-ADCGetHasyncfailures](high-availability/hasyncfailures/7d706ce7-7cf5-4e3c-a8c7-a70f04c97cc6)
+### [Invoke-ADCGetHasyncfailures](configuration/high-availability/hasyncfailures/58ade50f-b31a-48ee-8120-04b0b4b4c38a)
 Configuration for HA sync failures resource.
 
 
