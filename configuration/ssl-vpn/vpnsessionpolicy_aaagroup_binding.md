@@ -2,7 +2,7 @@
 ## Description
 Binding object showing the aaagroup that can be bound to vpnsessionpolicy.
 
-### [Invoke-ADCGetVpnsessionpolicyaaagroupbinding](configuration/ssl-vpn/vpnsessionpolicy_aaagroup_binding/0aad2045-2fe9-4596-acce-4e07d64052ae)
+### [Invoke-ADCGetVpnsessionpolicyaaagroupbinding](0aad2045-2fe9-4596-acce-4e07d64052ae)
 Binding object showing the aaagroup that can be bound to vpnsessionpolicy.
 
 

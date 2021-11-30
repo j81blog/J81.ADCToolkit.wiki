@@ -2,19 +2,19 @@
 ## Description
 Subscriber configuration
 
-### [subscribergxinterface](configuration/subscriber/subscribergxinterface)
+### [subscribergxinterface](subscribergxinterface)
 Configuration for Gx interface Parameters resource.
 
-### [subscriberparam](configuration/subscriber/subscriberparam)
+### [subscriberparam](subscriberparam)
 Configuration for Subscriber Params resource.
 
-### [subscriberprofile](configuration/subscriber/subscriberprofile)
+### [subscriberprofile](subscriberprofile)
 Configuration for Subscriber Profile resource.
 
-### [subscriberradiusinterface](configuration/subscriber/subscriberradiusinterface)
+### [subscriberradiusinterface](subscriberradiusinterface)
 Configuration for RADIUS interface Parameters resource.
 
-### [subscribersessions](configuration/subscriber/subscribersessions)
+### [subscribersessions](subscribersessions)
 Configuration for subscriber sesions resource.
 
 

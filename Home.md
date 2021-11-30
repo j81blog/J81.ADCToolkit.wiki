@@ -48,13 +48,3 @@ Configuration Cmdlets
 
 ### [Statistics](statistics/statistics)
 Statistics Cmdlets
-
-### Test aaa
-[AAA](aaa)
-
-### Test aaa
-[aaacertparams](aaacertparams)
-
-### Test aaa
-[cmdlet](0daea324-012a-4bc2-9fd3-e2b5b67baaa2)
-

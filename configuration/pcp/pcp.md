@@ -2,13 +2,13 @@
 ## Description
 Port Control Protocol Configuration.
 
-### [pcpmap](configuration/pcp/pcpmap)
+### [pcpmap](pcpmap)
 Configuration for server resource.
 
-### [pcpprofile](configuration/pcp/pcpprofile)
+### [pcpprofile](pcpprofile)
 Configuration for PCP Profile resource.
 
-### [pcpserver](configuration/pcp/pcpserver)
+### [pcpserver](pcpserver)
 Configuration for server resource.
 
 

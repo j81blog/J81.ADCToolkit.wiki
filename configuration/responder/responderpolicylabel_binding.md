@@ -2,7 +2,7 @@
 ## Description
 Binding object which returns the resources bound to responderpolicylabel.
 
-### [Invoke-ADCGetResponderpolicylabelbinding](configuration/responder/responderpolicylabel_binding/eeddaf11-5060-4226-bbfe-67031dade349)
+### [Invoke-ADCGetResponderpolicylabelbinding](eeddaf11-5060-4226-bbfe-67031dade349)
 Binding object which returns the resources bound to responderpolicylabel.
 
 

@@ -2,7 +2,7 @@
 ## Description
 ADM related configuration.
 
-### [admparameter](configuration/adm/admparameter)
+### [admparameter](admparameter)
 Configuration for ADM parameter resource.
 
 

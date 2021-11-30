@@ -2,7 +2,7 @@
 ## Description
 Binding object showing the videooptimizationglobaldetection that can be bound to videooptimizationdetectionpolicy.
 
-### [Invoke-ADCGetVideooptimizationdetectionpolicyvideooptimizationglobaldetectionbinding](configuration/videooptimization/videooptimizationdetectionpolicy_videooptimizationglobaldetection_binding/fdda6c7f-3159-4627-b74e-112e5c28c22a)
+### [Invoke-ADCGetVideooptimizationdetectionpolicyvideooptimizationglobaldetectionbinding](fdda6c7f-3159-4627-b74e-112e5c28c22a)
 Binding object showing the videooptimizationglobaldetection that can be bound to videooptimizationdetectionpolicy.
 
 

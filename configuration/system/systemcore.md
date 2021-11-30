@@ -2,7 +2,7 @@
 ## Description
 Configuration for core resource.
 
-### [Invoke-ADCGetSystemcore](configuration/system/systemcore/ff379955-412a-459d-a7c5-90b9e5726cbe)
+### [Invoke-ADCGetSystemcore](ff379955-412a-459d-a7c5-90b9e5726cbe)
 Configuration for core resource.
 
 

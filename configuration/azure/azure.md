@@ -2,10 +2,10 @@
 ## Description
 Azure configuration
 
-### [azureapplication](configuration/azure/azureapplication)
+### [azureapplication](azureapplication)
 Configuration for Azure Application resource.
 
-### [azurekeyvault](configuration/azure/azurekeyvault)
+### [azurekeyvault](azurekeyvault)
 Configuration for Azure Key Vault entity resource.
 
 

@@ -2,127 +2,127 @@
 ## Description
 Domain Name Service(DNS) configuration.
 
-### [dnsaaaarec](configuration/domain-name-service/dnsaaaarec)
+### [dnsaaaarec](dnsaaaarec)
 Configuration for IPv6 address type record resource.
 
-### [dnsaction](configuration/domain-name-service/dnsaction)
+### [dnsaction](dnsaction)
 Configuration for DNS action resource.
 
-### [dnsaction64](configuration/domain-name-service/dnsaction64)
+### [dnsaction64](dnsaction64)
 Configuration for dns64 action resource.
 
-### [dnsaddrec](configuration/domain-name-service/dnsaddrec)
+### [dnsaddrec](dnsaddrec)
 Configuration for address type record resource.
 
-### [dnscnamerec](configuration/domain-name-service/dnscnamerec)
+### [dnscnamerec](dnscnamerec)
 Configuration for CNAME record resource.
 
-### [dnsglobal_binding](configuration/domain-name-service/dnsglobal_binding)
+### [dnsglobal_binding](dnsglobal_binding)
 Binding object which returns the resources bound to dnsglobal.
 
-### [dnsglobal_dnspolicy_binding](configuration/domain-name-service/dnsglobal_dnspolicy_binding)
+### [dnsglobal_dnspolicy_binding](dnsglobal_dnspolicy_binding)
 Binding object showing the dnspolicy that can be bound to dnsglobal.
 
-### [dnskey](configuration/domain-name-service/dnskey)
+### [dnskey](dnskey)
 Configuration for dns key resource.
 
-### [dnsmxrec](configuration/domain-name-service/dnsmxrec)
+### [dnsmxrec](dnsmxrec)
 Configuration for MX record resource.
 
-### [dnsnameserver](configuration/domain-name-service/dnsnameserver)
+### [dnsnameserver](dnsnameserver)
 Configuration for name server resource.
 
-### [dnsnaptrrec](configuration/domain-name-service/dnsnaptrrec)
+### [dnsnaptrrec](dnsnaptrrec)
 Configuration for NAPTR record resource.
 
-### [dnsnsecrec](configuration/domain-name-service/dnsnsecrec)
+### [dnsnsecrec](dnsnsecrec)
 Configuration for 0 resource.
 
-### [dnsnsrec](configuration/domain-name-service/dnsnsrec)
+### [dnsnsrec](dnsnsrec)
 Configuration for name server record resource.
 
-### [dnsparameter](configuration/domain-name-service/dnsparameter)
+### [dnsparameter](dnsparameter)
 Configuration for DNS parameter resource.
 
-### [dnspolicy](configuration/domain-name-service/dnspolicy)
+### [dnspolicy](dnspolicy)
 Configuration for DNS policy resource.
 
-### [dnspolicy_binding](configuration/domain-name-service/dnspolicy_binding)
+### [dnspolicy_binding](dnspolicy_binding)
 Binding object which returns the resources bound to dnspolicy.
 
-### [dnspolicy_dnsglobal_binding](configuration/domain-name-service/dnspolicy_dnsglobal_binding)
+### [dnspolicy_dnsglobal_binding](dnspolicy_dnsglobal_binding)
 Binding object showing the dnsglobal that can be bound to dnspolicy.
 
-### [dnspolicy_dnspolicylabel_binding](configuration/domain-name-service/dnspolicy_dnspolicylabel_binding)
+### [dnspolicy_dnspolicylabel_binding](dnspolicy_dnspolicylabel_binding)
 Binding object showing the dnspolicylabel that can be bound to dnspolicy.
 
-### [dnspolicy64](configuration/domain-name-service/dnspolicy64)
+### [dnspolicy64](dnspolicy64)
 Configuration for dns64 policy resource.
 
-### [dnspolicy64_binding](configuration/domain-name-service/dnspolicy64_binding)
+### [dnspolicy64_binding](dnspolicy64_binding)
 Binding object which returns the resources bound to dnspolicy64.
 
-### [dnspolicy64_lbvserver_binding](configuration/domain-name-service/dnspolicy64_lbvserver_binding)
+### [dnspolicy64_lbvserver_binding](dnspolicy64_lbvserver_binding)
 Binding object showing the lbvserver that can be bound to dnspolicy64.
 
-### [dnspolicylabel](configuration/domain-name-service/dnspolicylabel)
+### [dnspolicylabel](dnspolicylabel)
 Configuration for dns policy label resource.
 
-### [dnspolicylabel_binding](configuration/domain-name-service/dnspolicylabel_binding)
+### [dnspolicylabel_binding](dnspolicylabel_binding)
 Binding object which returns the resources bound to dnspolicylabel.
 
-### [dnspolicylabel_dnspolicy_binding](configuration/domain-name-service/dnspolicylabel_dnspolicy_binding)
+### [dnspolicylabel_dnspolicy_binding](dnspolicylabel_dnspolicy_binding)
 Binding object showing the dnspolicy that can be bound to dnspolicylabel.
 
-### [dnspolicylabel_policybinding_binding](configuration/domain-name-service/dnspolicylabel_policybinding_binding)
+### [dnspolicylabel_policybinding_binding](dnspolicylabel_policybinding_binding)
 Binding object showing the policybinding that can be bound to dnspolicylabel.
 
-### [dnsprofile](configuration/domain-name-service/dnsprofile)
+### [dnsprofile](dnsprofile)
 Configuration for DNS profile resource.
 
-### [dnsproxyrecords](configuration/domain-name-service/dnsproxyrecords)
+### [dnsproxyrecords](dnsproxyrecords)
 Configuration for proxy record resource.
 
-### [dnsptrrec](configuration/domain-name-service/dnsptrrec)
+### [dnsptrrec](dnsptrrec)
 Configuration for PTR record resource.
 
-### [dnssoarec](configuration/domain-name-service/dnssoarec)
+### [dnssoarec](dnssoarec)
 Configuration for SOA record resource.
 
-### [dnssrvrec](configuration/domain-name-service/dnssrvrec)
+### [dnssrvrec](dnssrvrec)
 Configuration for server record resource.
 
-### [dnssubnetcache](configuration/domain-name-service/dnssubnetcache)
+### [dnssubnetcache](dnssubnetcache)
 Configuration for subnet cache resource.
 
-### [dnssuffix](configuration/domain-name-service/dnssuffix)
+### [dnssuffix](dnssuffix)
 Configuration for DNS suffix resource.
 
-### [dnstxtrec](configuration/domain-name-service/dnstxtrec)
+### [dnstxtrec](dnstxtrec)
 Configuration for TXT record resource.
 
-### [dnsview](configuration/domain-name-service/dnsview)
+### [dnsview](dnsview)
 Configuration for DNS view resource.
 
-### [dnsview_binding](configuration/domain-name-service/dnsview_binding)
+### [dnsview_binding](dnsview_binding)
 Binding object which returns the resources bound to dnsview.
 
-### [dnsview_dnspolicy_binding](configuration/domain-name-service/dnsview_dnspolicy_binding)
+### [dnsview_dnspolicy_binding](dnsview_dnspolicy_binding)
 Binding object showing the dnspolicy that can be bound to dnsview.
 
-### [dnsview_gslbservice_binding](configuration/domain-name-service/dnsview_gslbservice_binding)
+### [dnsview_gslbservice_binding](dnsview_gslbservice_binding)
 Binding object showing the gslbservice that can be bound to dnsview.
 
-### [dnszone](configuration/domain-name-service/dnszone)
+### [dnszone](dnszone)
 Configuration for DNS zone resource.
 
-### [dnszone_binding](configuration/domain-name-service/dnszone_binding)
+### [dnszone_binding](dnszone_binding)
 Binding object which returns the resources bound to dnszone.
 
-### [dnszone_dnskey_binding](configuration/domain-name-service/dnszone_dnskey_binding)
+### [dnszone_dnskey_binding](dnszone_dnskey_binding)
 Binding object showing the dnskey that can be bound to dnszone.
 
-### [dnszone_domain_binding](configuration/domain-name-service/dnszone_domain_binding)
+### [dnszone_domain_binding](dnszone_domain_binding)
 Binding object showing the domain that can be bound to dnszone.
 
 

@@ -2,10 +2,10 @@
 ## Description
 IPSECALG configuration.
 
-### [ipsecalgprofile](configuration/ipsecalg/ipsecalgprofile)
+### [ipsecalgprofile](ipsecalgprofile)
 Configuration for IPSEC ALG profile resource.
 
-### [ipsecalgsession](configuration/ipsecalg/ipsecalgsession)
+### [ipsecalgsession](ipsecalgsession)
 Configuration for IPSEC ALG session resource.
 
 

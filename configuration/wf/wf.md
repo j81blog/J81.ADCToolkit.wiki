@@ -2,10 +2,10 @@
 ## Description
 Web Front configuration.
 
-### [wfpackage](configuration/wf/wfpackage)
+### [wfpackage](wfpackage)
 Configuration for Web Front resource.
 
-### [wfsite](configuration/wf/wfsite)
+### [wfsite](wfsite)
 Configuration for WF site resource.
 
 

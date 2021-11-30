@@ -2,19 +2,19 @@
 ## Description
 AutoScale configuration.
 
-### [autoscaleaction](configuration/autoscale/autoscaleaction)
+### [autoscaleaction](autoscaleaction)
 Configuration for autoscale action resource.
 
-### [autoscalepolicy](configuration/autoscale/autoscalepolicy)
+### [autoscalepolicy](autoscalepolicy)
 Configuration for Autoscale policy resource.
 
-### [autoscalepolicy_binding](configuration/autoscale/autoscalepolicy_binding)
+### [autoscalepolicy_binding](autoscalepolicy_binding)
 Binding object which returns the resources bound to autoscalepolicy.
 
-### [autoscalepolicy_nstimer_binding](configuration/autoscale/autoscalepolicy_nstimer_binding)
+### [autoscalepolicy_nstimer_binding](autoscalepolicy_nstimer_binding)
 Binding object showing the nstimer that can be bound to autoscalepolicy.
 
-### [autoscaleprofile](configuration/autoscale/autoscaleprofile)
+### [autoscaleprofile](autoscaleprofile)
 Configuration for autoscale profile resource.
 
 

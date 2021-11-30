@@ -2,13 +2,13 @@
 ## Description
 Utilities.
 
-### [callhome](configuration/utility/callhome)
+### [callhome](callhome)
 Configuration for callhome resource.
 
-### [install](configuration/utility/install)
+### [install](install)
 Configuration for 0 resource.
 
-### [techsupport](configuration/utility/techsupport)
+### [techsupport](techsupport)
 Configuration for tech support resource.
 
 

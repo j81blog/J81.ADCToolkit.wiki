@@ -2,7 +2,7 @@
 ## Description
 ULFD server configuration.
 
-### [ulfdserver](configuration/ulfd/ulfdserver)
+### [ulfdserver](ulfdserver)
 Configuration for ulfd server resource.
 
 

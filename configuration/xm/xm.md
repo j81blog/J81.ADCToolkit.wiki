@@ -2,10 +2,10 @@
 ## Description
 XenMobile deployment configuration.
 
-### [xmdeployment](configuration/xm/xmdeployment)
+### [xmdeployment](xmdeployment)
 Configuration for XenMobile Deployment resource.
 
-### [xmpackage](configuration/xm/xmpackage)
+### [xmpackage](xmpackage)
 Configuration for XenMobile Deployment Package resource.
 
 

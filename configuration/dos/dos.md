@@ -2,7 +2,7 @@
 ## Description
 HTTP DOS protection configuration.
 
-### [dospolicy](configuration/dos/dospolicy)
+### [dospolicy](dospolicy)
 Configuration for DoS policy resource.
 
 

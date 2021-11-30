@@ -2,7 +2,7 @@
 ## Description
 Binding object which returns the resources bound to videooptimizationglobaldetection.
 
-### [Invoke-ADCGetVideooptimizationglobaldetectionbinding](configuration/videooptimization/videooptimizationglobaldetection_binding/da044e0a-c228-40f7-83aa-c102bab2e49c)
+### [Invoke-ADCGetVideooptimizationglobaldetectionbinding](da044e0a-c228-40f7-83aa-c102bab2e49c)
 Binding object which returns the resources bound to videooptimizationglobaldetection.
 
 

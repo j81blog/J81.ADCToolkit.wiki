@@ -2,7 +2,7 @@
 ## Description
 Binding object which returns the resources bound to mapdomain.
 
-### [Invoke-ADCGetMapdomainbinding](configuration/network/mapdomain_binding/124adfc0-aff3-4131-9d9f-5069663ece5f)
+### [Invoke-ADCGetMapdomainbinding](124adfc0-aff3-4131-9d9f-5069663ece5f)
 Binding object which returns the resources bound to mapdomain.
 
 

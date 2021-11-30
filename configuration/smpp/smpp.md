@@ -2,10 +2,10 @@
 ## Description
 All the commands associated with SMPP.
 
-### [smppparam](configuration/smpp/smppparam)
+### [smppparam](smppparam)
 Configuration for SMPP configuration parameters resource.
 
-### [smppuser](configuration/smpp/smppuser)
+### [smppuser](smppuser)
 Configuration for SMPP user resource.
 
 

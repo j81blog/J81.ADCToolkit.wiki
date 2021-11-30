@@ -2,7 +2,7 @@
 ## Description
 Binding object showing the policybinding that can be bound to cmppolicylabel.
 
-### [Invoke-ADCGetCmppolicylabelpolicybindingbinding](configuration/compression/cmppolicylabel_policybinding_binding/d1fecea2-2330-46af-8beb-64ace3fa16bf)
+### [Invoke-ADCGetCmppolicylabelpolicybindingbinding](d1fecea2-2330-46af-8beb-64ace3fa16bf)
 Binding object showing the policybinding that can be bound to cmppolicylabel.
 
 

@@ -2,16 +2,16 @@
 ## Description
 URL Filtering feature is used control access to webpages based on category.
 
-### [urlfilteringcategories](configuration/urlfiltering/urlfilteringcategories)
+### [urlfilteringcategories](urlfilteringcategories)
 Configuration for Categories resource.
 
-### [urlfilteringcategorization](configuration/urlfiltering/urlfilteringcategorization)
+### [urlfilteringcategorization](urlfilteringcategorization)
 Configuration for Categorization resource.
 
-### [urlfilteringcategorygroups](configuration/urlfiltering/urlfilteringcategorygroups)
+### [urlfilteringcategorygroups](urlfilteringcategorygroups)
 Configuration for Category Groups resource.
 
-### [urlfilteringparameter](configuration/urlfiltering/urlfilteringparameter)
+### [urlfilteringparameter](urlfilteringparameter)
 Configuration for URLFILTERING paramter resource.
 
 
