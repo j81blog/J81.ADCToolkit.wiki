@@ -1,0 +1,14 @@
+﻿# J81.ADCToolkit PowerShell Module - videooptimizationglobaldetection_videooptimizationdetectionpolicy_binding
+## Description
+Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationglobaldetection.
+
+### [Invoke-ADCGetVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding](Invoke-ADCGetVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding)
+Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationglobaldetection.
+
+### [Invoke-ADCDeleteVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding](Invoke-ADCDeleteVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding)
+Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationglobaldetection.
+
+### [Invoke-ADCAddVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding](Invoke-ADCAddVideooptimizationglobaldetectionvideooptimizationdetectionpolicybinding)
+Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationglobaldetection.
+
+

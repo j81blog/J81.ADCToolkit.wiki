@@ -1,0 +1,14 @@
+﻿# J81.ADCToolkit PowerShell Module - authenticationvserver_authenticationloginschemapolicy_binding
+## Description
+Binding object showing the authenticationloginschemapolicy that can be bound to authenticationvserver.
+
+### [Invoke-ADCGetAuthenticationvserverauthenticationloginschemapolicybinding](Invoke-ADCGetAuthenticationvserverauthenticationloginschemapolicybinding)
+Binding object showing the authenticationloginschemapolicy that can be bound to authenticationvserver.
+
+### [Invoke-ADCDeleteAuthenticationvserverauthenticationloginschemapolicybinding](Invoke-ADCDeleteAuthenticationvserverauthenticationloginschemapolicybinding)
+Binding object showing the authenticationloginschemapolicy that can be bound to authenticationvserver.
+
+### [Invoke-ADCAddAuthenticationvserverauthenticationloginschemapolicybinding](Invoke-ADCAddAuthenticationvserverauthenticationloginschemapolicybinding)
+Binding object showing the authenticationloginschemapolicy that can be bound to authenticationvserver.
+
+

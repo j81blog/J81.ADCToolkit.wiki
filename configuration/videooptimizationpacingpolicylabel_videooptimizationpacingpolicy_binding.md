@@ -1,0 +1,14 @@
+﻿# J81.ADCToolkit PowerShell Module - videooptimizationpacingpolicylabel_videooptimizationpacingpolicy_binding
+## Description
+Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationpacingpolicylabel.
+
+### [Invoke-ADCGetVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding](Invoke-ADCGetVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding)
+Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationpacingpolicylabel.
+
+### [Invoke-ADCAddVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding](Invoke-ADCAddVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding)
+Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationpacingpolicylabel.
+
+### [Invoke-ADCDeleteVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding](Invoke-ADCDeleteVideooptimizationpacingpolicylabelvideooptimizationpacingpolicybinding)
+Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationpacingpolicylabel.
+
+

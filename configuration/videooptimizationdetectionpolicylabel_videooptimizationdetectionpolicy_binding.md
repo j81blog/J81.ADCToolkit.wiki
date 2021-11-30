@@ -1,0 +1,14 @@
+﻿# J81.ADCToolkit PowerShell Module - videooptimizationdetectionpolicylabel_videooptimizationdetectionpolicy_binding
+## Description
+Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationdetectionpolicylabel.
+
+### [Invoke-ADCGetVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding](Invoke-ADCGetVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding)
+Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationdetectionpolicylabel.
+
+### [Invoke-ADCAddVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding](Invoke-ADCAddVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding)
+Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationdetectionpolicylabel.
+
+### [Invoke-ADCDeleteVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding](Invoke-ADCDeleteVideooptimizationdetectionpolicylabelvideooptimizationdetectionpolicybinding)
+Binding object showing the videooptimizationdetectionpolicy that can be bound to videooptimizationdetectionpolicylabel.
+
+

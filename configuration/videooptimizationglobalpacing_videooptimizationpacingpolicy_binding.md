@@ -1,0 +1,14 @@
+﻿# J81.ADCToolkit PowerShell Module - videooptimizationglobalpacing_videooptimizationpacingpolicy_binding
+## Description
+Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationglobalpacing.
+
+### [Invoke-ADCGetVideooptimizationglobalpacingvideooptimizationpacingpolicybinding](Invoke-ADCGetVideooptimizationglobalpacingvideooptimizationpacingpolicybinding)
+Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationglobalpacing.
+
+### [Invoke-ADCDeleteVideooptimizationglobalpacingvideooptimizationpacingpolicybinding](Invoke-ADCDeleteVideooptimizationglobalpacingvideooptimizationpacingpolicybinding)
+Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationglobalpacing.
+
+### [Invoke-ADCAddVideooptimizationglobalpacingvideooptimizationpacingpolicybinding](Invoke-ADCAddVideooptimizationglobalpacingvideooptimizationpacingpolicybinding)
+Binding object showing the videooptimizationpacingpolicy that can be bound to videooptimizationglobalpacing.
+
+
