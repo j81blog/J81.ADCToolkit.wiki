@@ -50,11 +50,11 @@ Configuration Cmdlets
 Statistics Cmdlets
 
 ### Test aaa
-[AAA](https://github.com/j81blog/J81.ADCToolkit/wiki/aaa)
+[AAA](aaa)
 
 ### Test aaa
-[aaacertparams](https://github.com/j81blog/J81.ADCToolkit/wiki/aaacertparams)
+[aaacertparams](aaacertparams)
 
 ### Test aaa
-[cmdlet](https://github.com/j81blog/J81.ADCToolkit/wiki/0daea324-012a-4bc2-9fd3-e2b5b67baaa2)
+[cmdlet](0daea324-012a-4bc2-9fd3-e2b5b67baaa2)
 
